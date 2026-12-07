@@ -57,7 +57,11 @@ en garandeert minstens acht geldige spelers per vak op Makkelijk, één op
 Gemiddeld en Moeilijk. Makkelijk heeft een selectie van 19 herkenbare clubs;
 Gemiddeld en Moeilijk houden de 40 huidige en historische clubs. Clubs die
 in de laatste tien ronden weinig voorkwamen krijgen voorrang. De rotatie
-van Makkelijk staat los van die van Gemiddeld en Moeilijk.
+van Makkelijk staat los van die van Gemiddeld en Moeilijk. De eerste rij
+én eerste kolom beginnen op Makkelijk met twee verschillende clubs uit
+Ajax, PSV en Feyenoord. Binnen de geldige borden geeft het spel voorrang
+aan vakken met een bekende Eredivisie-naam of een bestaande legendespeler.
+Deze voorkeurslijst verandert niet welke spelers goedgekeurd worden.
 
 Het soloklassement biedt een aparte filter per spelstand. Oude scores zonder
 spelstand blijven onder de internationale Solo-stand. De spelregels, de

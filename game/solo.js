@@ -27,6 +27,7 @@ const FootballMindSolo = (() => {
     const nations = availableClues(['Nederland','Engeland','Frankrijk','Duitsland','Spanje','Italië','Portugal','Brazilië','Argentinië','Denemarken','België','Zweden','Servië','Kroatië','Uruguay'], ['internationalTeams']);
     const extra = level === 'easy' ? [] : availableClues(['Champions League winnaar',"Ballon d'Or",'Topscorer Eredivisie','Topscorer Premier League','Topscorer Serie A','Topscorer Bundesliga','Topscorer Ligue 1'], ['awards']);
     const minimum = level === 'easy' ? 2 : 1;
+    if (boardPool === 'world-broad') return FootballMindSoloWorld.generate(state.database, [...nations, ...extra], minimum);
     for (let attempt = 0; attempt < 500; attempt++) {
       const columns = shuffled(clubs).slice(0,5);
       const rows = shuffled([...nations, ...extra]).filter(row => columns.every(col => countValidPlayers(row,col,minimum) >= minimum)).slice(0,5);
@@ -49,7 +50,7 @@ const FootballMindSolo = (() => {
     difficulty = screen.dataset.difficulty || 'medium';
     const boardPool = screen.dataset.soloPool === 'nl' ? 'nl' : 'world';
     let board;
-    try { board = generateBoard(difficulty, boardPool); }
+    try { board = generateBoard(difficulty, boardPool === 'nl' ? 'nl' : 'world-broad'); }
     catch(error) { document.getElementById('fmSoloStartHint').textContent = error.message; return; }
     pool = boardPool;
     document.getElementById('fmSoloTitle').textContent = pool === 'nl' ? 'SOLO NEDERLAND · 5×5' : 'SOLO · 5×5';

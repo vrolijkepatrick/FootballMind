@@ -24,7 +24,11 @@ const boardCount=90, covered=new Set(), signatures=new Set(), pairCoverage=new S
 const easyClubs=new Set(vm.runInContext("FootballMindSoloNederland.easyClubs",ctx));
 assert.equal(easyClubs.size,19);
 assert(!easyClubs.has("FC Wageningen"));
-const seenEasy=new Set();
+const seenEasy=new Set(),top=new Set(["Ajax","PSV","Feyenoord"]);
+const avgEasy=[];
+const rawSet=read("game/solo-nederland.js").match(/const familiarNames = new Set\(\[([\s\S]*?)\]\.map/)[1];
+const familiar=new Set(JSON.parse("["+rawSet+"]").map(engine.norm));
+const known=p=>p.legend||[p.name,...(p.aliases||[])].some(n=>familiar.has(engine.norm(n)));
 let worldSeed=237;
 const random=()=>{worldSeed=(Math.imul(worldSeed,1664525)+1013904223)>>>0;return worldSeed/2**32;};
 ctx.testRandom=random;
@@ -35,6 +39,11 @@ for (const difficulty of ["easy","medium","hard"]) {
     assert.equal(board.rows.length,5);
     assert.equal(board.columns.length,5);
     assert.equal(new Set([...board.rows,...board.columns]).size,10);
+    if(difficulty==="easy"){
+      assert(top.has(board.rows[0]),"An Easy row must start with a top club");
+      assert(top.has(board.columns[0]),"An Easy column must start with a different top club");
+      avgEasy.push(board.rows.flatMap(r=>board.columns.map(c=>options(r,c).some(known))).filter(Boolean).length);
+    }
     for(const c of [...board.rows,...board.columns]){
       assert(dutchClubs.has(c),c);covered.add(c);
       if(difficulty==="easy"){assert(easyClubs.has(c),c);seenEasy.add(c);}
@@ -49,6 +58,9 @@ for (const difficulty of ["easy","medium","hard"]) {
   }
 }
 assert.equal(seenEasy.size, easyClubs.size);
+const answerVisibility=avgEasy.reduce((sum,n)=>sum+n,0)/avgEasy.length;
+assert(answerVisibility>=20,`Only ${answerVisibility} cells have a familiar answer on an average board`);
+console.log(`Easy: ${answerVisibility.toFixed(1)}/25 cells on average have a curated name, with one top club on both axes.`);
 assert(covered.size>=30,`Only ${covered.size} different clubs appeared`);
 assert(signatures.size>=240,`Only ${signatures.size} different boards appeared`);
 assert(pairCoverage.has("ADO Den Haag|FC Volendam"),"ADO × Volendam never appeared");

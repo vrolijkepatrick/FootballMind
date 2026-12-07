@@ -16,21 +16,29 @@ const html=read("game/index.html");
 assert(html.indexOf('src="solo-nederland.js') < html.indexOf('src="solo.js'));
 assert.match(originalUI,/data-solo-pool="nl"[^>]*>Solo Nederland · 5×5/);
 vm.runInContext(read("game/solo-nederland.js"),ctx);
+vm.runInContext(read("game/solo-wereld.js"),ctx);
 vm.runInContext(originalUI.replace(/FootballMindSolo\.init\(\);\s*$/,""),ctx);
 const dutchClubs=new Set(vm.runInContext("FootballMindSoloNederland.clubs",ctx));
 assert.equal(dutchClubs.size,40);
 const boardCount=90, covered=new Set(), signatures=new Set(), pairCoverage=new Set();
+const easyClubs=new Set(vm.runInContext("FootballMindSoloNederland.easyClubs",ctx));
+assert.equal(easyClubs.size,19);
+assert(!easyClubs.has("FC Wageningen"));
+const seenEasy=new Set();
 let worldSeed=237;
 const random=()=>{worldSeed=(Math.imul(worldSeed,1664525)+1013904223)>>>0;return worldSeed/2**32;};
 ctx.testRandom=random;
 for (const difficulty of ["easy","medium","hard"]) {
-  const minimum=difficulty==="easy" ? 2 : 1;
+  const minimum=difficulty==="easy" ? 8 : 1;
   for(let n=0;n<boardCount;n++){
     const board=vm.runInContext(`FootballMindSoloNederland.generate(state.database, '${difficulty}', testRandom)`,ctx);
     assert.equal(board.rows.length,5);
     assert.equal(board.columns.length,5);
     assert.equal(new Set([...board.rows,...board.columns]).size,10);
-    for(const c of [...board.rows,...board.columns]){assert(dutchClubs.has(c),c);covered.add(c);}
+    for(const c of [...board.rows,...board.columns]){
+      assert(dutchClubs.has(c),c);covered.add(c);
+      if(difficulty==="easy"){assert(easyClubs.has(c),c);seenEasy.add(c);}
+    }
     signatures.add([...board.rows].sort().join("|")+";"+[...board.columns].sort().join("|"));
     for(const a of board.rows) for (const b of board.columns) {
       const results=options(a,b);
@@ -40,11 +48,13 @@ for (const difficulty of ["easy","medium","hard"]) {
     }
   }
 }
+assert.equal(seenEasy.size, easyClubs.size);
 assert(covered.size>=30,`Only ${covered.size} different clubs appeared`);
 assert(signatures.size>=240,`Only ${signatures.size} different boards appeared`);
 assert(pairCoverage.has("ADO Den Haag|FC Volendam"),"ADO × Volendam never appeared");
 const liveDutch=vm.runInContext("FootballMindSolo.generateBoard('easy', 'nl')",ctx);
-assert(liveDutch.rows.every(c=>dutchClubs.has(c)));
+assert(liveDutch.rows.every(c=>easyClubs.has(c)));
+for(const r of liveDutch.rows)for(const c of liveDutch.columns)assert(options(r,c).length>=8);
 vm.runInContext("buildClueIndex()",ctx);
 const world=vm.runInContext("FootballMindSolo.generateBoard('medium')",ctx);
 assert(world.rows.some(c=>!dutchClubs.has(c)),"World default disappeared");
@@ -57,4 +67,4 @@ const saved=[
 ctx.localStorage={getItem:()=>JSON.stringify(saved)};
 assert.equal(vm.runInContext("FootballMindSolo.ranked('medium').map(r=>r.id).join(',')",ctx),"old");
 assert.equal(vm.runInContext("FootballMindSolo.ranked('medium','nl').map(r=>r.id).join(',')",ctx),"nl");
-console.log(`${boardCount*3} Dutch boards, ${boardCount*3*25} valid cells, ${covered.size} clubs, ${signatures.size} board layouts. Existing international mode and scores unchanged.`);
+console.log(`${boardCount*3} Dutch boards, ${boardCount*3*25} valid cells, ${covered.size} clubs, ${signatures.size} board layouts. Easy uses only its 19-club pool and every square has at least 8 valid players; existing international mode and scores unchanged.`);

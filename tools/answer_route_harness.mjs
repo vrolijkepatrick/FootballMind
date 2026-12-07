@@ -32,7 +32,7 @@ class Element {
 }
 
 export function createHarness(database) {
-  const nodes = new Map(["playerSearchModal", "fmPlayerSearchInput", "fmPlayerResults", "fmPlayerSearchPages", "fmPlayerFeedback", "fmPlayerMatchup", "board", "filled", "message"].map((id) => [id, new Element()]));
+  const nodes = new Map(["playerSearchModal", "fmPlayerSearchInput", "fmPlayerResults", "fmPlayerSearchPages", "fmPlayerFeedback", "fmPlayerMatchup", "fmPassTurn", "board", "filled", "message"].map((id) => [id, new Element()]));
   const context = vm.createContext({ FootballMindData: engine, database, console: { log() {}, table() {}, warn() {}, error() {} },
     window: { setTimeout() {} }, setTimeout() {}, TextEncoder,
     document: { getElementById: (id) => nodes.get(id) || null, createElement: (tag) => new Element(tag), querySelector: () => null }

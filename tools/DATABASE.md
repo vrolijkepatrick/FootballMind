@@ -63,3 +63,16 @@ spelstand blijven onder de internationale Solo-stand. De spelregels, de
 internationale 5×5 en de modus Teams blijven ongewijzigd.
 
 Controle: `node tools/audit_solo_nederland.mjs`.
+
+## Ruimere internationale Solo 5×5
+
+De gewone **Solo · 5×5** trekt uit 65 herkenbare clubs; landen en prijzen
+blijven de rijeisen. Recente clubs krijgen minder voorrang. De generator
+controleert alle vakken tegen de echte antwoordindex (minstens twee
+geldige spelers op Makkelijk, één op andere niveaus). Logo’s gebruiken de
+bestaande FotMob-bron. Eenduidige clubnaamvarianten zijn aan de centrale
+aliassenlijst toegevoegd, zonder jeugd- of reserveteams gelijk te stellen.
+
+Dezelfde spelstand en scores blijven bewaard. Teams 5×5 houdt de
+oorspronkelijke clubselectie, Solo Nederland houdt zijn eigen selectie.
+Controle: `node tools/audit_solo_wereld.mjs`.

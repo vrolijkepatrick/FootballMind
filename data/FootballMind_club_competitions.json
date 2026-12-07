@@ -191,7 +191,27 @@
     "al-gharafa": "Al-Gharafa",
     "al gharafa": "Al-Gharafa",
     "al gharafa sc": "Al-Gharafa",
-    "al-gharafa sc": "Al-Gharafa"
+    "al-gharafa sc": "Al-Gharafa",
+    "nec nijmegen": "NEC",
+    "n.e.c. nijmegen": "NEC",
+    "n.e.c.": "NEC",
+    "sparta r.": "Sparta Rotterdam",
+    "sparta": "Sparta Rotterdam",
+    "willem ii tilburg": "Willem II",
+    "mvv": "MVV Maastricht",
+    "m.v.v.": "MVV Maastricht",
+    "vvv": "VVV-Venlo",
+    "volendam": "FC Volendam",
+    "rkc": "RKC Waalwijk",
+    "rbc": "RBC Roosendaal",
+    "nac": "NAC Breda",
+    "fc den haag": "ADO Den Haag",
+    "fc zwolle": "PEC Zwolle",
+    "haarlem": "HFC Haarlem",
+    "excelsior rotterdam": "Excelsior",
+    "cambuur": "SC Cambuur",
+    "sc cambuur leeuwarden": "SC Cambuur",
+    "heerenveen": "SC Heerenveen"
   },
   "clubCompetitions": {
     "Ajax": [

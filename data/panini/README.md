@@ -20,3 +20,23 @@ geen grote gegenereerde database aan deze wijziging toegevoegd.
 Lokaal: `node tools/build_database.mjs` en `node tools/audit_panini.mjs`.
 De test gebruikt de spelpagina-logica: zoeken, kiezen, indienen en het vak
 weergeven, met zowel juiste als opzettelijk verkeerde clubcombinaties.
+
+## Handmatige tweede ronde
+
+Alle 201 regels uit de wachtrij zijn beoordeeld. 200 zijn gekoppeld aan
+61 geïdentificeerde spelers; één regel was een clublogo. De audit staat in
+`reviewed.csv`. Dit leverde 46 nieuwe spelers, 11 bijgewerkte profielen en
+89 nieuwe speler-clubkoppelingen op. Vier spelers hadden de juiste
+clubkoppeling al. Aantallen uit `summary.json` horen bij de eerste import.
+
+Bekende fouten in de transcriptie: plaatje 75 uit 1993/94 is Ruud Kool
+(FC Twente), niet Ruud Krol. Plaatje 316 uit 1998/99 is het embleem van MVV.
+Michael Madsen staat bij Vitesse op plaatje 254 in 1989/90; de oorspronkelijke
+transcriptie heeft een andere nummering.
+
+Romário's PSV- en Barcelona-koppelingen en zijn wereldtitel stonden ten
+onrechte ook bij vijf gelijknamige spelers. De feiten staan nu op het
+gecontroleerde profiel. De Braziliaanse PSV-speler Marcelo Ramos is niet
+de Marcelo van Real Madrid. `verifiedSeparateIdentity` voorkomt bij
+bevestigde aparte identiteiten dat eenzelfde zoeknaam spelers alsnog
+samenvoegt.

@@ -1065,25 +1065,6 @@
       "competitions": []
     },
     {
-      "name": "Romário",
-      "aliases": [
-        "Romario"
-      ],
-      "clubs": [
-        "Vasco da Gama",
-        "PSV",
-        "Barcelona",
-        "Flamengo",
-        "Valencia",
-        "Fluminense"
-      ],
-      "internationalTeams": [
-        "Brazilië"
-      ],
-      "awards": [],
-      "competitions": []
-    },
-    {
       "name": "Ronaldo",
       "aliases": [
         "Ronaldo Nazário",
@@ -3116,7 +3097,65 @@
     {"id":"TM4600","name":"Jack de Gier","clubs":["FC Den Bosch","SC Cambuur","Willem II"],"sources":["https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html","https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html","https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html","https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html","https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html","https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"],"sourceIds":["TM4600"]},
     {"id":"TM6252","name":"Bert Konterman","clubs":["SC Cambuur","Willem II"],"sources":["https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html","https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html","https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"],"sourceIds":["TM6252"]},
     {"id":"TM6771","name":"Roland Jansen","clubs":["Willem II"],"sources":["https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html","https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html","https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html","https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html","https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html","https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"],"sourceIds":["TM6771"]},
-    {"id":"TM839","name":"Delano Hill","clubs":["Willem II"],"sources":["https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html","https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"],"sourceIds":["TM839"]}
+    {"id":"TM839","name":"Delano Hill","clubs":["Willem II"],"sources":["https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html","https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"],"sourceIds":["TM839"]},
+    {"id":"VS28926","name":"Anders Nielsen (Sparta)","clubs":["RKC Waalwijk","Sparta Rotterdam"],"sources":["https://www.voetbalstats.nl/spelerere.php?persid=28926"],"verifiedSeparateIdentity":true},
+    {"id":"VS28792","name":"Arne van den Berg","clubs":["Willem II"],"sources":["https://www.voetbalstats.nl/spelerere.php?persid=28792"],"verifiedSeparateIdentity":true},
+    {"id":"VS27955","name":"Bert van der Poppe","clubs":["FC Volendam","MVV Maastricht"],"sources":["https://www.voetbalstats.nl/spelerere.php?persid=27955","https://fcvolendam.nl/nieuws/bert-van-de-poppe-wo-21-oktober-te-gast-in-love-sport-extra/"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-BOY-NIJGH","name":"Boy Nijgh (SC Veendam)","clubs":["SC Veendam"],"sources":["https://www.parkstadveendam.nl/node/13340"],"verifiedSeparateIdentity":true,"aliases":["Boy Nijgh"]},
+    {"id":"LEGEND-BRIAN-LAUDRUP","name":"Brian Laudrup","clubs":["Ajax"],"sources":["https://www.ajax.nl/artikelen/top-10-goals-betoverende-brian/"]},
+    {"id":"VS3551","name":"Carlos Fortes (1974)","clubs":["Sparta Rotterdam","Vitesse"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=114&persid=3551","https://www.vi.nl/nieuws/carlos-fortes-terug-bij-sparta"],"verifiedSeparateIdentity":true,"aliases":["Carlos Fortes"]},
+    {"id":"HIST-CHRIS-KORVER","name":"Chris Körver","clubs":["Fortuna Sittard"],"sources":["https://fortuna-online.nl/fortuna-woordenlijst/chris-korver/"],"verifiedSeparateIdentity":true},
+    {"id":"TM328190","name":"Cor Adriaanse","clubs":["FC Den Bosch"],"sources":["https://www.transfermarkt.nl/cor-adriaanse/profil/spieler/328190","https://www.voetbalstats.nl/spelerclubere.php?clubid=36&persid=27640"],"verifiedSeparateIdentity":true},
+    {"id":"TM60067","name":"Dani da Cruz Carvalho","clubs":["Ajax"],"sources":["https://www.ajax.nl/archief-2019-2020/update-cultelftal-dani-is-onze-nummer-10","https://www.transfermarkt.com/dani/profil/spieler/60067"],"verifiedSeparateIdentity":true,"aliases":["Dani","Daniel da Cruz Carvalho"]},
+    {"id":"TM4403","name":"Daniel Jensen (1979)","clubs":["SC Heerenveen"],"sources":["https://www.transfermarkt.com/daniel-jensen/profil/spieler/4403","https://www.voetbalstats.nl/spelerclubere.php?clubid=318&persid=3366"],"verifiedSeparateIdentity":true,"aliases":["Daniel Jensen"]},
+    {"id":"VS3290","name":"Dave Mitchell","clubs":["Feyenoord"],"sources":["https://feyenoordhistorie.nl/spelers/384-dave-mitchell","https://www.voetbalstats.nl/spelerclubere.php?clubid=42&persid=3290"],"verifiedSeparateIdentity":true,"aliases":["David Mitchell"]},
+    {"id":"VS27976","name":"Eddy Ridderhof","clubs":["Excelsior","SVV","Sparta Rotterdam"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=104&persid=27976","https://www.voetbalstats.nl/spelerclubere.php?clubid=34&persid=27976","https://feyenoordhistorie.nl/spelers/310-eddy-ridderhof"],"verifiedSeparateIdentity":true},
+    {"id":"TM149195","name":"Eric de Haan","clubs":["MVV Maastricht"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=69&persid=28188","https://www.transfermarkt.com/erik-de-haan/profil/spieler/149195"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-ERIK-STOCK","name":"Erik Stock","clubs":["NEC"],"sources":["https://necarchief.nl/dbid%3D23/tpl%3D1906/player%3D369"],"verifiedSeparateIdentity":true},
+    {"id":"VS3280","name":"Erik van der Meer","clubs":["FC Utrecht"],"sources":["https://www.voetbalstats.nl/spelerjaarere.php?persid=3280&seizoenid=36"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-ERIK-VAN-KESSEL","name":"Erik van Kessel","clubs":["De Graafschap","FC Groningen","FC Utrecht"],"sources":["https://www.playerhistory.com/en/player/50672-erik-van-kessel","https://fc-de-avonturiers.vercel.app/spelers/eric-van-kessel"],"verifiedSeparateIdentity":true},
+    {"id":"VS2647","name":"Erwin Vanderbroeck","clubs":["MVV Maastricht","Roda JC","VVV-Venlo"],"sources":["https://historie.vvv-venlo.nl/nl/spelers/Vanderbroeck/Erwin/21-03-1968","https://www.voetbalstats.nl/spelerclubere.php?clubid=69&persid=2647","https://www.voetbalstats.nl/spelerclubere.php?clubid=90&persid=2647"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-GER-VAN-ROSMALEN","name":"Ger van Rosmalen","clubs":["VVV-Venlo"],"sources":["https://historie.vvv-venlo.nl/en/spelers/Rosmalen/Ger/12-03-1955"],"verifiedSeparateIdentity":true},
+    {"id":"LEGEND-GHEORGHE-POPESCU","name":"Gheorghe Popescu","clubs":["PSV"],"sources":["https://www.voetbalstats.nl/spelerclubec.php?clubid=81&persid=2634"],"aliases":["Gică Popescu"]},
+    {"id":"TM27356","name":"Gláucio de Jesus Carvalho","clubs":["Feyenoord"],"sources":["https://feyenoordhistorie.nl/spelers/126-glaucio-de-jesus-carvalho","https://www.transfermarkt.es/glaucio/profil/spieler/27356"],"verifiedSeparateIdentity":true,"aliases":["Gláucio"]},
+    {"id":"VS27595","name":"Henny Verschoor","clubs":["Excelsior","FC Utrecht","PEC Zwolle"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=2724&persid=27595"],"verifiedSeparateIdentity":true},
+    {"id":"VS29153","name":"Henri Pelleboer","clubs":["FC Emmen","PEC Zwolle"],"sources":["https://www.voetbalstats.nl/spelerere.php?persid=29153"],"verifiedSeparateIdentity":true},
+    {"id":"TM137695","name":"István Szekér","clubs":["Willem II"],"sources":["https://www.playerhistory.com/en/player/41311-istvan-szeker"]},
+    {"id":"HIST-JAAP-VAN-DER-WIEL","name":"Jaap van der Wiel","clubs":["FC Dordrecht"],"sources":["https://www.drechtsteden.net/nieuws/58330/2012-05-12-9256-jaap-van-der-wiel-51-op-voetbalveld-overleden"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-JAN-BOS-GAE","name":"Jan Bos (Go Ahead Eagles)","clubs":["Go Ahead Eagles"],"sources":["https://eagleseyepodcast.nl/spelers/jan-bos","https://www.transfermarkt.nl/go-ahead-eagles/kader/verein/1435/saison_id/1995"],"verifiedSeparateIdentity":true,"aliases":["Jan Bos"]},
+    {"id":"LEGEND-JAN-PETERS","name":"Jan Peters","clubs":["NEC"],"sources":["https://necarchief.nl/dbid%3D23/tpl%3D1906/player%3D152","https://www.voetbalstats.nl/spelerclubere.php?clubid=72&persid=390"]},
+    {"id":"VS3206","name":"Jan van de Akker","clubs":["FC Utrecht"],"sources":["https://www.nationaalarchief.nl/onderzoeken/fotocollectie/ad3bad02-d0b4-102d-bcf8-003048976d84"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-JOHN-NEIJENHUIS","name":"John Neijenhuis","clubs":["FC Twente"],"sources":["https://www.fctwentestatistieken.nl/spelers/spelerdetail.php?id=125"],"verifiedSeparateIdentity":true},
+    {"id":"VS612","name":"John Veldman","clubs":["Ajax","Sparta Rotterdam","Vitesse","Willem II"],"sources":["https://stats.vitesse.org/spelers/117.html","https://www.voetbalstats.nl/spelerere.php?persid=612"],"verifiedSeparateIdentity":true},
+    {"id":"FM-PANINI-1db54228192b8e","name":"Krzysztof Bociek","clubs":["NEC"],"sources":["https://www.transfermarkt.com/krzysztof-bociek/profil/spieler/150801","https://www.voetbalstats.nl/spelerere.php?persid=28880"]},
+    {"id":"TM186466","name":"Leonard van Utrecht","clubs":["SC Cambuur"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=2608&persid=30217"]},
+    {"id":"LEGEND-LEO-VAN-VEEN","name":"Leo van Veen","clubs":["Ajax","RKC Waalwijk"],"sources":["https://www.ajax.nl/artikelen/voormalig-ajacied-leo-van-veen-80-overleden"]},
+    {"id":"VS4193","name":"Loek Frijns","clubs":["Fortuna Sittard"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=44&persid=4193"],"verifiedSeparateIdentity":true},
+    {"id":"TM5352","name":"Mahamadou Diarra (1981)","clubs":["Lyon","Real Madrid","Vitesse"],"sources":["https://stats.vitesse.org/spelers/22.html","https://www.realmadrid.com/StaticFiles/RealMadrid/pretemporada/dossier_prensa_pretemporada0910_es.pdf"],"verifiedSeparateIdentity":true,"aliases":["Mahamadou Diarra"],"internationalTeams":["Mali"]},
+    {"id":"VS3613","name":"Marcel van der Net","clubs":["FC Dordrecht","FC Utrecht","SVV"],"sources":["https://www.voetbalstats.nl/spelerere.php?persid=3613"],"verifiedSeparateIdentity":true},
+    {"id":"VS29291","name":"Marco Grassi (Roda JC)","clubs":["Roda JC"],"sources":["https://www.voetbalstats.nl/spelerere.php?persid=29291"],"verifiedSeparateIdentity":true,"aliases":["Marco Grassi"]},
+    {"id":"VS2626","name":"Mark Verkuyl","clubs":["Ajax","FC Groningen","Go Ahead Eagles"],"sources":["https://www.voetbalstats.nl/spelerere.php?persid=2626","https://www.transfermarkt.nl/mark-verkuijl/profil/spieler/149191"],"verifiedSeparateIdentity":true},
+    {"id":"VS28931","name":"Marília","clubs":["Sparta Rotterdam"],"sources":["https://www.voetbalstats.nl/spelerstadionere.php?persid=28931&stadionid=53","https://www.transfermarkt.nl/sparta-rotterdam/kader/verein/468/saison_id/1999"],"verifiedSeparateIdentity":true},
+    {"id":"VS28833","name":"Mark Noorlander","clubs":["Sparta Rotterdam"],"sources":["https://www.voetbalstats.nl/spelerjaarere.php?persid=28833&seizoenid=45"],"verifiedSeparateIdentity":true},
+    {"id":"VS608","name":"Martin Laamers","clubs":["Vitesse"],"sources":["https://www.vitesse.nl/nieuws/2025/in-memoriam-martin-laamers"],"verifiedSeparateIdentity":true},
+    {"id":"VS28721","name":"Mohamed Sylla (1971)","clubs":["Willem II"],"sources":["https://www.willem-ii.nl/artikel/terugblik-sylla-de-sneeuw-enschede","https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=28721"],"verifiedSeparateIdentity":true,"aliases":["Mohamed Sylla"]},
+    {"id":"TM13235","name":"Ousmane Sanou","clubs":["Willem II"],"sources":["https://www.willem-ii.nl/artikel/selectie-1999-2000-dit-een-goed-stel"]},
+    {"id":"TM30932","name":"Pablo Sánchez (Vitamina)","clubs":["Feyenoord"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=42&persid=3442","https://www.transfermarkt.com/pablo-sanchez/profil/spieler/30932"],"verifiedSeparateIdentity":true,"aliases":["Pablo Sánchez","Vitamina Sánchez"]},
+    {"id":"HIST-PETER-LARSSON-1961","name":"Peter Larsson (1961)","clubs":["Ajax"],"sources":["https://vereniging.ajax.nl/nieuwsupdate-vereniging/erfgoed-ajax-en-scandinaviers"],"verifiedSeparateIdentity":true,"aliases":["Peter Larsson"]},
+    {"id":"HIST-RENE-EIJER","name":"René Eijer","clubs":["Sparta Rotterdam","VVV-Venlo","Vitesse"],"sources":["https://vitesse.org/nieuws/kent_u_deze_nog3a_rene_eijer_28196329/"],"verifiedSeparateIdentity":true},
+    {"id":"LEGEND-RENE-VAN-DE-KERKHOF","name":"René van de Kerkhof","clubs":["Helmond Sport"],"sources":["https://voetbaldatabase.nl/persoon/rene-van-de-kerkhof/"]},
+    {"id":"VS28231","name":"Roel Janssen (MVV)","clubs":["MVV Maastricht"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=69&persid=28231"],"verifiedSeparateIdentity":true,"aliases":["Roel Janssen"]},
+    {"id":"TM7942","name":"Romário de Souza Faria","clubs":["Barcelona","Flamengo","Fluminense","PSV","Valencia","Vasco da Gama"],"sources":["https://www.psv.nl/media/artikel/onze-helden-romario","https://www.transfermarkt.com/romario/profil/spieler/7942"],"verifiedSeparateIdentity":true,"aliases":["Romário"],"internationalTeams":["Brazilië"],"awards":["World Cup","Topscorer Eredivisie","Topscorer La Liga"]},
+    {"id":"TM19314","name":"Roy Hendriksen","clubs":["SC Cambuur"],"sources":["https://www.voetbalstats.nl/spelerclubere.php?clubid=2631&persid=30215"]},
+    {"id":"VS3476","name":"Steve Goossen","clubs":["Sparta Rotterdam","Vitesse"],"sources":["https://stats.vitesse.org/spelers/36.html","https://www.voetbalstats.nl/spelerere.php?persid=3476"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-STEVE-VAN-DORPEL","name":"Steve van Dorpel","clubs":["FC Volendam"],"sources":["https://fcvolendam.nl/nieuws/steve-van-dorpel-krijgt-straat-in-amsterdam/","https://www.volendamvoetbalhistorie.nl/portretten/steven-van-dorpel/"],"verifiedSeparateIdentity":true,"aliases":["Steven van Dorpel"]},
+    {"id":"VS3598","name":"Tininho (Ronildo Pereira de Freitas)","clubs":["ADO Den Haag","Feyenoord"],"sources":["https://feyenoordhistorie.nl/spelers/156-ronildo-pereira-de-freitas-tininho","https://www.voetbalstats.nl/spelerjaarec.php?persid=3598&seizoenid=45","https://www.vi.nl/nieuws/tininho-transfervrij-naar-ado-den-haag"],"verifiedSeparateIdentity":true,"aliases":["Tininho","Ronildo Pereira de Freitas"]},
+    {"id":"HIST-WIM-VAN-DE-STEENE","name":"Wim van de Steene","clubs":["RBC Roosendaal"],"sources":["https://www.rbcvoetbal.nl/SVS/nieuws/1984","https://www.fcdeavonturiers.nl/spelers/wim-van-de-steene"],"verifiedSeparateIdentity":true,"aliases":["Wim van der Steene"]},
+    {"id":"TM29915","name":"Maickel Ferrier","clubs":["SC Cambuur"],"sources":["https://www.voetbalstats.nl/spelerjaarere.php?persid=28881&seizoenid=45"]},
+    {"id":"TM350634","name":"Kees Koudstaal","clubs":["FC Dordrecht"],"sources":["https://www.transfermarkt.nl/ds-79/kader/verein/1455/saison_id/1986"],"verifiedSeparateIdentity":true},
+    {"id":"VS3201","name":"Koos van Tamelen","clubs":["FC Utrecht","FC Wageningen"],"sources":["https://www.voetbalarchieven.nl/competitie/eerste-divisie-1986-1987/","https://www.voetbalstats.nl/spelerclubere.php?clubid=41&persid=3201"],"verifiedSeparateIdentity":true},
+    {"id":"HIST-MICHAEL-MADSEN-VITESSE","name":"Michael Madsen (Vitesse)","clubs":["Vitesse"],"sources":["https://www.laststicker.com/cards/panini_dutch_voetbal_1989-1990/254/","https://www.ufsc.nl/wp-content/uploads/2022/11/Panini-VOETBAL-90-Netherlands.pdf"],"verifiedSeparateIdentity":true},
+    {"id":"TM44501","name":"Marcelo","awards":["Champions League winnaar"],"sources":["https://www.realmadrid.com/en-US/the-club/history/football-legends/marcelo-vieira-da-silva"]}
   ],
   "identityOverrides": {
     "TM451858": {
@@ -3145,6 +3184,84 @@
     },
     "TM3624": {
       "photoPage": "Rui Costa"
+    },
+    "TM118714": {
+      "clubs": [
+        "GAIS",
+        "Kalmar FF",
+        "Lideral-MA"
+      ],
+      "awards": []
+    },
+    "TM209153": {
+      "clubs": [
+        "Bragantino",
+        "Brito",
+        "Feirense-BA",
+        "Maria da Fonte",
+        "Sampaio-MA",
+        "Santiago Masco.",
+        "Santiago Mascotelos FC",
+        "Trindade",
+        "Vila Nova FC",
+        "Vilaverdense"
+      ],
+      "awards": []
+    },
+    "TM211999": {
+      "clubs": [
+        "Boa Esporte",
+        "Canedo FC",
+        "Caucaia-CE",
+        "Ceará SC",
+        "EC São José",
+        "Foz do Iguaçu",
+        "Foz do Iguaçu FC",
+        "Icasa",
+        "Kalmar FF",
+        "Rio Branco-AC",
+        "River-PI",
+        "Sernache",
+        "Varzim",
+        "Veranópolis"
+      ],
+      "awards": []
+    },
+    "TM241354": {
+      "clubs": [
+        "ABC FC",
+        "Atlético-GO",
+        "Audax-RJ",
+        "Avaí FC",
+        "Bragantino",
+        "Ceará SC",
+        "Coritiba FC",
+        "Cuiabá-MT",
+        "EC Bahia",
+        "GO Audax",
+        "Guarani",
+        "Juventude",
+        "Mirassol-SP",
+        "Novorizontino",
+        "Operário-PR",
+        "RB Bragantino",
+        "Red Bull",
+        "Santo André",
+        "Santos"
+      ],
+      "awards": []
+    },
+    "TM979945": {
+      "clubs": [
+        "Anápolis",
+        "Brasiliense FC (DF)",
+        "Brasiliense-DF",
+        "Capital-DF",
+        "Centro Oeste-GO",
+        "Real Brasília",
+        "Samambaia"
+      ],
+      "awards": []
     }
   }
 }

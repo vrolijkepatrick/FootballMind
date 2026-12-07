@@ -77,7 +77,7 @@
         const names = unique([name, ...(raw.aliases || []), ...(raw.matchNames || [])].map(clean));
         const ids = unique([raw.id, ...(raw.sourceIds || [])]);
         let player = ids.map((id) => byId.get(id)).find(Boolean);
-        if (!player) {
+        if (!player && raw.verifiedSeparateIdentity !== true) {
           let candidates = [...new Set(names.flatMap((n) => [...(byName.get(norm(n)) || [])]))];
           // Different source IDs can be different people with the same name.
           if (layer === "source" && ids.length) candidates = candidates.filter((p) => !p.hasSourceId);

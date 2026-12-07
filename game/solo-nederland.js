@@ -8,7 +8,16 @@ const FootballMindSoloNederland = (() => {
     "RKC Waalwijk","Roda JC","SC Cambuur","SC Heerenveen","SC Veendam","SVV","SVV/Dordrecht '90",
     "Sparta Rotterdam","TOP Oss","Telstar","VVV-Venlo","Vitesse","Willem II"
   ]);
-  let lastDatabase = null, graph = [], recent = [];
+  // Easy leaves out less familiar clubs and sparse combinations. A separate
+  // rotation keeps the full Dutch pool unchanged on Medium and Hard.
+  const easyClubs = Object.freeze([
+    "ADO Den Haag","AZ","Ajax","FC Groningen","FC Twente","FC Utrecht","FC Volendam",
+    "Feyenoord","Fortuna Sittard","Go Ahead Eagles","NAC Breda","NEC","PEC Zwolle",
+    "PSV","RKC Waalwijk","Roda JC","SC Heerenveen","Sparta Rotterdam","Vitesse"
+  ]);
+  const easyNames = new Set(easyClubs);
+  const easyMinimum = 8;
+  let lastDatabase = null, graph = [], recent = [], recentEasy = [];
 
   function sharedCount(a, b) {
     let count = 0, i = 0, j = 0;
@@ -35,14 +44,17 @@ const FootballMindSoloNederland = (() => {
       const count = sharedCount(database.clubPlayers[a.key], database.clubPlayers[b.key]);
       if (count) { a.matches.set(b.key,count); b.matches.set(a.key,count); }
     }
-    lastDatabase=database; graph=pool; recent=[];
+    lastDatabase=database; graph=pool; recent=[]; recentEasy=[];
     return graph;
   }
 
   function generate(database, level="medium", random=Math.random) {
-    const pool=buildGraph(database), minimum=level==="easy" ? 2 : 1;
+    const fullPool=buildGraph(database), easy=level==="easy";
+    const pool=easy ? fullPool.filter(c=>easyNames.has(c.name)) : fullPool;
+    const history=easy ? recentEasy : recent;
+    const minimum=easy ? easyMinimum : 1;
     const used=new Map();
-    for(const keys of recent) for(const key of keys) used.set(key,(used.get(key)||0)+1);
+    for(const keys of history) for(const key of keys) used.set(key,(used.get(key)||0)+1);
     // Favour clubs not used recently, with independent tie-breaking each round.
     const candidates=pool.map(c=>({club:c,weight:(used.get(c.key)||0)+random()}))
       .sort((a,b)=>a.weight-b.weight).map(x=>x.club);
@@ -69,12 +81,12 @@ const FootballMindSoloNederland = (() => {
       const columns=found.support.map((c,i)=>({c,i,weight:priority(c)}))
         .sort((a,b)=>a.weight-b.weight||a.i-b.i).slice(0,5).map(x=>x.c);
       // A repeated axis swap still counts as use of the same clubs.
-      recent.push([...found.rows,...columns].map(c=>c.key));
-      if(recent.length>10) recent.shift();
+      history.push([...found.rows,...columns].map(c=>c.key));
+      if(history.length>10) history.shift();
       return { rows:found.rows.map(c=>c.name), columns:columns.map(c=>c.name) };
     }
     throw new Error("Geen volledig oplosbaar Nederlands bord gevonden. Probeer opnieuw.");
   }
 
-  return { clubs, generate };
+  return { clubs, easyClubs, easyMinimum, generate };
 })();

@@ -53,10 +53,11 @@ Resultaten staan in localStorage onder footballmind-solo-results-v1, per browser
 De aparte keuzeknop **Solo Nederland · 5×5** gebruikt uitsluitend Nederlandse
 clubs, aan beide kanten van het bord. Er staan tien verschillende clubs op
 ieder bord. De generator gebruikt de bestaande clubindex van de spelersdatabase
-en garandeert minstens twee geldige spelers per vak op Makkelijk, één op
-Gemiddeld en Moeilijk. Clubs die in de laatste tien ronden weinig voorkwamen
-krijgen voorrang. De keuze bevat 40 huidige en historische clubs; een club
-verschijnt alleen in een bord met voldoende geldige combinaties.
+en garandeert minstens acht geldige spelers per vak op Makkelijk, één op
+Gemiddeld en Moeilijk. Makkelijk heeft een selectie van 19 herkenbare clubs;
+Gemiddeld en Moeilijk houden de 40 huidige en historische clubs. Clubs die
+in de laatste tien ronden weinig voorkwamen krijgen voorrang. De rotatie
+van Makkelijk staat los van die van Gemiddeld en Moeilijk.
 
 Het soloklassement biedt een aparte filter per spelstand. Oude scores zonder
 spelstand blijven onder de internationale Solo-stand. De spelregels, de

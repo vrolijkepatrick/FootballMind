@@ -47,3 +47,19 @@ Controle: node tools/audit_cup_facts.cjs. Bestaande rebuild voert tevens databas
 Kies Solo in het startscherm. De klok begint na het genereren van een bord waarvan ieder vak ten minste één geldig antwoord heeft (makkelijk: twee). Vanaf 13 goede antwoorden kan de speler stoppen en opslaan; 25 beëindigt de ronde automatisch. Foute antwoorden laten het vak open en de timer loopt door. De bestaande regel voor hergebruik van spelers blijft gelden. De klok loopt ook door in een inactief tabblad. Een lopende ronde verlaten vraagt bevestiging en levert geen klassementregel op.
 
 Resultaten staan in localStorage onder footballmind-solo-results-v1, per browser en origin. Er is geen account of online synchronisatie. Score aflopend, daarna verstreken milliseconden oplopend; datum wordt lokaal weergegeven. Klassementen zijn gescheiden per moeilijkheid. Een opslagfout wordt expliciet getoond. De spelmodus staat in game/solo.js, met beperkte hooks in game/script.js en eigen responsive stijlen in game/solo.css. Het 3×3-spel blijft afzonderlijk.
+
+## Solo Nederland 5×5
+
+De aparte keuzeknop **Solo Nederland · 5×5** gebruikt uitsluitend Nederlandse
+clubs, aan beide kanten van het bord. Er staan tien verschillende clubs op
+ieder bord. De generator gebruikt de bestaande clubindex van de spelersdatabase
+en garandeert minstens twee geldige spelers per vak op Makkelijk, één op
+Gemiddeld en Moeilijk. Clubs die in de laatste tien ronden weinig voorkwamen
+krijgen voorrang. De keuze bevat 40 huidige en historische clubs; een club
+verschijnt alleen in een bord met voldoende geldige combinaties.
+
+Het soloklassement biedt een aparte filter per spelstand. Oude scores zonder
+spelstand blijven onder de internationale Solo-stand. De spelregels, de
+internationale 5×5 en de modus Teams blijven ongewijzigd.
+
+Controle: `node tools/audit_solo_nederland.mjs`.

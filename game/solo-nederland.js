@@ -1,4 +1,4 @@
-/* A club-only 5×5 uses the same canonical club index as submitted answers. */
+/* Dutch 5×5 uses the canonical clue index; medium can include a season topscorer row. */
 const FootballMindSoloNederland = (() => {
   const clubs = Object.freeze([
     "ADO Den Haag","AZ","Ajax","Almere City FC","De Graafschap","Excelsior","FC Den Bosch",
@@ -189,7 +189,13 @@ const FootballMindSoloNederland = (() => {
     // Favour clubs not used recently, with independent tie-breaking each round.
     const candidates=pool.map(c=>({club:c,weight:(used.get(c.key)||0)+random()}))
       .sort((a,b)=>a.weight-b.weight).map(x=>x.club);
-    const eligible=(a,b)=>(a.matches.get(b.key)||0)>=minimum;
+    const awardName="Topscorer Eredivisie";
+    const awardKey=FootballMindData.clueKey(awardName, database.clueAliases);
+    const awardIds=new Set(database.cluePlayers[awardKey]||[]);
+    const award={name:awardName,key:awardKey,matches:new Map()};
+    for(const c of candidates) award.matches.set(c.key,database.clubPlayers[c.key].filter(i=>awardIds.has(i)).length);
+    const useAward=level==="medium" && awardIds.size>=40 && random()<0.25;
+    const eligible=(a,b)=>(a.matches.get(b.key)||0)>=(a===award ? 3 : minimum);
     function select(rows,support,choices,budget) {
       if(rows.length===5) return {rows,support};
       if(support.length<5 || choices.length<5-rows.length || --budget.left<0) return null;
@@ -202,7 +208,7 @@ const FootballMindSoloNederland = (() => {
       }
       return null;
     }
-    for(const anchor of candidates.filter(c=>level!=="hard"||!mediumNames.has(c.name))) {
+    for(const anchor of [...(useAward?[award]:[]),...candidates.filter(c=>level!=="hard"||!mediumNames.has(c.name))]) {
       const support=candidates.filter(col=>eligible(anchor,col));
       const choices=candidates.filter(r=>r!==anchor && support.filter(c=>eligible(r,c)).length>=5);
       const found=select([anchor],support,choices,{left:220});

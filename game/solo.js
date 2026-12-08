@@ -129,7 +129,7 @@ const FootballMindSolo = (() => {
     modes.querySelectorAll('[data-play-mode]').forEach(button=>button.addEventListener('click',()=>{
       screen.dataset.mode=button.dataset.playMode;
       screen.dataset.soloPool=button.dataset.soloPool || 'world';
-      const label = screen.dataset.soloPool === 'nl' ? 'Nederlandse clubs aan twee kanten. ' : 'Solo: ';
+      const label = screen.dataset.soloPool === 'nl' ? 'Nederlandse clubs; bij Gemiddeld soms Topscorer Eredivisie (ooit (mede)topscorer in een afgelopen seizoen, ook 2019/20). ' : 'Solo: ';
       document.getElementById('fmSoloStartHint').textContent = label + soloHint;
       document.body.classList.toggle('fm-teams-active', screen.dataset.mode === 'teams');
       for (const number of [1,2]) {

@@ -141,6 +141,32 @@
         register(player);
       }
     }
+    // Explicit, identity-specific season winners. Do not copy a title to a namesake.
+    const topScorerData = config.eredivisieTopscorers;
+    const verifiedTopScorers = new Set();
+    if (topScorerData) {
+      const byCanonicalId = new Map(players.map(p => [p.id, p]));
+      for (const record of topScorerData.players) {
+        let player = byCanonicalId.get(record.id);
+        // The three legacy, generated correction IDs can shift when earlier
+        // records are inserted. Resolve these by their reviewed exact names.
+        if (record.id.startsWith("FM-correction-")) {
+          const candidates = players.filter(p => [p.name,...p.aliases].some(n => norm(n) === norm(record.name)));
+          if (candidates.length === 1) player = candidates[0];
+        }
+        if (!player && record.id.startsWith("FM-EREDIVISIE-TOP-")) {
+          player = { id: record.id, name: record.name, aliases: [], sourceIds: [record.id], clubs: [], firstTeamClubs: [], internationalTeams: [], awards: [], competitions: [], legend: false, image: null };
+          players.push(player);
+        }
+        if (!player) throw new Error("Onbekende topscorer-identiteit: " + record.id);
+        if (norm(player.name) !== norm(record.name)) player.aliases = unique([...player.aliases, record.name]);
+        const titleClubs = unique(record.seasons.flatMap(season => season.clubs).map(canonical));
+        player.firstTeamClubs = unique([...player.firstTeamClubs, ...titleClubs]);
+        player.clubs = unique([...player.clubs, ...titleClubs]);
+        player.sources = unique([...(player.sources || []), topScorerData.source, topScorerData.crosscheck]);
+        verifiedTopScorers.add(player.id);
+      }
+    }
     const clubCompetitions = Object.fromEntries(Object.entries(config.clubCompetitions).map(([club, leagues]) => [norm(canonical(club)), leagues]));
     for (const player of players) {
       delete player.hasSourceId;
@@ -148,6 +174,10 @@
       player.searchPriority = player.clubs.filter((club) => clubCompetitions[norm(club)]).length;
       player.firstTeamClubsSource = player.firstTeamClubs.length ? "expliciete bronvelden" : "niet afzonderlijk vastgelegd";
       for (const name of [player.name, ...player.aliases]) player.awards = unique([...player.awards, ...(config.playerAwards[norm(name)] || [])]);
+      if (topScorerData) {
+        player.awards = player.awards.filter(value => norm(value) !== norm("Topscorer Eredivisie"));
+        if (verifiedTopScorers.has(player.id)) player.awards.push("Topscorer Eredivisie");
+      }
     }
     players.sort((a, b) => norm(a.name).localeCompare(norm(b.name), "nl") || a.id.localeCompare(b.id));
     const nameLookup = {}, playerLookup = {}, cluePlayers = {}, clubPlayers = {}, countryPlayers = {}, competitionPlayers = {};

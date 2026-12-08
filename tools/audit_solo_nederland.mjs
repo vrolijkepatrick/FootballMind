@@ -9,7 +9,7 @@ const read=(path)=>fs.readFileSync(new URL("../"+path,import.meta.url),"utf8");
 const db=engine.build(...["FootballMind_database","FootballMind_legends","FootballMind_career_corrections","FootballMind_club_competitions"]
   .map(f=>JSON.parse(read("data/"+f+".json"))));
 const session=createHarness(db), ctx=session.context;
-const ids=clue=>db.clubPlayers[engine.clueKey(clue,db.clueAliases)] || [];
+const ids=clue=>db.cluePlayers[engine.clueKey(clue,db.clueAliases)] || [];
 const options=(a,b)=>{const wanted=new Set(ids(b));return ids(a).filter(i=>wanted.has(i)).map(i=>db.players[i]);};
 const originalUI=read("game/solo.js");
 const html=read("game/index.html");
@@ -27,6 +27,8 @@ const mediumClubs=new Set(vm.runInContext("FootballMindSoloNederland.mediumClubs
 assert(!easyClubs.has("FC Wageningen"));
 const seenEasy=new Set(),top=new Set(["Ajax","PSV","Feyenoord"]);
 const avgEasy=[];
+let awardBoards=0;
+const award="Topscorer Eredivisie";
 const rawSet=read("game/solo-nederland.js").match(/const familiarNames = new Set\(\[([\s\S]*?)\]\.map/)[1];
 const familiar=new Set(JSON.parse("["+rawSet+"]").map(engine.norm));
 const known=p=>p.legend||[p.name,...(p.aliases||[])].some(n=>familiar.has(engine.norm(n)));
@@ -46,23 +48,35 @@ for (const difficulty of ["easy","medium","hard"]) {
       assert([...top].every(c=>[...board.rows,...board.columns].includes(c)));
       avgEasy.push(board.rows.flatMap(r=>board.columns.map(c=>options(r,c).some(known))).filter(Boolean).length);
     }
-    if(difficulty==="medium")assert([...board.rows,...board.columns].every(c=>mediumClubs.has(c)));
+    if(difficulty==="medium"){assert([...board.rows,...board.columns].every(c=>mediumClubs.has(c)||c===award)); if(board.rows.includes(award))awardBoards++;}
     if(difficulty==="hard")assert([...board.rows,...board.columns].some(c=>!mediumClubs.has(c)));
     for(const c of [...board.rows,...board.columns]){
-      assert(dutchClubs.has(c),c);covered.add(c);
+      assert(dutchClubs.has(c)||c===award,c);if(c!==award)covered.add(c);
       if(difficulty==="easy"){assert(easyClubs.has(c),c);seenEasy.add(c);}
     }
     signatures.add([...board.rows].sort().join("|")+";"+[...board.columns].sort().join("|"));
     for(const a of board.rows) for (const b of board.columns) {
       const results=options(a,b);
-      assert(results.length>=minimum,`${a} × ${b}`);
+      assert(results.length>=(a===award?3:minimum),`${a} × ${b}`);
       if(difficulty==="easy")assert(results.filter(known).length>=3,`Familiar answers: ${a} × ${b}`);
       pairCoverage.add([a,b].sort().join("|"));
       assert(engine.evaluateAnswer(db,{playerId:results[0].id,row:a,column:b}).accepted);
     }
   }
 }
+assert(awardBoards>=5, "Rare topscorer boards missing");
 assert.equal(seenEasy.size, easyClubs.size);
+const titlePlayers=db.players.filter(p=>p.awards.includes(award));
+assert.equal(titlePlayers.length,51);
+for(const [name,club] of [["Georgios Giakoumakis","VVV-Venlo"],["Anastasios Douvikas","FC Utrecht"],["Vangelis Pavlidis","AZ"],["Willy Brokamp","MVV Maastricht"],["Leo Canjels","NAC Breda"],["Sem Steijn","FC Twente"]]){
+  const p=titlePlayers.find(x=>x.name===name); assert(p,name);
+  assert(engine.evaluateAnswer(db,{playerId:p.id,row:award,column:club,cellAvailable:true}).accepted,name);
+}
+for(const id of ["TM424784","LEGEND-LUIS-SUAREZ-SPANJE","TM113649"]){
+  const p=db.players.find(x=>x.id===id);assert(p&&!p.awards.includes(award),id);
+}
+assert.equal(engine.audit(db).failed,0);
+console.log("Topscorer: 51 exact identities; "+awardBoards+" medium boards; wrong namesakes rejected.");
 const answerVisibility=avgEasy.reduce((sum,n)=>sum+n,0)/avgEasy.length;
 assert(answerVisibility>=20,`Only ${answerVisibility} cells have a familiar answer on an average board`);
 console.log(`Easy: ${answerVisibility.toFixed(1)}/25 cells on average have a curated name, with all three top clubs present.`);
@@ -77,6 +91,8 @@ const world=vm.runInContext("FootballMindSolo.generateBoard('medium')",ctx);
 assert(world.rows.some(c=>!dutchClubs.has(c)),"World default disappeared");
 const r=await session.run({name:"Dejan Govedarica",query:"Govedarica",row:"FC Volendam",column:"RKC Waalwijk"});
 assert.equal(r.result,"GOED"); assert(r.boardShowsCorrect);
+const topscorerRoute=await session.run({name:"Georgios Giakoumakis",query:"Giakoumakis",row:award,column:"VVV-Venlo"});
+assert.equal(topscorerRoute.result,"GOED"); assert(topscorerRoute.boardShowsCorrect);
 const saved=[
   {id:"old",name:"Oud",difficulty:"medium",date:"2026-01-01",score:13,elapsedMs:1000},
   {id:"nl",name:"Nieuw",pool:"nl",difficulty:"medium",date:"2026-01-01",score:14,elapsedMs:500}

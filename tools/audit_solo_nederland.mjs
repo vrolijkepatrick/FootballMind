@@ -29,6 +29,8 @@ const seenEasy=new Set(),top=new Set(["Ajax","PSV","Feyenoord"]);
 const avgEasy=[];
 let awardBoards=0;
 const award="Topscorer Eredivisie";
+const countries=new Set(vm.runInContext("FootballMindSoloNederland.countries",ctx));
+const countryBoards=new Map();
 const rawSet=read("game/solo-nederland.js").match(/const familiarNames = new Set\(\[([\s\S]*?)\]\.map/)[1];
 const familiar=new Set(JSON.parse("["+rawSet+"]").map(engine.norm));
 const known=p=>p.legend||[p.name,...(p.aliases||[])].some(n=>familiar.has(engine.norm(n)));
@@ -48,16 +50,16 @@ for (const difficulty of ["easy","medium","hard"]) {
       assert([...top].every(c=>[...board.rows,...board.columns].includes(c)));
       avgEasy.push(board.rows.flatMap(r=>board.columns.map(c=>options(r,c).some(known))).filter(Boolean).length);
     }
-    if(difficulty==="medium"){assert([...board.rows,...board.columns].every(c=>mediumClubs.has(c)||c===award)); if(board.rows.includes(award))awardBoards++;}
+    if(difficulty==="medium"){assert([...board.rows,...board.columns].every(c=>mediumClubs.has(c)||c===award||countries.has(c))); if(board.rows.includes(award))awardBoards++;for(const c of board.rows.filter(c=>countries.has(c)))countryBoards.set(c,(countryBoards.get(c)||0)+1);}
     if(difficulty==="hard")assert([...board.rows,...board.columns].some(c=>!mediumClubs.has(c)));
     for(const c of [...board.rows,...board.columns]){
-      assert(dutchClubs.has(c)||c===award,c);if(c!==award)covered.add(c);
+      assert(dutchClubs.has(c)||c===award||countries.has(c),c);if(dutchClubs.has(c))covered.add(c);
       if(difficulty==="easy"){assert(easyClubs.has(c),c);seenEasy.add(c);}
     }
     signatures.add([...board.rows].sort().join("|")+";"+[...board.columns].sort().join("|"));
     for(const a of board.rows) for (const b of board.columns) {
       const results=options(a,b);
-      assert(results.length>=(a===award?3:minimum),`${a} × ${b}`);
+      assert(results.length>=(a===award||countries.has(a)?3:minimum),`${a} × ${b}`);
       if(difficulty==="easy")assert(results.filter(known).length>=3,`Familiar answers: ${a} × ${b}`);
       pairCoverage.add([a,b].sort().join("|"));
       assert(engine.evaluateAnswer(db,{playerId:results[0].id,row:a,column:b}).accepted);
@@ -65,6 +67,11 @@ for (const difficulty of ["easy","medium","hard"]) {
   }
 }
 assert(awardBoards>=5, "Rare topscorer boards missing");
+assert(countryBoards.size===11, "Not enough distinct country rows");
+assert(countryBoards.has("Marokko"), "Marokko missing");
+console.log("Country boards",Object.fromEntries(countryBoards));
+for(const c of countries){ const visual=vm.runInContext(`fmClueVisual(${JSON.stringify(c)})`,ctx);assert(visual.flagMap,c);assert.equal(visual.name,c);}
+
 assert.equal(seenEasy.size, easyClubs.size);
 const titlePlayers=db.players.filter(p=>p.awards.includes(award));
 assert.equal(titlePlayers.length,51);
@@ -93,6 +100,8 @@ const r=await session.run({name:"Dejan Govedarica",query:"Govedarica",row:"FC Vo
 assert.equal(r.result,"GOED"); assert(r.boardShowsCorrect);
 const topscorerRoute=await session.run({name:"Georgios Giakoumakis",query:"Giakoumakis",row:award,column:"VVV-Venlo"});
 assert.equal(topscorerRoute.result,"GOED"); assert(topscorerRoute.boardShowsCorrect);
+for(const [name,club] of [["Ali Boussaboun","ADO Den Haag"],["Oussama Assaidi","SC Heerenveen"]]){const p=db.players.find(p=>p.name===name);assert(engine.evaluateAnswer(db,{playerId:p.id,row:"Marokko",column:club,cellAvailable:true}).accepted,name)}
+const countryRoute=await session.run({name:"Nordin Amrabat",query:"Amrabat",row:"Marokko",column:"PSV"});assert.equal(countryRoute.result,"GOED");assert(countryRoute.boardShowsCorrect);
 const saved=[
   {id:"old",name:"Oud",difficulty:"medium",date:"2026-01-01",score:13,elapsedMs:1000},
   {id:"nl",name:"Nieuw",pool:"nl",difficulty:"medium",date:"2026-01-01",score:14,elapsedMs:500}

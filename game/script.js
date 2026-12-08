@@ -2123,7 +2123,12 @@ const FOOTBALLMIND_COUNTRY_FLAG_MAPS = {
   "uruguay": ["Uruguay", "https://upload.wikimedia.org/wikipedia/commons/f/f8/Flag-map_of_Uruguay.svg", "🇺🇾"],
   "denemarken": ["Denemarken", "https://upload.wikimedia.org/wikipedia/commons/4/42/Flag-map_of_Denmark.svg", "🇩🇰"],
   "zweden": ["Zweden", "https://upload.wikimedia.org/wikipedia/commons/b/b1/Flag-Map_of_Sweden.svg", "🇸🇪"],
-  "polen": ["Polen", "https://upload.wikimedia.org/wikipedia/commons/2/24/Flag-map_of_Poland.svg", "🇵🇱"]
+  "polen": ["Polen", "https://upload.wikimedia.org/wikipedia/commons/2/24/Flag-map_of_Poland.svg", "🇵🇱"],
+  "marokko": ["Marokko", "https://upload.wikimedia.org/wikipedia/commons/d/d8/Flag-map_of_Morocco.svg", "🇲🇦"],
+  "noorwegen": ["Noorwegen", "https://upload.wikimedia.org/wikipedia/commons/d/df/Flag-map_of_Norway.png", "🇳🇴"],
+  "curacao": ["Curaçao", "https://upload.wikimedia.org/wikipedia/commons/a/aa/Flag-map_of_Cura%C3%A7ao.svg", "🇨🇼"],
+  "finland": ["Finland", "https://upload.wikimedia.org/wikipedia/commons/c/ce/Finland_flag_map.png", "🇫🇮"],
+  "servie": ["Servië", "https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_map_of_Serbia_%28without_Kosovo%29.svg", "🇷🇸"]
 };
 
 const FOOTBALLMIND_SPECIAL_ART = {

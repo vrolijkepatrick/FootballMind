@@ -19,6 +19,7 @@ const FootballMindSoloNederland = (() => {
     "VVV-Venlo","Vitesse","PEC Zwolle","Go Ahead Eagles","Fortuna Sittard","RKC Waalwijk",
     "SC Cambuur","De Graafschap","Excelsior"
   ]);
+  const countries=Object.freeze(["België","Duitsland","Denemarken","Zweden","Engeland","Marokko","Brazilië","Noorwegen","Curaçao","Finland","Servië"]);
   const easyNames = new Set(easyClubs);
   const mediumNames = new Set(mediumClubs);
   const easyMinimum = 10, mediumMinimum = 5;
@@ -189,13 +190,21 @@ const FootballMindSoloNederland = (() => {
     // Favour clubs not used recently, with independent tie-breaking each round.
     const candidates=pool.map(c=>({club:c,weight:(used.get(c.key)||0)+random()}))
       .sort((a,b)=>a.weight-b.weight).map(x=>x.club);
-    const awardName="Topscorer Eredivisie";
-    const awardKey=FootballMindData.clueKey(awardName, database.clueAliases);
-    const awardIds=new Set(database.cluePlayers[awardKey]||[]);
-    const award={name:awardName,key:awardKey,matches:new Map()};
-    for(const c of candidates) award.matches.set(c.key,database.clubPlayers[c.key].filter(i=>awardIds.has(i)).length);
-    const useAward=level==="medium" && awardIds.size>=40 && random()<0.25;
-    const eligible=(a,b)=>(a.matches.get(b.key)||0)>=(a===award ? 3 : minimum);
+    const specialClue=(name, index)=>{
+      const key=FootballMindData.clueKey(name, database.clueAliases);
+      const ids=new Set(index[key]||[]);
+      const entry={name,key,matches:new Map(),special:true};
+      for(const c of candidates) entry.matches.set(c.key,database.clubPlayers[c.key].filter(i=>ids.has(i)).length);
+      return entry;
+    };
+    const award=specialClue("Topscorer Eredivisie",database.cluePlayers);
+    const countryOptions=countries.map(n=>specialClue(n,database.countryPlayers))
+      .filter(c=>[...c.matches.values()].filter(count=>count>=3).length>=5)
+      .map(c=>({c,weight:(used.get(c.key)||0)+random()}))
+      .sort((a,b)=>a.weight-b.weight).map(x=>x.c);
+    const roll=level==="medium"?random():1;
+    const specialAnchors=roll<0.25?[award]:roll<0.75?countryOptions:[];
+    const eligible=(a,b)=>(a.matches.get(b.key)||0)>=(a.special ? 3 : minimum);
     function select(rows,support,choices,budget) {
       if(rows.length===5) return {rows,support};
       if(support.length<5 || choices.length<5-rows.length || --budget.left<0) return null;
@@ -208,7 +217,7 @@ const FootballMindSoloNederland = (() => {
       }
       return null;
     }
-    for(const anchor of [...(useAward?[award]:[]),...candidates.filter(c=>level!=="hard"||!mediumNames.has(c.name))]) {
+    for(const anchor of [...specialAnchors,...candidates.filter(c=>level!=="hard"||!mediumNames.has(c.name))]) {
       const support=candidates.filter(col=>eligible(anchor,col));
       const choices=candidates.filter(r=>r!==anchor && support.filter(c=>eligible(r,c)).length>=5);
       const found=select([anchor],support,choices,{left:220});
@@ -225,5 +234,5 @@ const FootballMindSoloNederland = (() => {
     throw new Error("Geen volledig oplosbaar Nederlands bord gevonden. Probeer opnieuw.");
   }
 
-  return { clubs, easyClubs, mediumClubs, easyMinimum, mediumMinimum, generate, isFamiliar };
+  return { clubs, easyClubs, mediumClubs, countries, easyMinimum, mediumMinimum, generate, isFamiliar };
 })();

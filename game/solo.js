@@ -27,7 +27,7 @@ const FootballMindSolo = (() => {
     const nations = availableClues(['Nederland','Engeland','Frankrijk','Duitsland','Spanje','Italië','Portugal','Brazilië','Argentinië','Denemarken','België','Zweden','Servië','Kroatië','Uruguay'], ['internationalTeams']);
     const extra = level === 'easy' ? [] : availableClues(['Champions League winnaar',"Ballon d'Or",'Topscorer Eredivisie','Topscorer Premier League','Topscorer Serie A','Topscorer Bundesliga','Topscorer Ligue 1'], ['awards']);
     const minimum = level === 'easy' ? 2 : 1;
-    if (boardPool === 'world-broad') return FootballMindSoloWorld.generate(state.database, [...nations, ...extra], minimum);
+    if (boardPool === 'world-broad') return FootballMindSoloWorld.generate(state.database, [...nations, ...extra], level === "easy" ? 5 : level === "medium" ? 2 : 1, Math.random, level);
     for (let attempt = 0; attempt < 500; attempt++) {
       const columns = shuffled(clubs).slice(0,5);
       const rows = shuffled([...nations, ...extra]).filter(row => columns.every(col => countValidPlayers(row,col,minimum) >= minimum)).slice(0,5);

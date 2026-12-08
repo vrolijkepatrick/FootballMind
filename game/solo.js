@@ -84,6 +84,7 @@ const FootballMindSolo = (() => {
     try { if(save) { const list=results(); if(!list.some(r=>r.id===roundId)) {list.push(result);localStorage.setItem(storageKey,JSON.stringify(list));} saved = true; } }
     catch { saved = false; }
     renderBoard(); update();
+    if (pool === 'nl') FootballMindSoloReview.enable();
     const message = !save ? 'Ronde gestopt. Je score is niet opgeslagen.' : saved ? 'Je resultaat is opgeslagen.' : 'Opslaan is niet gelukt: lokale opslag is niet beschikbaar. Noteer je resultaat.';
     showLeaderboard(`${result.score}/25 goed in ${formatTime(result.elapsedMs)}. ${message}`, difficulty);
     return true;
@@ -98,7 +99,9 @@ const FootballMindSolo = (() => {
   }
   function showLeaderboard(message = '', level = difficulty, boardPool = pool) {
     const dialog = document.getElementById('fmSoloLeaderboard');
-    document.getElementById('fmSoloMissedAnswers').hidden = state.mode !== 'solo' || !state.gameOver || score() >= 25;
+    const missedAnswers = document.getElementById('fmSoloMissedAnswers');
+    missedAnswers.hidden = state.mode !== 'solo' || !state.gameOver || score() >= 25;
+    missedAnswers.textContent = pool === 'nl' ? 'Toon gemiste spelers' : 'Gemiste antwoorden';
     document.getElementById('fmSoloResult').textContent = message;
     document.getElementById('fmSoloRankingLevel').value = level;
     document.getElementById('fmSoloRankingPool').value = boardPool;
@@ -157,7 +160,8 @@ const FootballMindSolo = (() => {
     missedAnswers.addEventListener('click', () => {
       if (state.mode !== 'solo' || !state.gameOver) return;
       dialog.close();
-      showMissedFootballMindAnswers();
+      if (pool === 'nl') FootballMindSoloReview.openFirst();
+      else showMissedFootballMindAnswers();
     });
     dialog.querySelector('form').before(missedAnswers);
     for (const id of ['fmSoloRankingLevel','fmSoloRankingPool']) document.getElementById(id).addEventListener('change',paintLeaderboard);

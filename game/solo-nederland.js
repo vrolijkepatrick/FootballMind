@@ -91,6 +91,10 @@ const FootballMindSoloNederland = (() => {
     return {count,known};
   }
 
+  function isFamiliar(player) {
+    return Boolean(player.legend || [player.name, ...(player.aliases || [])].some(name => familiarNames.has(FootballMindData.norm(name))));
+  }
+
   function buildGraph(database) {
     if (lastDatabase === database) return graph;
     const seen = new Set();
@@ -106,7 +110,7 @@ const FootballMindSoloNederland = (() => {
       if (checked.has(i)) continue;
       checked.add(i);
       const p=database.players[i];
-      if (p.legend || [p.name,...(p.aliases||[])].some(n=>familiarNames.has(FootballMindData.norm(n)))) recognisable.add(i);
+      if (isFamiliar(p)) recognisable.add(i);
     }
     for (let i=0; i<pool.length; i++) for (let j=i+1; j<pool.length; j++) {
       const a=pool[i], b=pool[j];
@@ -207,5 +211,5 @@ const FootballMindSoloNederland = (() => {
     throw new Error("Geen volledig oplosbaar Nederlands bord gevonden. Probeer opnieuw.");
   }
 
-  return { clubs, easyClubs, easyMinimum, generate };
+  return { clubs, easyClubs, easyMinimum, generate, isFamiliar };
 })();

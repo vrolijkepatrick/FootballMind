@@ -22,7 +22,8 @@ const dutchClubs=new Set(vm.runInContext("FootballMindSoloNederland.clubs",ctx))
 assert.equal(dutchClubs.size,40);
 const boardCount=90, covered=new Set(), signatures=new Set(), pairCoverage=new Set();
 const easyClubs=new Set(vm.runInContext("FootballMindSoloNederland.easyClubs",ctx));
-assert.equal(easyClubs.size,19);
+assert.equal(easyClubs.size,12);
+const mediumClubs=new Set(vm.runInContext("FootballMindSoloNederland.mediumClubs",ctx));
 assert(!easyClubs.has("FC Wageningen"));
 const seenEasy=new Set(),top=new Set(["Ajax","PSV","Feyenoord"]);
 const avgEasy=[];
@@ -33,7 +34,7 @@ let worldSeed=237;
 const random=()=>{worldSeed=(Math.imul(worldSeed,1664525)+1013904223)>>>0;return worldSeed/2**32;};
 ctx.testRandom=random;
 for (const difficulty of ["easy","medium","hard"]) {
-  const minimum=difficulty==="easy" ? 8 : 1;
+  const minimum=difficulty==="easy" ? 10 : difficulty==="medium" ? 5 : 1;
   for(let n=0;n<boardCount;n++){
     const board=vm.runInContext(`FootballMindSoloNederland.generate(state.database, '${difficulty}', testRandom)`,ctx);
     assert.equal(board.rows.length,5);
@@ -42,8 +43,11 @@ for (const difficulty of ["easy","medium","hard"]) {
     if(difficulty==="easy"){
       assert(top.has(board.rows[0]),"An Easy row must start with a top club");
       assert(top.has(board.columns[0]),"An Easy column must start with a different top club");
+      assert([...top].every(c=>[...board.rows,...board.columns].includes(c)));
       avgEasy.push(board.rows.flatMap(r=>board.columns.map(c=>options(r,c).some(known))).filter(Boolean).length);
     }
+    if(difficulty==="medium")assert([...board.rows,...board.columns].every(c=>mediumClubs.has(c)));
+    if(difficulty==="hard")assert([...board.rows,...board.columns].some(c=>!mediumClubs.has(c)));
     for(const c of [...board.rows,...board.columns]){
       assert(dutchClubs.has(c),c);covered.add(c);
       if(difficulty==="easy"){assert(easyClubs.has(c),c);seenEasy.add(c);}
@@ -52,6 +56,7 @@ for (const difficulty of ["easy","medium","hard"]) {
     for(const a of board.rows) for (const b of board.columns) {
       const results=options(a,b);
       assert(results.length>=minimum,`${a} × ${b}`);
+      if(difficulty==="easy")assert(results.filter(known).length>=3,`Familiar answers: ${a} × ${b}`);
       pairCoverage.add([a,b].sort().join("|"));
       assert(engine.evaluateAnswer(db,{playerId:results[0].id,row:a,column:b}).accepted);
     }
@@ -60,13 +65,13 @@ for (const difficulty of ["easy","medium","hard"]) {
 assert.equal(seenEasy.size, easyClubs.size);
 const answerVisibility=avgEasy.reduce((sum,n)=>sum+n,0)/avgEasy.length;
 assert(answerVisibility>=20,`Only ${answerVisibility} cells have a familiar answer on an average board`);
-console.log(`Easy: ${answerVisibility.toFixed(1)}/25 cells on average have a curated name, with one top club on both axes.`);
+console.log(`Easy: ${answerVisibility.toFixed(1)}/25 cells on average have a curated name, with all three top clubs present.`);
 assert(covered.size>=30,`Only ${covered.size} different clubs appeared`);
-assert(signatures.size>=240,`Only ${signatures.size} different boards appeared`);
+assert(signatures.size>=180,`Only ${signatures.size} different boards appeared`);
 assert(pairCoverage.has("ADO Den Haag|FC Volendam"),"ADO × Volendam never appeared");
 const liveDutch=vm.runInContext("FootballMindSolo.generateBoard('easy', 'nl')",ctx);
 assert(liveDutch.rows.every(c=>easyClubs.has(c)));
-for(const r of liveDutch.rows)for(const c of liveDutch.columns)assert(options(r,c).length>=8);
+for(const r of liveDutch.rows)for(const c of liveDutch.columns)assert(options(r,c).length>=10);
 vm.runInContext("buildClueIndex()",ctx);
 const world=vm.runInContext("FootballMindSolo.generateBoard('medium')",ctx);
 assert(world.rows.some(c=>!dutchClubs.has(c)),"World default disappeared");
@@ -79,4 +84,4 @@ const saved=[
 ctx.localStorage={getItem:()=>JSON.stringify(saved)};
 assert.equal(vm.runInContext("FootballMindSolo.ranked('medium').map(r=>r.id).join(',')",ctx),"old");
 assert.equal(vm.runInContext("FootballMindSolo.ranked('medium','nl').map(r=>r.id).join(',')",ctx),"nl");
-console.log(`${boardCount*3} Dutch boards, ${boardCount*3*25} valid cells, ${covered.size} clubs, ${signatures.size} board layouts. Easy uses only its 19-club pool and every square has at least 8 valid players; existing international mode and scores unchanged.`);
+console.log(`${boardCount*3} Dutch boards, ${boardCount*3*25} valid cells, ${covered.size} clubs, ${signatures.size} board layouts. Easy uses only its 12-club pool and every square has at least 10 valid players; existing international mode and scores unchanged.`);

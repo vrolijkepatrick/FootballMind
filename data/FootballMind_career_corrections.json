@@ -7103,7 +7103,51 @@
     {"id":"TM410425","name":"Yves Bissouma","clubs":["Ajax"],"firstTeamClubs":["Ajax"],"sources":["https://www.fotmob.com/match/5781772"],"identityKey":"yves-bissouma"},
     {"id":"FM-FOTMOB-1667707","name":"Zaid el Bakkali","clubs":["FC Den Bosch"],"firstTeamClubs":["FC Den Bosch"],"sources":["https://www.fotmob.com/match/4509457"],"verifiedSeparateIdentity":true},
     {"id":"FM-FOTMOB-1797143","name":"Zakaria Haddaoui","clubs":["FC Eindhoven"],"firstTeamClubs":["FC Eindhoven"],"sources":["https://www.fotmob.com/match/4827864"],"verifiedSeparateIdentity":true},
-    {"id":"FM-FOTMOB-1553363","name":"Zépiqueno Redmond","clubs":["Feyenoord"],"firstTeamClubs":["Feyenoord"],"sources":["https://www.fotmob.com/match/4508055"],"verifiedSeparateIdentity":true}
+    {"id":"FM-FOTMOB-1553363","name":"Zépiqueno Redmond","clubs":["Feyenoord"],"firstTeamClubs":["Feyenoord"],"sources":["https://www.fotmob.com/match/4508055"],"verifiedSeparateIdentity":true},
+    {
+      "id": "TM708265",
+      "name": "Bradley Barcola",
+      "clubs": [
+        "Liverpool"
+      ],
+      "firstTeamClubs": [
+        "Liverpool"
+      ],
+      "internationalTeams": [
+        "Frankrijk"
+      ],
+      "sources": [
+        "https://www.liverpoolfc.com/news/photos-bradley-barcola-makes-liverpool-debut-against-ipswich",
+        "https://www.fff.fr/equipe-nationale/joueur/10632-barcola-bradley/fiche.html"
+      ]
+    },
+    {
+      "id": "TM3166",
+      "name": "Emmanuel Petit",
+      "aliases": [
+        "Emmanuel Laurent Petit"
+      ],
+      "clubs": [
+        "AS Monaco",
+        "Arsenal",
+        "Barcelona",
+        "Chelsea"
+      ],
+      "firstTeamClubs": [
+        "AS Monaco",
+        "Arsenal",
+        "Barcelona",
+        "Chelsea"
+      ],
+      "internationalTeams": [
+        "Frankrijk"
+      ],
+      "sources": [
+        "https://www.fff.fr/equipe-nationale/joueur/8605-petit-emmanuel/fiche.html",
+        "https://www.arsenal.com/feature/the-wenger-years-a05Ex7F5N6vd",
+        "https://www.transfermarkt.com/emmanuel-petit/profil/spieler/3166"
+      ]
+    }
   ],
   "identityOverrides": {
     "TM451858": {

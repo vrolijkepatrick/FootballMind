@@ -81,3 +81,12 @@ aliassenlijst toegevoegd, zonder jeugd- of reserveteams gelijk te stellen.
 Dezelfde spelstand en scores blijven bewaard. Teams 5×5 houdt de
 oorspronkelijke clubselectie, Solo Nederland houdt zijn eigen selectie.
 Controle: `node tools/audit_solo_wereld.mjs`.
+
+## Afgekeurd antwoord melden
+
+**Dit antwoord klopt wel** verschijnt bij een speler die niet aan de rij- of
+kolomaanwijzing voldoet: onder het bord in Samen/Teams en in de zoekdialoog
+bij Solo. De knop kopieert de geselecteerde speler, de twee aanwijzingen en
+de spelstand. Zonder klembordtoegang verschijnt selecteerbare tekst.
+Er wordt niets verstuurd of opgeslagen en het melden verandert score, klok
+of beurt niet. Controle: `node tools/audit_answer_report.mjs`.

@@ -21,6 +21,9 @@ class Element {
   }
   set innerHTML(value) { this.html = value; this.children = []; }
   get innerHTML() { return this.html || ""; }
+  get firstChild() { return this.children[0] || null; }
+  replaceChildren(...children) { this.children = children; }
+  select() { this.selected = true; }
   appendChild(child) { this.children.push(child); return child; }
   addEventListener(type, listener) { (this.listeners[type] ||= []).push(listener); }
   async dispatch(type, event = {}) { for (const listener of this.listeners[type] || []) await listener(event); }
@@ -32,13 +35,14 @@ class Element {
 }
 
 export function createHarness(database) {
-  const nodes = new Map(["playerSearchModal", "fmPlayerSearchInput", "fmPlayerResults", "fmPlayerSearchPages", "fmPlayerFeedback", "fmPlayerMatchup", "fmPassTurn", "board", "filled", "message"].map((id) => [id, new Element()]));
+  const nodes = new Map(["playerSearchModal", "fmPlayerSearchInput", "fmPlayerResults", "fmPlayerSearchPages", "fmPlayerFeedback", "fmAnswerReport", "fmPlayerAnswerReport", "fmPlayerMatchup", "fmPassTurn", "board", "filled", "message"].map((id) => [id, new Element()]));
   const context = vm.createContext({ FootballMindData: engine, database, console: { log() {}, table() {}, warn() {}, error() {} },
     window: { setTimeout() {} }, setTimeout() {}, TextEncoder,
-    document: { getElementById: (id) => nodes.get(id) || null, createElement: (tag) => new Element(tag), querySelector: () => null }
+    document: { getElementById: (id) => nodes.get(id) || null, createElement: (tag) => new Element(tag), querySelector: () => null, addEventListener() {} }
   });
   const script = fs.readFileSync(new URL("../game/script.js", import.meta.url), "utf8");
   vm.runInContext(script.slice(0, script.indexOf('getElement("newGame").addEventListener')), context);
+  vm.runInContext(fs.readFileSync(new URL("../game/answer-report.js", import.meta.url), "utf8"), context);
   vm.runInContext(`
     state.database = database; hydratePrebuiltGameIndexes(database);
     updateTurnUI = () => {}; hydratePlayerPhoto = () => {}; resolvePlayerPhoto = async () => "";

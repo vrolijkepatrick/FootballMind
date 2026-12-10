@@ -9408,13 +9408,15 @@
       "id": "TM1186245",
       "name": "Víctor Valdepeñas",
       "firstTeamClubs": [
-        "Fiorentina"
+        "Fiorentina",
+        "Real Madrid"
       ],
       "sources": [
         "https://www.fotmob.com/teams/8535/transfers/fiorentina",
         "https://www.fotmob.com/players/1712399/valde",
         "https://www.realmadrid.com/en-US/football/academy/juvenil-a/victor-valdepenas-talavera",
-        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://www.laliga.com/es-US/partido/temporada-2025-2026-laliga-ea-sports-deportivo-alaves-real-madrid-16"
       ],
       "aliases": [
         "Valde"

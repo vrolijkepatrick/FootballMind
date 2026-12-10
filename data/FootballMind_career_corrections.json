@@ -9405,20 +9405,17 @@
       ]
     },
     {
-      "id": "FM-FOTMOB-1712399",
+      "id": "TM1186245",
       "name": "Víctor Valdepeñas",
       "firstTeamClubs": [
-        "Fiorentina",
-        "Real Madrid"
+        "Fiorentina"
       ],
       "sources": [
         "https://www.fotmob.com/teams/8535/transfers/fiorentina",
         "https://www.fotmob.com/players/1712399/valde",
-        "https://theanalyst.com/players/8262/valde",
+        "https://www.realmadrid.com/en-US/football/academy/juvenil-a/victor-valdepenas-talavera",
         "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
       ],
-      "verifiedSeparateIdentity": true,
-      "internationalTeams": [],
       "aliases": [
         "Valde"
       ]

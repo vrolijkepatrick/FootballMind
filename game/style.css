@@ -240,6 +240,24 @@ button{cursor:pointer}
 #message{color:#e8c56a;font-weight:700}
 .fm-hidden-counter{display:none}
 
+.fm-answer-report:not([hidden]){
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;
+  margin:4px 0 7px;padding:0 4px;color:#ffe9b2;text-align:left;
+}
+.fm-answer-report button{
+  min-height:40px;padding:6px 11px;border:1px solid #aa8749;border-radius:7px;
+  background:#251b14;color:#ffe9b2;font:700 13px/1.35 Arial,sans-serif;cursor:pointer;
+}
+.fm-answer-report button:hover{background:#3d2c1a}
+.fm-answer-report button:focus-visible,.fm-answer-report textarea:focus-visible{outline:2px solid #f3d37a;outline-offset:2px}
+.fm-answer-report p{margin:0;color:#ead4a6;font:13px/1.4 Arial,sans-serif}
+.fm-answer-report textarea{
+  box-sizing:border-box;width:100%;padding:8px 10px;border:1px solid #aa8749;border-radius:7px;
+  background:#17130f;color:#fff4d2;font:14px/1.4 Arial,sans-serif;resize:vertical;
+}
+.fm-player-dialog .fm-answer-report{justify-content:center;text-align:center;padding:0}
+.fm-player-dialog .fm-answer-report p{flex-basis:100%}
+
 .fm-bottom-nav{
   display:grid;grid-template-columns:1.15fr 1.15fr .8fr .8fr;gap:8px;margin-top:10px;
 }
@@ -854,3 +872,5 @@ body{
   #fmMissedAnswers,#fmDuelStatistics,#fmSoloLeaderboard {max-width:calc(100vw - 16px);max-height:90dvh;padding:16px !important}
 }
 
+
+.fm-player-dialog .fm-player-feedback:empty{display:none}

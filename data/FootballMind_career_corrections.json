@@ -11362,15 +11362,22 @@
       "id": "LEGEND-HWANG-HEE-CHAN",
       "name": "Hwang Hee-chan",
       "firstTeamClubs": [
-        "Schalke 04"
+        "Schalke 04",
+        "Wolverhampton Wanderers",
+        "Hamburger SV",
+        "RB Salzburg"
       ],
       "sources": [
         "https://www.fotmob.com/teams/10189/transfers/schalke-04",
         "https://www.fotmob.com/players/620026/hwang-hee-chan",
-        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
+        "https://schalke04.de/en/team/hwang-loan-2627/"
       ],
       "aliases": [
         "Hee-Chan Hwang"
+      ],
+      "internationalTeams": [
+        "Zuid-Korea"
       ]
     },
     {

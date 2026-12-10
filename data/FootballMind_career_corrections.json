@@ -7147,6 +7147,5199 @@
         "https://www.arsenal.com/feature/the-wenger-years-a05Ex7F5N6vd",
         "https://www.transfermarkt.com/emmanuel-petit/profil/spieler/3166"
       ]
+    },
+    {
+      "id": "TM655006",
+      "name": "Diego Moreira",
+      "firstTeamClubs": [
+        "AC Milan"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8564/transfers/ac-milan",
+        "https://www.fotmob.com/players/1342754/diego-moreira",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM550550",
+      "name": "Gonçalo Ramos",
+      "firstTeamClubs": [
+        "AC Milan"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8564/transfers/ac-milan",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM618341",
+      "name": "Mario Gila",
+      "firstTeamClubs": [
+        "AC Milan"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8564/transfers/ac-milan",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM741238",
+      "name": "Omari Hutchinson",
+      "firstTeamClubs": [
+        "AC Milan"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8564/transfers/ac-milan",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1179195",
+      "name": "Sankhoun Diawara",
+      "firstTeamClubs": [
+        "AC Milan"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8564/transfers/ac-milan",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM668587",
+      "name": "Nazinho",
+      "firstTeamClubs": [
+        "AS Monaco"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9829/transfers/as-monaco",
+        "https://www.fotmob.com/players/1239590/flavio-nazinho",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ],
+      "aliases": [
+        "Flávio Nazinho"
+      ]
+    },
+    {
+      "id": "TM1171981",
+      "name": "Mathys Detourbet",
+      "firstTeamClubs": [
+        "AS Monaco"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9829/transfers/as-monaco",
+        "https://www.fotmob.com/players/1709473/mathys-detourbet",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM659543",
+      "name": "Matthis Abline",
+      "firstTeamClubs": [
+        "AS Monaco"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9829/transfers/as-monaco",
+        "https://www.fotmob.com/players/1250492/matthis-abline",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1111777",
+      "name": "Sadibou Sané",
+      "firstTeamClubs": [
+        "AS Monaco"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9829/transfers/as-monaco",
+        "https://www.fotmob.com/players/1523208/sadibou-sane",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM326029",
+      "name": "Donyell Malen",
+      "firstTeamClubs": [
+        "AS Roma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8686/transfers/as-roma",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1337884",
+      "name": "Konstantinos Koulierakis",
+      "firstTeamClubs": [
+        "AS Roma",
+        "Wolfsburg",
+        "PAOK Thessaloniki"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8686/transfers/as-roma",
+        "https://www.fotmob.com/players/1337884/konstantinos-koulierakis",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Griekenland"
+      ]
+    },
+    {
+      "id": "TM575998",
+      "name": "Leonardo Balerdi",
+      "firstTeamClubs": [
+        "AS Roma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8686/transfers/as-roma",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM133179",
+      "name": "Marten de Roon",
+      "firstTeamClubs": [
+        "AS Roma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8686/transfers/as-roma",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM424042",
+      "name": "Nahuel Molina",
+      "firstTeamClubs": [
+        "AS Roma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8686/transfers/as-roma",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM957653",
+      "name": "Rodrigo Mora",
+      "firstTeamClubs": [
+        "AS Roma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8686/transfers/as-roma",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM849520",
+      "name": "Santiago Castro",
+      "firstTeamClubs": [
+        "AS Roma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8686/transfers/as-roma",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM621993",
+      "name": "Andrew Omobamidele",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://www.fotmob.com/players/1050822/andrew-omobamidele",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM536507",
+      "name": "Giulian Biancone",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM534161",
+      "name": "Ilias Koutsoupias",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM671548",
+      "name": "Lukas Ambros",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "aliases": [
+        "Lukás Ambros"
+      ]
+    },
+    {
+      "id": "TM412829",
+      "name": "Léo Pétrot",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://www.fotmob.com/players/708457/leo-petrot",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM574569",
+      "name": "Marten Winkler",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM461512",
+      "name": "Oleg Reabciuk",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://www.fotmob.com/players/824634/oleg-reabciuk",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM527896",
+      "name": "Oliver Antman",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1338495",
+      "name": "Romeo Amané",
+      "firstTeamClubs": [
+        "Anderlecht",
+        "Rapid Wien",
+        "Häcken"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://www.fotmob.com/players/1338495/romeo-amane",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM667995",
+      "name": "Tawfik Bentayeb",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://www.fotmob.com/players/1436306/tawfik-bentayeb",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM647384",
+      "name": "Thelo Aasgaard",
+      "firstTeamClubs": [
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8635/transfers/anderlecht",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM520624",
+      "name": "Bruno Guimarães",
+      "firstTeamClubs": [
+        "Arsenal"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9825/transfers/arsenal",
+        "https://www.fotmob.com/players/850354/bruno-guimaraes",
+        "https://www.premierleague.com/en/news/4713394/match-report",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM451677",
+      "name": "Christos Tzolis",
+      "firstTeamClubs": [
+        "Arsenal"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9825/transfers/arsenal",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM413403",
+      "name": "Ezri Konsa",
+      "firstTeamClubs": [
+        "Arsenal"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9825/transfers/arsenal",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM542586",
+      "name": "Illan Meslier",
+      "firstTeamClubs": [
+        "Arsenal"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9825/transfers/arsenal",
+        "https://www.fotmob.com/players/952029/illan-meslier"
+      ]
+    },
+    {
+      "id": "TM477758",
+      "name": "Aaron Wan-Bissaka",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM811779",
+      "name": "Alejandro Garnacho",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1185888",
+      "name": "Ibrahim Mbaye",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM927353",
+      "name": "Johan Manzambi",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://www.fotmob.com/players/1520063/johan-manzambi",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM735570",
+      "name": "João Gomes",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM153084",
+      "name": "Leon Goretzka",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1051097",
+      "name": "Matteo Ruggeri",
+      "firstTeamClubs": [
+        "Aston Villa",
+        "Atlético Madrid",
+        "Atalanta",
+        "Salernitana"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://www.fotmob.com/players/1051097/matteo-ruggeri",
+        "https://next.avfc.co.uk/teams/mens/matteoruggeri",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Italy"
+      ]
+    },
+    {
+      "id": "TM776890",
+      "name": "Nicolas Jackson",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM503977",
+      "name": "Taylor Harwood-Bellis",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM432298",
+      "name": "Zion Suzuki",
+      "firstTeamClubs": [
+        "Aston Villa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10252/transfers/aston-villa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM400489",
+      "name": "Eljif Elmas",
+      "firstTeamClubs": [
+        "Atalanta"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8524/transfers/atalanta",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM358008",
+      "name": "Gianluca Gaetano",
+      "firstTeamClubs": [
+        "Atalanta"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8524/transfers/atalanta",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM672381",
+      "name": "Jonathan Rowe",
+      "firstTeamClubs": [
+        "Atalanta"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8524/transfers/atalanta",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM698259",
+      "name": "Thomas Kristensen",
+      "firstTeamClubs": [
+        "Atalanta"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8524/transfers/atalanta",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM193082",
+      "name": "Alejandro Grimaldo",
+      "firstTeamClubs": [
+        "Atlético Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9906/transfers/atletico-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM355915",
+      "name": "Cristian Romero",
+      "firstTeamClubs": [
+        "Atlético Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9906/transfers/atletico-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM533738",
+      "name": "Jonathan David",
+      "firstTeamClubs": [
+        "Atlético Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9906/transfers/atletico-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM557149",
+      "name": "Kang-in Lee",
+      "firstTeamClubs": [
+        "Atlético Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9906/transfers/atletico-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ],
+      "aliases": [
+        "Kang-In Lee"
+      ]
+    },
+    {
+      "id": "TM461496",
+      "name": "Morten Hjulmand",
+      "firstTeamClubs": [
+        "Atlético Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9906/transfers/atletico-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM503733",
+      "name": "Anthony Gordon",
+      "firstTeamClubs": [
+        "Barcelona"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8634/transfers/barcelona",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM205927",
+      "name": "Dominik Livakovic",
+      "firstTeamClubs": [
+        "Barcelona"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8634/transfers/barcelona",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ],
+      "aliases": [
+        "Dominik Livaković"
+      ]
+    },
+    {
+      "id": "TM363205",
+      "name": "Gabriel Jesus",
+      "firstTeamClubs": [
+        "Barcelona"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8634/transfers/barcelona",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM496094",
+      "name": "Karim Adeyemi",
+      "firstTeamClubs": [
+        "Barcelona"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8634/transfers/barcelona",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM357565",
+      "name": "Rodri",
+      "firstTeamClubs": [
+        "Barcelona"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8634/transfers/barcelona",
+        "https://www.fotmob.com/players/675088/rodri",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM952282",
+      "name": "Afonso Moreira",
+      "firstTeamClubs": [
+        "Bayer Leverkusen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8178/transfers/bayer-leverkusen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM474800",
+      "name": "Facundo Medina",
+      "firstTeamClubs": [
+        "Bayer Leverkusen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8178/transfers/bayer-leverkusen",
+        "https://www.fotmob.com/players/812652/facundo-medina",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM711980",
+      "name": "Guéla Doué",
+      "firstTeamClubs": [
+        "Bayer Leverkusen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8178/transfers/bayer-leverkusen",
+        "https://www.fotmob.com/players/1395704/guela-doue",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM525299",
+      "name": "Miguel Gutiérrez",
+      "firstTeamClubs": [
+        "Bayer Leverkusen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8178/transfers/bayer-leverkusen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM395516",
+      "name": "Moussa Diaby",
+      "firstTeamClubs": [
+        "Bayer Leverkusen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8178/transfers/bayer-leverkusen",
+        "https://www.fotmob.com/players/923498/moussa-diaby",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1798782",
+      "name": "Bara Ndiaye",
+      "firstTeamClubs": [
+        "Bayern München"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9823/transfers/bayern-munchen",
+        "https://www.fotmob.com/players/1798782/bara-ndiaye",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Senegal"
+      ]
+    },
+    {
+      "id": "TM702869",
+      "name": "Ismael Saibari",
+      "firstTeamClubs": [
+        "Bayern München"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9823/transfers/bayern-munchen",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM691892",
+      "name": "Nathaniel Brown",
+      "firstTeamClubs": [
+        "Bayern München"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9823/transfers/bayern-munchen",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM867137",
+      "name": "Alessandro Circati",
+      "firstTeamClubs": [
+        "Benfica"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9772/transfers/benfica",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM994536",
+      "name": "Claudio Echeverri",
+      "firstTeamClubs": [
+        "Benfica"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9772/transfers/benfica",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM182904",
+      "name": "Clément Lenglet",
+      "firstTeamClubs": [
+        "Benfica"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9772/transfers/benfica",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM407098",
+      "name": "Jakub Kaminski",
+      "firstTeamClubs": [
+        "Benfica"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9772/transfers/benfica",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "aliases": [
+        "Jakub Kamiński"
+      ]
+    },
+    {
+      "id": "TM649317",
+      "name": "Jhon Durán",
+      "firstTeamClubs": [
+        "Benfica"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9772/transfers/benfica",
+        "https://www.fotmob.com/players/1088066/jhon-duran",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM257455",
+      "name": "João Palhinha",
+      "firstTeamClubs": [
+        "Benfica"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9772/transfers/benfica",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM541134",
+      "name": "Souffian El Karouani",
+      "firstTeamClubs": [
+        "Benfica"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9772/transfers/benfica",
+        "https://www.fotmob.com/players/1079500/souffian-el-karouani",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM195778",
+      "name": "Alexander Nübel",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM576033",
+      "name": "Doğan Alemdar",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM357498",
+      "name": "Dušan Vlahović",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://www.fotmob.com/players/737857/dusan-vlahovic",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM718303",
+      "name": "Ernest Poku",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM571607",
+      "name": "Fabio Miretti",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM947360",
+      "name": "Kassoum Ouattara",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM144028",
+      "name": "Leandro Trossard",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM244940",
+      "name": "Salih Özcan",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM958647",
+      "name": "Ümit Akdağ",
+      "firstTeamClubs": [
+        "Beşiktaş"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1642084",
+      "name": "İlhan Fakılı",
+      "firstTeamClubs": [
+        "Beşiktaş",
+        "Clermont Foot"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10188/transfers/besiktas",
+        "https://www.fotmob.com/players/1642084/ilhan-fakl",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Turkije"
+      ]
+    },
+    {
+      "id": "TM890719",
+      "name": "Ethan Nwaneri",
+      "firstTeamClubs": [
+        "Borussia Dortmund"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9789/transfers/borussia-dortmund",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1215014",
+      "name": "Giannis Konstantelias",
+      "firstTeamClubs": [
+        "Borussia Dortmund",
+        "PAOK Thessaloniki",
+        "Eupen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9789/transfers/borussia-dortmund",
+        "https://www.fotmob.com/players/1215014/giannis-konstantelias",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Griekenland"
+      ]
+    },
+    {
+      "id": "TM1075577",
+      "name": "Joane Gadou",
+      "firstTeamClubs": [
+        "Borussia Dortmund"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9789/transfers/borussia-dortmund",
+        "https://www.fotmob.com/players/1479742/joane-gadou",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM408574",
+      "name": "Joey Veerman",
+      "firstTeamClubs": [
+        "Borussia Dortmund"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9789/transfers/borussia-dortmund",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1750565",
+      "name": "Kauã Prates",
+      "firstTeamClubs": [
+        "Borussia Dortmund",
+        "Cruzeiro"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9789/transfers/borussia-dortmund",
+        "https://www.fotmob.com/players/1750565/kaua-prates",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM990148",
+      "name": "Konstantinos Karetsas",
+      "firstTeamClubs": [
+        "Borussia Dortmund"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9789/transfers/borussia-dortmund",
+        "https://www.fotmob.com/players/1536436/konstantinos-karetsas",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM387191",
+      "name": "Daiki Hashioka",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM90317",
+      "name": "Daniel Batz",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://www.fotmob.com/players/212873/daniel-batz",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM604358",
+      "name": "David Herold",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM383362",
+      "name": "Enzo Leopold",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://www.fotmob.com/players/1301517/enzo-leopold"
+      ]
+    },
+    {
+      "id": "TM667251",
+      "name": "Hugo Bolin",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM322073",
+      "name": "Isac Lidberg",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://www.fotmob.com/players/655095/isac-lidberg",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1118874",
+      "name": "Jan Leszczynski",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "aliases": [
+        "Jan Leszczyński"
+      ]
+    },
+    {
+      "id": "TM336012",
+      "name": "Nicolas Kühn",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://www.fotmob.com/players/888745/nicolas-gerrit-kuhn",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "aliases": [
+        "Nicolas-Gerrit Kühn"
+      ]
+    },
+    {
+      "id": "TM467250",
+      "name": "Yukhym Konoplya",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM957526",
+      "name": "Zento Uno",
+      "firstTeamClubs": [
+        "Borussia Mönchengladbach"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9788/transfers/borussia-monchengladbach",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM948279",
+      "name": "Chema Andrés",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM539252",
+      "name": "Costinha",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM703408",
+      "name": "Femi Azeez",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM750903",
+      "name": "Jaouen Hadjam",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://www.fotmob.com/players/1178324/jaouen-hadjam",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM892160",
+      "name": "Luka Vuskovic",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "aliases": [
+        "Luka Vušković"
+      ]
+    },
+    {
+      "id": "TM438961",
+      "name": "Michael Svoboda",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM410708",
+      "name": "Pascal Struijk",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1252132",
+      "name": "Promise David",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion",
+        "Union St.Gilloise",
+        "Nõmme JK Kalju",
+        "Sirens FC",
+        "Valletta"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://www.fotmob.com/players/1252132/promise-david",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Canada"
+      ]
+    },
+    {
+      "id": "TM1421433",
+      "name": "Zadok Yohanna",
+      "firstTeamClubs": [
+        "Brighton & Hove Albion"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10204/transfers/brighton-hove-albion",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1576597",
+      "name": "Camilo Durán",
+      "firstTeamClubs": [
+        "Celtic",
+        "Qarabağ FK",
+        "Portimonense",
+        "SC Lusitânia"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://www.fotmob.com/players/1576597/camilo-duran",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Colombia"
+      ]
+    },
+    {
+      "id": "TM620164",
+      "name": "Haissem Hassan",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM313094",
+      "name": "Jordan Lotomba",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1643772",
+      "name": "Joël van den Berg",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM542877",
+      "name": "Kasper Høgh",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://www.fotmob.com/players/934960/kasper-waarts-hgh",
+        "https://www.fotmob.com/players/934960/kasper-waarts-hogh",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "aliases": [
+        "Kasper Waarts Høgh"
+      ]
+    },
+    {
+      "id": "TM1108471",
+      "name": "Landon Emenalo",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://www.fotmob.com/players/1677143/landon-emenalo",
+        "https://www.chelseafc.com/en/news/article/landon-emenalo-completes-loan-move",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM720948",
+      "name": "Mika Baur",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://www.fotmob.com/players/1329169/mika-baur",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM514888",
+      "name": "Oliver Sørensen",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM110864",
+      "name": "Sam Johnstone",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM982097",
+      "name": "Shumaira Mheuka",
+      "firstTeamClubs": [
+        "Celtic"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9925/transfers/celtic",
+        "https://www.fotmob.com/players/1346113/shumaira-mheuka",
+        "https://www.chelseafc.com/en/news/article/shumaira-mheuka-signs-new-chelsea-contract-and-joins-celtic-on-loan",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM67063",
+      "name": "Danny Welbeck",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM559328",
+      "name": "Emmanuel Emegha",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://www.fotmob.com/players/1183148/emanuel-emegha",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "aliases": [
+        "Emanuel Emegha"
+      ]
+    },
+    {
+      "id": "TM111873",
+      "name": "Emiliano Martínez",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://www.fotmob.com/players/268375/emiliano-martinez",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM61651",
+      "name": "Jordan Henderson",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://www.fotmob.com/players/156008/jordan-henderson",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM895937",
+      "name": "Marco Palestra",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM434224",
+      "name": "Maxence Lacroix",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM503743",
+      "name": "Morgan Rogers",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM596122",
+      "name": "Pep Chavarría",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM849410",
+      "name": "Valentín Barco",
+      "firstTeamClubs": [
+        "Chelsea"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8455/transfers/chelsea",
+        "https://www.fotmob.com/players/1272440/valentin-barco",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1129950",
+      "name": "Andrej Vasovic",
+      "firstTeamClubs": [
+        "Club Brugge"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8342/transfers/club-brugge",
+        "https://www.fotmob.com/players/1691828/andrej-vasovic",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ],
+      "aliases": [
+        "Andrej Vasović"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1612843",
+      "name": "Cheveyo Tsawa",
+      "firstTeamClubs": [
+        "Club Brugge",
+        "FC Zürich"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8342/transfers/club-brugge",
+        "https://www.fotmob.com/players/1612843/cheveyo-tsawa",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM698164",
+      "name": "Freddie Potts",
+      "firstTeamClubs": [
+        "Club Brugge"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8342/transfers/club-brugge",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM706963",
+      "name": "Han-beom Lee",
+      "firstTeamClubs": [
+        "Club Brugge"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8342/transfers/club-brugge",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ],
+      "aliases": [
+        "Han-Beom Lee"
+      ]
+    },
+    {
+      "id": "TM1301775",
+      "name": "Jan Virgili",
+      "firstTeamClubs": [
+        "Club Brugge"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8342/transfers/club-brugge",
+        "https://www.fotmob.com/players/1690093/jan-virgili",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM654918",
+      "name": "Matteo Dams",
+      "firstTeamClubs": [
+        "Club Brugge"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8342/transfers/club-brugge",
+        "https://www.fotmob.com/players/1315821/matteo-dams",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM42205",
+      "name": "Yann Sommer",
+      "firstTeamClubs": [
+        "Club Brugge"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8342/transfers/club-brugge",
+        "https://www.fotmob.com/players/41618/yann-sommer",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1477878",
+      "name": "Anan Khalaili",
+      "firstTeamClubs": [
+        "Crystal Palace",
+        "Union St.Gilloise",
+        "Maccabi Haifa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://www.fotmob.com/players/1477878/anan-khalaili",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Israël"
+      ]
+    },
+    {
+      "id": "TM386047",
+      "name": "Axel Disasi",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM881116",
+      "name": "Darío Osorio",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM584769",
+      "name": "Dwight McNeil",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM500689",
+      "name": "Evann Guessand",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1077175",
+      "name": "Honest Ahanor",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM420213",
+      "name": "Quinten Timber",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://www.fotmob.com/players/970563/quinten-timber",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM331560",
+      "name": "Takehiro Tomiyasu",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://www.fotmob.com/players/664444/takehiro-tomiyasu",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1455818",
+      "name": "Zavier Gozo",
+      "firstTeamClubs": [
+        "Crystal Palace",
+        "Real Monarchs SLC",
+        "Real Salt Lake"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://www.fotmob.com/players/1455818/zavier-gozo",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Verenigde Staten"
+      ]
+    },
+    {
+      "id": "TM331505",
+      "name": "Óscar Mingueza",
+      "firstTeamClubs": [
+        "Crystal Palace"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9826/transfers/crystal-palace",
+        "https://www.fotmob.com/players/952095/oscar-mingueza",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM485960",
+      "name": "Lilian Brassier",
+      "firstTeamClubs": [
+        "Eintracht Frankfurt"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9810/transfers/eintracht-frankfurt",
+        "https://www.fotmob.com/players/1073941/lilian-brassier",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1690128",
+      "name": "Malik Pimpong",
+      "firstTeamClubs": [
+        "Eintracht Frankfurt"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9810/transfers/eintracht-frankfurt",
+        "https://www.fotmob.com/players/1690128/malik-pimpong",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM526845",
+      "name": "Noah Atubolu",
+      "firstTeamClubs": [
+        "Eintracht Frankfurt"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9810/transfers/eintracht-frankfurt",
+        "https://www.fotmob.com/players/1281100/noah-atubolu",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM904974",
+      "name": "Noel Aseko",
+      "firstTeamClubs": [
+        "Eintracht Frankfurt"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9810/transfers/eintracht-frankfurt",
+        "https://www.fotmob.com/players/1596359/noel-aseko",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "aliases": [
+        "Noël Aséko"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1738366",
+      "name": "Otávio Manoel Galdino Fernandes",
+      "firstTeamClubs": [
+        "Eintracht Frankfurt",
+        "Estrela da Amadora",
+        "Camboriú FC"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9810/transfers/eintracht-frankfurt",
+        "https://www.fotmob.com/players/1738366/otavio",
+        "https://en.eintracht.de/news/otavio-verstaerkt-eintracht-frankfurt-178385/",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [],
+      "aliases": [
+        "Otávio"
+      ]
+    },
+    {
+      "id": "TM699783",
+      "name": "Raphael Onyedika",
+      "firstTeamClubs": [
+        "Eintracht Frankfurt"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9810/transfers/eintracht-frankfurt",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM285845",
+      "name": "Ainsley Maitland-Niles",
+      "firstTeamClubs": [
+        "Everton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8668/transfers/everton",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM470607",
+      "name": "Brennan Johnson",
+      "firstTeamClubs": [
+        "Everton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8668/transfers/everton",
+        "https://www.fotmob.com/players/1076756/brennan-johnson",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM148367",
+      "name": "Christian Nørgaard",
+      "firstTeamClubs": [
+        "Everton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8668/transfers/everton",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM538216",
+      "name": "Hayden Hackney",
+      "firstTeamClubs": [
+        "Everton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8668/transfers/everton",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM936874",
+      "name": "Tyrique George",
+      "firstTeamClubs": [
+        "Everton"
+      ],
+      "sources": [
+        "https://www.evertonfc.com/news/2026/july/06/george-signs-for-everton-on-permanent-deal/",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM705121",
+      "name": "Márk Csinger",
+      "firstTeamClubs": [
+        "FC Groningen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8674/transfers/fc-groningen",
+        "https://www.fotmob.com/players/1436365/mark-csinger",
+        "https://data.fotmob.com/stats/57/season/36577/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM930390",
+      "name": "Nikolas Brandis",
+      "firstTeamClubs": [
+        "FC Groningen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8674/transfers/fc-groningen",
+        "https://www.fotmob.com/players/1645652/nikolas-brandis",
+        "https://data.fotmob.com/stats/57/season/36577/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1665982",
+      "name": "Gabriel Mec",
+      "firstTeamClubs": [
+        "FC Porto",
+        "Grêmio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9773/transfers/fc-porto",
+        "https://www.fotmob.com/players/1665982/gabriel-mec",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM365394",
+      "name": "In-beom Hwang",
+      "firstTeamClubs": [
+        "FC Porto"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9773/transfers/fc-porto",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ],
+      "aliases": [
+        "In-Beom Hwang"
+      ]
+    },
+    {
+      "id": "TM552955",
+      "name": "Santiago Gimenez",
+      "firstTeamClubs": [
+        "FC Porto"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9773/transfers/fc-porto",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ],
+      "aliases": [
+        "Santiago Giménez"
+      ]
+    },
+    {
+      "id": "TM182893",
+      "name": "Seko Fofana",
+      "firstTeamClubs": [
+        "FC Porto"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9773/transfers/fc-porto",
+        "https://www.fotmob.com/players/602211/seko-fofana",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM107259",
+      "name": "Souza",
+      "firstTeamClubs": [
+        "FC Porto"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9773/transfers/fc-porto",
+        "https://www.fotmob.com/players/1636513/souza",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "LEGEND-SERGIO-PADT",
+      "name": "Sergio Padt",
+      "firstTeamClubs": [
+        "FC Utrecht"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9908/transfers/fc-utrecht",
+        "https://www.fotmob.com/players/156553/sergio-padt",
+        "https://data.fotmob.com/stats/57/season/36577/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1113451",
+      "name": "Kojo Peprah Oppong",
+      "firstTeamClubs": [
+        "Fenerbahçe"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8695/transfers/fenerbahce",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM532826",
+      "name": "Mason Greenwood",
+      "firstTeamClubs": [
+        "Fenerbahçe"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8695/transfers/fenerbahce",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM177476",
+      "name": "Nathan Aké",
+      "firstTeamClubs": [
+        "Fenerbahçe"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8695/transfers/fenerbahce",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM96341",
+      "name": "Romelu Lukaku",
+      "firstTeamClubs": [
+        "Fenerbahçe"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8695/transfers/fenerbahce",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM986288",
+      "name": "Sidiki Chérif",
+      "firstTeamClubs": [
+        "Fenerbahçe"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8695/transfers/fenerbahce",
+        "https://www.fotmob.com/players/1524069/sidiki-cherif"
+      ],
+      "aliases": [
+        "Sidiki Cherif"
+      ]
+    },
+    {
+      "id": "TM617060",
+      "name": "Mika Mármol",
+      "firstTeamClubs": [
+        "Feyenoord"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10235/transfers/feyenoord",
+        "https://www.fotmob.com/players/1225450/mika-marmol",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/57/season/36577/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM934527",
+      "name": "Alieu Njie",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM855308",
+      "name": "Arthur Atta",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM595809",
+      "name": "Beto",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1279526",
+      "name": "Christ Inao Oulaï",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1607566",
+      "name": "Franco Mastantuono",
+      "firstTeamClubs": [
+        "Fiorentina",
+        "Real Madrid",
+        "River Plate"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://www.fotmob.com/players/1607566/franco-mastantuono",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Argentina"
+      ]
+    },
+    {
+      "id": "TM537602",
+      "name": "João Mário",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM459128",
+      "name": "Marco Brescianini",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM856530",
+      "name": "Mateo Pellegrino",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM426620",
+      "name": "Pedro Gonçalves",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM568559",
+      "name": "Radu Drăgușin",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1186245",
+      "name": "Víctor Valdepeñas",
+      "firstTeamClubs": [
+        "Fiorentina",
+        "Real Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://www.fotmob.com/players/1712399/valde",
+        "https://www.realmadrid.com/en-US/football/academy/juvenil-a/victor-valdepenas-talavera",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://www.laliga.com/es-US/partido/temporada-2025-2026-laliga-ea-sports-deportivo-alaves-real-madrid-16"
+      ],
+      "aliases": [
+        "Valde"
+      ]
+    },
+    {
+      "id": "TM950393",
+      "name": "Viery",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM627626",
+      "name": "Wilfried Gnonto",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM741257",
+      "name": "Álex Jiménez",
+      "firstTeamClubs": [
+        "Fiorentina"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8535/transfers/fiorentina",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1504343",
+      "name": "Aleksey Batrakov",
+      "firstTeamClubs": [
+        "Galatasaray",
+        "Lokomotiv Moscow"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8637/transfers/galatasaray",
+        "https://www.fotmob.com/players/1504343/aleksey-batrakov",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Rusland"
+      ]
+    },
+    {
+      "id": "TM1063292",
+      "name": "Deniz Gül",
+      "firstTeamClubs": [
+        "Galatasaray"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8637/transfers/galatasaray",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM787912",
+      "name": "El Chadaille Bitshiabu",
+      "firstTeamClubs": [
+        "Galatasaray"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8637/transfers/galatasaray",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM711999",
+      "name": "Lesley Ugochukwu",
+      "firstTeamClubs": [
+        "Galatasaray"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8637/transfers/galatasaray",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM357164",
+      "name": "Rafael Leão",
+      "firstTeamClubs": [
+        "Galatasaray"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8637/transfers/galatasaray",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM503866",
+      "name": "Albert Grønbæk",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://www.fotmob.com/players/1133381/albert-grnbk",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM659520",
+      "name": "Bilal Nadir",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM661427",
+      "name": "David Møller Wolfe",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1587901",
+      "name": "Kofi Amoako",
+      "firstTeamClubs": [
+        "Hamburger SV",
+        "Dynamo Dresden",
+        "VfL Osnabrück",
+        "Wolfsburg"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://www.fotmob.com/players/1587901/kofi-amoako",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM814976",
+      "name": "Martin Adeline",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM365172",
+      "name": "Patson Daka",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://www.fotmob.com/players/644459/patson-daka",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM338629",
+      "name": "Sebastiaan Bornauw",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM538874",
+      "name": "Terem Moffi",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM820474",
+      "name": "Zakaria El Ouahdi",
+      "firstTeamClubs": [
+        "Hamburger SV"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9790/transfers/hamburger-sv",
+        "https://www.fotmob.com/players/1287871/zakaria-el-ouahdi",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM433188",
+      "name": "Curtis Jones",
+      "firstTeamClubs": [
+        "Inter"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8636/transfers/inter",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM483348",
+      "name": "Djed Spence",
+      "firstTeamClubs": [
+        "Inter"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8636/transfers/inter",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-364822",
+      "name": "Ivan Provedel",
+      "firstTeamClubs": [
+        "Inter",
+        "Lazio",
+        "Spezia",
+        "Empoli",
+        "Juve Stabia",
+        "Pro Vercelli",
+        "Modena",
+        "Perugia",
+        "Pisa"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8636/transfers/inter",
+        "https://www.fotmob.com/players/364822/ivan-provedel",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM186590",
+      "name": "John Stones",
+      "firstTeamClubs": [
+        "Inter"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8636/transfers/inter",
+        "https://www.fotmob.com/players/263653/john-stones",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM286047",
+      "name": "Guglielmo Vicario",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM934878",
+      "name": "Jeff Ekhator",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM413565",
+      "name": "Jhon Lucumí",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM216569",
+      "name": "Jérémie Boga",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM346551",
+      "name": "Kamil Grabara",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://www.fotmob.com/players/760722/kamil-grabara",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1684401",
+      "name": "Kerim Alajbegović",
+      "firstTeamClubs": [
+        "Juventus",
+        "Salzburg"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://www.fotmob.com/players/1684401/kerim-alajbegovic",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Bosnië en Herzegovina"
+      ]
+    },
+    {
+      "id": "TM455661",
+      "name": "Nick Woltemade",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM568693",
+      "name": "Pape Matar Sarr",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://www.fotmob.com/players/1107280/pape-sarr",
+        "https://www.fotmob.com/players/1107280/pape-matar-sarr",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "aliases": [
+        "Pape Sarr"
+      ]
+    },
+    {
+      "id": "TM251075",
+      "name": "Zeki Çelik",
+      "firstTeamClubs": [
+        "Juventus"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9885/transfers/juventus",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM589128",
+      "name": "Ayase Ueda",
+      "firstTeamClubs": [
+        "LOSC Lille"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8639/transfers/losc-lille",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM864112",
+      "name": "Başar Önal",
+      "firstTeamClubs": [
+        "LOSC Lille"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8639/transfers/losc-lille",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM540664",
+      "name": "Dilane Bakwa",
+      "firstTeamClubs": [
+        "LOSC Lille"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8639/transfers/losc-lille",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM610405",
+      "name": "Maurits Kjærgaard",
+      "firstTeamClubs": [
+        "LOSC Lille"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8639/transfers/losc-lille",
+        "https://www.fotmob.com/players/1070404/maurits-kjrgaard",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1683391",
+      "name": "Orlando Gill",
+      "firstTeamClubs": [
+        "LOSC Lille",
+        "San Lorenzo",
+        "Sportivo San Lorenzo"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8639/transfers/losc-lille",
+        "https://www.fotmob.com/players/1683391/orlando-gill",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Paraguay"
+      ]
+    },
+    {
+      "id": "TM538996",
+      "name": "Tanguy Nianzou",
+      "firstTeamClubs": [
+        "LOSC Lille"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8639/transfers/losc-lille",
+        "https://www.fotmob.com/players/1070617/tanguy-nianzou",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM305947",
+      "name": "Albert Gudmundsson",
+      "firstTeamClubs": [
+        "Lazio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8543/transfers/lazio",
+        "https://www.fotmob.com/players/665188/albert-gumundsson",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "aliases": [
+        "Albert Guðmundsson"
+      ]
+    },
+    {
+      "id": "TM356197",
+      "name": "Alfonso Pedraza",
+      "firstTeamClubs": [
+        "Lazio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8543/transfers/lazio",
+        "https://www.fotmob.com/players/629594/alfonso-pedraza",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM315865",
+      "name": "Andrea Pinamonti",
+      "firstTeamClubs": [
+        "Lazio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8543/transfers/lazio",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM387047",
+      "name": "Danilho Doekhi",
+      "firstTeamClubs": [
+        "Lazio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8543/transfers/lazio",
+        "https://www.fotmob.com/players/724196/danilho-doekhi",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM394300",
+      "name": "Davide Frattesi",
+      "firstTeamClubs": [
+        "Lazio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8543/transfers/lazio",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM357156",
+      "name": "Diogo Leite",
+      "firstTeamClubs": [
+        "Lazio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8543/transfers/lazio",
+        "https://www.fotmob.com/players/824635/diogo-leite",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM371001",
+      "name": "Josip Sutalo",
+      "firstTeamClubs": [
+        "Lazio"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8543/transfers/lazio",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "aliases": [
+        "Josip Šutalo"
+      ]
+    },
+    {
+      "id": "TM279455",
+      "name": "Harry Wilson",
+      "firstTeamClubs": [
+        "Leeds United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8463/transfers/leeds-united",
+        "https://www.fotmob.com/players/494417/harry-wilson",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM566799",
+      "name": "James Trafford",
+      "firstTeamClubs": [
+        "Leeds United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8463/transfers/leeds-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM939964",
+      "name": "Jean-Mattéo Bahoya",
+      "firstTeamClubs": [
+        "Leeds United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8463/transfers/leeds-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM532775",
+      "name": "Melvin Bard",
+      "firstTeamClubs": [
+        "Leeds United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8463/transfers/leeds-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM196813",
+      "name": "Michael Zetterer",
+      "firstTeamClubs": [
+        "Leeds United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8463/transfers/leeds-united",
+        "https://www.fotmob.com/players/432435/michael-zetterer"
+      ]
+    },
+    {
+      "id": "TM192635",
+      "name": "Nico Elvedi",
+      "firstTeamClubs": [
+        "Leeds United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8463/transfers/leeds-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM679423",
+      "name": "Tarik Muharemović",
+      "firstTeamClubs": [
+        "Leeds United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8463/transfers/leeds-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1004301",
+      "name": "Jérémy Jacquet",
+      "firstTeamClubs": [
+        "Liverpool"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8650/transfers/liverpool",
+        "https://www.fotmob.com/players/1473534/jeremy-jacquet",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM480267",
+      "name": "Ronald Araujo",
+      "firstTeamClubs": [
+        "Liverpool"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8650/transfers/liverpool",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM935231",
+      "name": "Víctor Muñoz",
+      "firstTeamClubs": [
+        "Liverpool"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8650/transfers/liverpool",
+        "https://www.fotmob.com/players/1553105/victor-munoz",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1721789",
+      "name": "Allan Elias",
+      "firstTeamClubs": [
+        "Manchester City",
+        "Palmeiras"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8456/transfers/manchester-city",
+        "https://www.fotmob.com/players/1721789/allan",
+        "https://live.mancity.com/news/mens/allan-elias-signs-for-manchester-city-63923773",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Brazil"
+      ],
+      "aliases": [
+        "Allan"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1561552",
+      "name": "Ayyoub Bouaddi",
+      "firstTeamClubs": [
+        "Manchester City",
+        "LOSC Lille"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8456/transfers/manchester-city",
+        "https://www.fotmob.com/players/1561552/ayyoub-bouaddi",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Morocco"
+      ]
+    },
+    {
+      "id": "TM567576",
+      "name": "Elliot Anderson",
+      "firstTeamClubs": [
+        "Manchester City"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8456/transfers/manchester-city",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM648195",
+      "name": "Enzo Fernández",
+      "firstTeamClubs": [
+        "Manchester City"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8456/transfers/manchester-city",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM623570",
+      "name": "Iliman Ndiaye",
+      "firstTeamClubs": [
+        "Manchester City"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8456/transfers/manchester-city",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM743600",
+      "name": "Andrey Santos",
+      "firstTeamClubs": [
+        "Manchester United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10260/transfers/manchester-united",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM973085",
+      "name": "Carlos Baleba",
+      "firstTeamClubs": [
+        "Manchester United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10260/transfers/manchester-united",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM99397",
+      "name": "Karl Darlow",
+      "firstTeamClubs": [
+        "Manchester United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10260/transfers/manchester-united",
+        "https://www.fotmob.com/players/163604/karl-darlow"
+      ]
+    },
+    {
+      "id": "TM249565",
+      "name": "Youri Tielemans",
+      "firstTeamClubs": [
+        "Manchester United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10260/transfers/manchester-united",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM830365",
+      "name": "Alisson Santos",
+      "firstTeamClubs": [
+        "Napoli"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9875/transfers/napoli",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM463603",
+      "name": "Benoît Badiashile",
+      "firstTeamClubs": [
+        "Napoli"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9875/transfers/napoli",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1403328",
+      "name": "Costantino Favasuli",
+      "firstTeamClubs": [
+        "Napoli",
+        "Catanzaro",
+        "Bari",
+        "Ternana"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9875/transfers/napoli",
+        "https://www.fotmob.com/players/1403328/costantino-favasuli",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Italy"
+      ]
+    },
+    {
+      "id": "TM975347",
+      "name": "Aladji Bamba",
+      "firstTeamClubs": [
+        "Newcastle United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM519184",
+      "name": "Amar Dedić",
+      "firstTeamClubs": [
+        "Newcastle United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1067904",
+      "name": "Bazoumana Touré",
+      "firstTeamClubs": [
+        "Newcastle United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://www.fotmob.com/players/1624586/bazoumana-toure",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1438570",
+      "name": "Ewen Jaouen",
+      "firstTeamClubs": [
+        "Newcastle United",
+        "Reims",
+        "Dunkerque",
+        "Rodez"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://www.fotmob.com/players/1438570/ewen-jaouen"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM629773",
+      "name": "Lukas Hornicek",
+      "firstTeamClubs": [
+        "Newcastle United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://www.fotmob.com/players/1186978/lukas-hornicek",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "aliases": [
+        "Lukás Hornícek"
+      ]
+    },
+    {
+      "id": "TM724129",
+      "name": "Matías Fernández-Pardo",
+      "firstTeamClubs": [
+        "Newcastle United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "aliases": [
+        "Matias Fernandez-Pardo"
+      ]
+    },
+    {
+      "id": "TM466805",
+      "name": "Nico González",
+      "firstTeamClubs": [
+        "Newcastle United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1643770",
+      "name": "Sean Steur",
+      "firstTeamClubs": [
+        "Newcastle United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10261/transfers/newcastle-united",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM837619",
+      "name": "Armando González",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1683553",
+      "name": "Balša Popović",
+      "firstTeamClubs": [
+        "Olympiacos",
+        "OFK Beograd",
+        "Kolubara",
+        "FK Grbalj"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/1683553/balsa-popovic",
+        "https://www.olympiacos.org/en/2026/07/03/balsa-popovic-joins-olympiacos/"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Montenegro"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1331597",
+      "name": "Gustavo Puerta",
+      "firstTeamClubs": [
+        "Olympiacos",
+        "Racing Santander",
+        "Hull City",
+        "Bayer Leverkusen",
+        "Bogotá FC"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/1331597/gustavo-puerta",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Colombia"
+      ]
+    },
+    {
+      "id": "TM982575",
+      "name": "Gustavo Sá",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/1395482/gustavo-sa",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM895326",
+      "name": "Joel Roca",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM663244",
+      "name": "Jota Silva",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM387626",
+      "name": "Leon Bailey",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM583404",
+      "name": "Marcus Pedersen",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/935622/marcus-holmgren-pedersen",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "aliases": [
+        "Marcus Holmgren Pedersen"
+      ]
+    },
+    {
+      "id": "TM598399",
+      "name": "Marius Mouandilmadji",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM461701",
+      "name": "Nair Tiknizyan",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/951976/nair-tiknizyan",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM251876",
+      "name": "Pablo Maffeo",
+      "firstTeamClubs": [
+        "Olympiacos",
+        "Valencia"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/673356/pablo-maffeo",
+        "https://www.fotmob.com/teams/10267/transfers/valencia",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM148252",
+      "name": "Remo Freuler",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/201704/remo-freuler",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM85941",
+      "name": "Stefan Ortega",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://www.fotmob.com/players/276729/stefan-ortega",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM958649",
+      "name": "Zinedin Smajlović",
+      "firstTeamClubs": [
+        "Olympiacos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8638/transfers/olympiacos",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM394134",
+      "name": "Felix Bacher",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM819215",
+      "name": "Julien Duranville",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1097113",
+      "name": "Kaïl Boudache",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://www.fotmob.com/players/1896949/kail-boudache",
+        "https://ligue1.com/en/articles/l1_article_5353-who-is-new-lyon-signing-kail-boudache",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM405397",
+      "name": "Keito Nakamura",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://www.fotmob.com/players/887704/keito-nakamura",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM368887",
+      "name": "Loïs Openda",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://www.fotmob.com/players/747767/lois-openda",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM462832",
+      "name": "Mads Bidstrup",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://www.fotmob.com/players/1081025/mads-bidstrup",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1512829",
+      "name": "Mohamed Ouédraogo",
+      "firstTeamClubs": [
+        "Olympique Lyon",
+        "Altach",
+        "Altach Juniors"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://www.fotmob.com/players/1512829/mohamed-ouedraogo",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Burkina Faso"
+      ]
+    },
+    {
+      "id": "TM1275040",
+      "name": "Noham Kamara",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM990637",
+      "name": "Zachary Athekame",
+      "firstTeamClubs": [
+        "Olympique Lyon"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9748/transfers/olympique-lyon",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-SC-salahana001",
+      "name": "Anass Salah-Eddine",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://www.fotmob.com/players/1050838/anass-salah-eddine",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM543513",
+      "name": "Elmin Rastoder",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://www.fotmob.com/players/1347804/elmin-rastoder",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM635336",
+      "name": "Imrân Louza",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM283170",
+      "name": "Iñaki Peña",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1061612",
+      "name": "Kings Kangwa",
+      "firstTeamClubs": [
+        "Panathinaikos",
+        "Hapoel Beer Sheva",
+        "Kortrijk",
+        "FK Crvena Zvezda",
+        "Arsenal Tula"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://www.fotmob.com/players/1061612/kings-kangwa",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Zambia"
+      ]
+    },
+    {
+      "id": "TM354587",
+      "name": "Levi García",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM354340",
+      "name": "Rick van Drongelen",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM111196",
+      "name": "Stefan de Vrij",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://www.fotmob.com/players/188555/stefan-de-vrij",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM623561",
+      "name": "Triantafyllos Tsapras",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://www.fotmob.com/players/1318666/triantafyllos-tsapras",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM564529",
+      "name": "Victor Kristiansen",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM854325",
+      "name": "Étienne Camara",
+      "firstTeamClubs": [
+        "Panathinaikos"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10200/transfers/panathinaikos",
+        "https://www.fotmob.com/players/1222191/etienne-camara",
+        "https://data.fotmob.com/stats/10216/season/47761/mins_played.json",
+        "https://data.fotmob.com/stats/135/season/44734/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM398184",
+      "name": "Ferran Torres",
+      "firstTeamClubs": [
+        "Paris Saint-Germain"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9847/transfers/paris-saint-germain",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ],
+      "aliases": [
+        "Ferrán Torres"
+      ]
+    },
+    {
+      "id": "TM745200",
+      "name": "Maghnes Akliouche",
+      "firstTeamClubs": [
+        "Paris Saint-Germain"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9847/transfers/paris-saint-germain",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM748804",
+      "name": "Mika Godts",
+      "firstTeamClubs": [
+        "Paris Saint-Germain"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9847/transfers/paris-saint-germain",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM668512",
+      "name": "David Romero",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM329145",
+      "name": "Diego Carlos",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM649016",
+      "name": "El Bilal Touré",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM731491",
+      "name": "Franco Carboni",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM814473",
+      "name": "Giovanni Daffara",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://www.fotmob.com/players/1519035/giovanni-daffara",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM633668",
+      "name": "Giovanni Fabbian",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://www.fotmob.com/players/1276505/giovanni-fabbian",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1684415",
+      "name": "Ousmane Diallo",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://www.fotmob.com/players/1684415/ousmane-diallo",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "FM-FOTMOB-1797278",
+      "name": "Thomás de Martis",
+      "firstTeamClubs": [
+        "Parma",
+        "Lanús"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://www.fotmob.com/players/1797278/thomas-de-martis",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM280387",
+      "name": "Vincent Sierro",
+      "firstTeamClubs": [
+        "Parma"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10167/transfers/parma",
+        "https://www.fotmob.com/players/634310/vincent-sierro",
+        "https://data.fotmob.com/stats/55/season/36072/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1130445",
+      "name": "Abdoul Koné",
+      "firstTeamClubs": [
+        "RB Leipzig"
+      ],
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-summer-2026-37051",
+        "https://www.fotmob.com/players/1643776/abdoul-kone",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM700106",
+      "name": "Brajan Gruda",
+      "firstTeamClubs": [
+        "RB Leipzig"
+      ],
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/official-bundesliga-transfer-centre-summer-2026-37051",
+        "https://www.fotmob.com/players/1430151/brajan-gruda",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM938158",
+      "name": "Marc Guiu",
+      "firstTeamClubs": [
+        "RB Leipzig"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/178475/transfers/rb-leipzig",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM842341",
+      "name": "Maxime Estève",
+      "firstTeamClubs": [
+        "RB Leipzig"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/178475/transfers/rb-leipzig",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM901019",
+      "name": "Neil El Aynaoui",
+      "firstTeamClubs": [
+        "RB Leipzig"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/178475/transfers/rb-leipzig",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM467434",
+      "name": "Rocco Reitz",
+      "firstTeamClubs": [
+        "RB Leipzig"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/178475/transfers/rb-leipzig",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM707242",
+      "name": "Badredine Bouanani",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM343475",
+      "name": "Ben Godfrey",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM399162",
+      "name": "Cammy Devlin",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://www.fotmob.com/players/970544/cameron-devlin",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ],
+      "aliases": [
+        "Cameron Devlin"
+      ]
+    },
+    {
+      "id": "TM602781",
+      "name": "Daisuke Yokota",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM570336",
+      "name": "Dan Neil",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://www.fotmob.com/players/982246/daniel-neil",
+        "https://www.fotmob.com/players/982246/dan-neil",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ],
+      "aliases": [
+        "Daniel Neil"
+      ]
+    },
+    {
+      "id": "TM371013",
+      "name": "Ivor Pandur",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM363227",
+      "name": "James Penrice",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM888023",
+      "name": "Kevin Kelsy",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM848682",
+      "name": "Kosta Nedeljkovic",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ],
+      "aliases": [
+        "Kosta Nedeljković"
+      ]
+    },
+    {
+      "id": "TM225744",
+      "name": "Lawrence Shankland",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://www.fotmob.com/players/317544/lawrence-shankland",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1108203",
+      "name": "Min-su Kim",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ],
+      "aliases": [
+        "Min-Su Kim"
+      ]
+    },
+    {
+      "id": "TM1069801",
+      "name": "Olwethu Makhanya",
+      "firstTeamClubs": [
+        "Rangers"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1761677",
+      "name": "Vanja Dragojević",
+      "firstTeamClubs": [
+        "Rangers",
+        "Partizan Beograd"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8548/transfers/rangers",
+        "https://www.fotmob.com/players/1761677/vanja-dragojevic",
+        "https://data.fotmob.com/stats/64/season/36832/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Servië"
+      ]
+    },
+    {
+      "id": "TM341713",
+      "name": "Diego Conde",
+      "firstTeamClubs": [
+        "Real Betis"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8603/transfers/real-betis",
+        "https://www.fotmob.com/players/1022354/diego-conde"
+      ]
+    },
+    {
+      "id": "TM898350",
+      "name": "Facundo Bernal",
+      "firstTeamClubs": [
+        "Real Betis"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8603/transfers/real-betis",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM341264",
+      "name": "Fran García",
+      "firstTeamClubs": [
+        "Real Betis"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8603/transfers/real-betis",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM552655",
+      "name": "Troy Parrott",
+      "firstTeamClubs": [
+        "Real Betis"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8603/transfers/real-betis",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM241641",
+      "name": "Bernardo Silva",
+      "firstTeamClubs": [
+        "Real Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8633/transfers/real-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1063338",
+      "name": "Carlos Espí",
+      "firstTeamClubs": [
+        "Real Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8633/transfers/real-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM321528",
+      "name": "Denzel Dumfries",
+      "firstTeamClubs": [
+        "Real Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8633/transfers/real-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM357119",
+      "name": "Ibrahima Konaté",
+      "firstTeamClubs": [
+        "Real Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8633/transfers/real-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM284857",
+      "name": "Marc Cucurella",
+      "firstTeamClubs": [
+        "Real Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8633/transfers/real-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1390649",
+      "name": "Yan Diomande",
+      "firstTeamClubs": [
+        "Real Madrid"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8633/transfers/real-madrid",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM937955",
+      "name": "Héctor Fort",
+      "firstTeamClubs": [
+        "Real Sociedad"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8560/transfers/real-sociedad",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM910905",
+      "name": "Mamadou Sarr",
+      "firstTeamClubs": [
+        "Real Sociedad"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8560/transfers/real-sociedad",
+        "https://data.fotmob.com/stats/73/season/47759/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM452477",
+      "name": "Junior Adamu",
+      "firstTeamClubs": [
+        "Schalke 04"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10189/transfers/schalke-04",
+        "https://www.fotmob.com/players/882163/chukwubuike-adamu",
+        "https://www.fotmob.com/players/882163/junior-adamu",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "aliases": [
+        "Chukwubuike Adamu"
+      ]
+    },
+    {
+      "id": "LEGEND-HWANG-HEE-CHAN",
+      "name": "Hwang Hee-chan",
+      "firstTeamClubs": [
+        "Schalke 04",
+        "Wolverhampton Wanderers",
+        "Hamburger SV",
+        "RB Salzburg"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10189/transfers/schalke-04",
+        "https://www.fotmob.com/players/620026/hwang-hee-chan",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
+        "https://schalke04.de/en/team/hwang-loan-2627/"
+      ],
+      "aliases": [
+        "Hee-Chan Hwang"
+      ],
+      "internationalTeams": [
+        "Zuid-Korea"
+      ]
+    },
+    {
+      "id": "TM536482",
+      "name": "Junior Dina Ebimbe",
+      "firstTeamClubs": [
+        "Schalke 04"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10189/transfers/schalke-04",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM43824",
+      "name": "Kevin Müller",
+      "firstTeamClubs": [
+        "Schalke 04"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10189/transfers/schalke-04",
+        "https://www.fotmob.com/players/215159/kevin-muller",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM263361",
+      "name": "Maximilian Wöber",
+      "firstTeamClubs": [
+        "Schalke 04"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10189/transfers/schalke-04",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM273132",
+      "name": "Robin Gosens",
+      "firstTeamClubs": [
+        "Schalke 04"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10189/transfers/schalke-04",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM665618",
+      "name": "Satoshi Tanaka",
+      "firstTeamClubs": [
+        "Schalke 04"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10189/transfers/schalke-04",
+        "https://www.fotmob.com/players/1155066/satoshi-tanaka",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM768380",
+      "name": "Arouna Sangante",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://www.fotmob.com/players/1244272/arouna-sangante",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1055220",
+      "name": "Fran González",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://www.fotmob.com/players/1484851/fran-gonzalez"
+      ]
+    },
+    {
+      "id": "TM479648",
+      "name": "Félix Correia",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM405564",
+      "name": "Giorgi Kochorashvili",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM289257",
+      "name": "Jon Guridi",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://www.fotmob.com/players/678192/jon-guridi",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM390688",
+      "name": "Juan Iglesias",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://www.fotmob.com/players/1102289/juan-iglesias",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM945753",
+      "name": "Julio Díaz",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://www.fotmob.com/players/1447089/julio-diaz",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM655012",
+      "name": "Lucas Stassin",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM783373",
+      "name": "Robbie Ure",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM569598",
+      "name": "Youssouf Fofana",
+      "firstTeamClubs": [
+        "Sevilla"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8302/transfers/sevilla",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM861981",
+      "name": "Alan Matturro",
+      "firstTeamClubs": [
+        "Shakhtar Donetsk"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9728/transfers/shakhtar-donetsk",
+        "https://www.fotmob.com/players/1412942/alan-matturro"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1903980",
+      "name": "Bruno Braga Ramos",
+      "firstTeamClubs": [
+        "Shakhtar Donetsk",
+        "Athletico Paranaense"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9728/transfers/shakhtar-donetsk",
+        "https://www.fotmob.com/players/1903980/bruninho",
+        "https://shakhtar.com/en/news/2026/april/18_news/18_bruninho/",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [],
+      "aliases": [
+        "Bruninho"
+      ]
+    },
+    {
+      "id": "TM1089144",
+      "name": "Gabriel Carvalho",
+      "firstTeamClubs": [
+        "Shakhtar Donetsk"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9728/transfers/shakhtar-donetsk",
+        "https://www.fotmob.com/players/1637478/gabriel-carvalho"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1460572",
+      "name": "Gleiker Mendoza",
+      "firstTeamClubs": [
+        "Shakhtar Donetsk",
+        "Kryvbas",
+        "Deportivo Táchira",
+        "Angostura FC"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9728/transfers/shakhtar-donetsk",
+        "https://www.fotmob.com/players/1460572/gleiker-mendoza",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Venezuela"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-510843",
+      "name": "Oleksandr Karavaev",
+      "firstTeamClubs": [
+        "Shakhtar Donetsk",
+        "Dynamo Kyiv",
+        "Zorya",
+        "Fenerbahçe",
+        "PFC Sevastopol"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9728/transfers/shakhtar-donetsk",
+        "https://www.fotmob.com/players/510843/oleksandr-karavaev"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Oekraïne"
+      ]
+    },
+    {
+      "id": "TM343463",
+      "name": "Cyle Larin",
+      "firstTeamClubs": [
+        "Southampton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8466/transfers/southampton",
+        "https://www.fotmob.com/players/544312/cyle-larin",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM468539",
+      "name": "Daniel Peretz",
+      "firstTeamClubs": [
+        "Southampton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8466/transfers/southampton",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM670848",
+      "name": "Divin Mubama",
+      "firstTeamClubs": [
+        "Southampton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8466/transfers/southampton",
+        "https://www.fotmob.com/players/1203658/divin-mubama",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM413843",
+      "name": "Keven Schlotterbeck",
+      "firstTeamClubs": [
+        "Southampton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8466/transfers/southampton",
+        "https://www.fotmob.com/players/900523/keven-schlotterbeck",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM627248",
+      "name": "Lewis Dobbin",
+      "firstTeamClubs": [
+        "Southampton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8466/transfers/southampton",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM933017",
+      "name": "Zach Abbott",
+      "firstTeamClubs": [
+        "Southampton"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8466/transfers/southampton",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1609327",
+      "name": "Ibrahima Ba",
+      "firstTeamClubs": [
+        "Sporting CP",
+        "Famalicão",
+        "Valenciennes"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://www.fotmob.com/players/1609327/ibrahima-ba",
+        "https://www.sporting.pt/pt/noticias/futebol/equipa-principal/2026-07-22/ibrahima-ba-chega-para-reforcar-a-defesa",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": []
+    },
+    {
+      "id": "TM924349",
+      "name": "Issa Doumbia",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1135611",
+      "name": "Jesse Derry",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://www.fotmob.com/players/1526704/jesse-derry",
+        "https://www.chelseafc.com/en/teams/profile/jesse-derry",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM964590",
+      "name": "Kaique Pereira",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1263687",
+      "name": "Moncef Zekri",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://www.fotmob.com/players/1755850/moncef-zekri"
+      ]
+    },
+    {
+      "id": "TM956920",
+      "name": "Nestory Irankunda",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM816135",
+      "name": "Pedro Lima",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://www.fotmob.com/players/1459257/pedro-lima",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM606752",
+      "name": "Rodrigo Zalazar",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://www.fotmob.com/players/1070776/rodrigo-zalazar",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM466801",
+      "name": "Sergi Altimira",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM685657",
+      "name": "Silas Andersen",
+      "firstTeamClubs": [
+        "Sporting CP"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9768/transfers/sporting-cp",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/61/season/40067/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM482769",
+      "name": "Alexis Trouillet",
+      "firstTeamClubs": [
+        "Standard Liège"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9985/transfers/standard-liege",
+        "https://www.fotmob.com/players/1079550/alexis-trouillet",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM452584",
+      "name": "Bruny Nsimba",
+      "firstTeamClubs": [
+        "Standard Liège"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9985/transfers/standard-liege",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM953065",
+      "name": "Rayan Touzghar",
+      "firstTeamClubs": [
+        "Standard Liège"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9985/transfers/standard-liege",
+        "https://www.fotmob.com/players/1669437/rayan-touzghar",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-1384426",
+      "name": "Ryan Fosso",
+      "firstTeamClubs": [
+        "Standard Liège"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9985/transfers/standard-liege",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM656141",
+      "name": "Salieu Drammeh",
+      "firstTeamClubs": [
+        "Standard Liège"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9985/transfers/standard-liege",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM502074",
+      "name": "Sylvester Jasper",
+      "firstTeamClubs": [
+        "Standard Liège"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/9985/transfers/standard-liege",
+        "https://data.fotmob.com/stats/40/season/1000001137/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM234803",
+      "name": "Andrew Robertson",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM576314",
+      "name": "Jan Paul van Hecke",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM469781",
+      "name": "Marcos Senesi",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM74960",
+      "name": "Martin Dúbravka",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://www.fotmob.com/players/72241/martin-dubravka"
+      ]
+    },
+    {
+      "id": "TM880245",
+      "name": "Mateus Fernandes",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM537860",
+      "name": "Mykhaylo Mudryk",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM445939",
+      "name": "Omar Marmoush",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM397033",
+      "name": "Sandro Tonali",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM743591",
+      "name": "Savinho",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://www.fotmob.com/players/1174337/savio",
+        "https://www.fotmob.com/players/1174337/savinho",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ],
+      "aliases": [
+        "Sávio"
+      ]
+    },
+    {
+      "id": "TM258878",
+      "name": "Tosin Adarabioyo",
+      "firstTeamClubs": [
+        "Tottenham Hotspur"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8586/transfers/tottenham-hotspur",
+        "https://data.fotmob.com/stats/47/season/36781/mins_played.json"
+      ]
+    },
+    {
+      "id": "FM-FOTMOB-723148",
+      "name": "Aliou Dieng",
+      "firstTeamClubs": [
+        "Valencia",
+        "Al Ahly SC",
+        "Al Kholood",
+        "MC Alger"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10267/transfers/valencia",
+        "https://www.fotmob.com/players/723148/aliou-dieng",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ],
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Mali"
+      ]
+    },
+    {
+      "id": "TM826224",
+      "name": "Arnau Martínez",
+      "firstTeamClubs": [
+        "Valencia"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10267/transfers/valencia",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM565822",
+      "name": "Harvey Elliott",
+      "firstTeamClubs": [
+        "Valencia"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10267/transfers/valencia",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM420196",
+      "name": "Justin de Haas",
+      "firstTeamClubs": [
+        "Valencia"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10267/transfers/valencia",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ],
+      "aliases": [
+        "Justin De Haas"
+      ]
+    },
+    {
+      "id": "TM790669",
+      "name": "Kayne van Oevelen",
+      "firstTeamClubs": [
+        "Valencia"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10267/transfers/valencia",
+        "https://www.fotmob.com/players/1348497/kayne-van-oevelen"
+      ]
+    },
+    {
+      "id": "TM948169",
+      "name": "Ryunosuke Sato",
+      "firstTeamClubs": [
+        "Valencia"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10267/transfers/valencia",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM819636",
+      "name": "Dzenan Pejcinovic",
+      "firstTeamClubs": [
+        "VfB Stuttgart"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10269/transfers/vfb-stuttgart",
+        "https://www.fotmob.com/players/1366602/dzenan-pejcinovic",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "aliases": [
+        "Dženan Pejčinović"
+      ]
+    },
+    {
+      "id": "TM234029",
+      "name": "Grischa Prömel",
+      "firstTeamClubs": [
+        "VfB Stuttgart"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10269/transfers/vfb-stuttgart",
+        "https://www.fotmob.com/players/625175/grischa-promel",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM710886",
+      "name": "Leo Sauer",
+      "firstTeamClubs": [
+        "VfB Stuttgart"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10269/transfers/vfb-stuttgart",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM842420",
+      "name": "Nathan-Dylan Saliba",
+      "firstTeamClubs": [
+        "Villarreal"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10205/transfers/villarreal",
+        "https://www.fotmob.com/players/1216798/nathan-saliba",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ],
+      "aliases": [
+        "Nathan Saliba"
+      ]
+    },
+    {
+      "id": "TM57071",
+      "name": "Péter Gulácsi",
+      "firstTeamClubs": [
+        "Villarreal"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/10205/transfers/villarreal",
+        "https://data.fotmob.com/stats/42/season/47760/mins_played.json",
+        "https://data.fotmob.com/stats/87/season/38843/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM186374",
+      "name": "Alexander Schlager",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://www.fotmob.com/players/450739/alexander-schlager"
+      ]
+    },
+    {
+      "id": "TM977464",
+      "name": "Arthur",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM243856",
+      "name": "Cedric Itten",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM926763",
+      "name": "Chuki",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM826795",
+      "name": "Dariusz Stalmach",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://www.fotmob.com/players/1276988/dariusz-stalmach",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM490884",
+      "name": "Ludovit Reis",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM821350",
+      "name": "Oskar Wojcik",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ],
+      "aliases": [
+        "Oskar Wójcik"
+      ]
+    },
+    {
+      "id": "TM559324",
+      "name": "Youri Regeer",
+      "firstTeamClubs": [
+        "Werder Bremen"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8697/transfers/werder-bremen",
+        "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM710671",
+      "name": "Adama Boiro",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://www.fotmob.com/players/1331249/adama-boiro",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM565435",
+      "name": "Arne Engels",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM1047280",
+      "name": "Divine Mukasa",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://www.fotmob.com/players/1463282/divine-mukasa",
+        "https://www.whufc.com/en/teams/mens-team/divine-mukasa?page=2&tab=news",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM980787",
+      "name": "Edvin Austbø",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM369962",
+      "name": "Joël Piroe",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM111195",
+      "name": "Joël Veltman",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://www.fotmob.com/players/304455/joel-veltman",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM396638",
+      "name": "Manor Solomon",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
+    },
+    {
+      "id": "TM673492",
+      "name": "Morato",
+      "firstTeamClubs": [
+        "West Ham United"
+      ],
+      "sources": [
+        "https://www.fotmob.com/teams/8654/transfers/west-ham-united",
+        "https://data.fotmob.com/stats/48/season/1000000498/mins_played.json"
+      ]
     }
   ],
   "identityOverrides": {

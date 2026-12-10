@@ -1,0 +1,20 @@
+{
+  "playable_clubs": 69,
+  "transfer_feeds": 69,
+  "league_transfer_feeds": 16,
+  "minutes_feeds": 16,
+  "incoming_rows": 590,
+  "outside_destination_rows_not_audited": 1535,
+  "statuses": {
+    "toevoegen": 372,
+    "bestaand": 107,
+    "nieuw-profiel": 37,
+    "geen-speelminuten-gevonden": 74
+  },
+  "pending_profile_fetch": 0,
+  "as_of": "2026-12-10",
+  "new_profiles": 37,
+  "existing_profiles_changed": 371,
+  "new_playable_club_links": 409,
+  "scope": "Aankomende zomertransfers bij 69 speelbare clubs in Klassiek en internationale Solo"
+}

@@ -2795,6 +2795,12 @@ function showPlayerModalFeedback(message, type = "error") {
   }
 }
 
+function currentAnswerDatabase() {
+  return state.mode === "solo" && state.soloPool === "eng"
+    ? { ...state.database, rules: { ...state.database.rules, allowPlayerReuse: false } }
+    : state.database;
+}
+
 async function submitAnswer(selection = null, options = {}) {
   const attemptedCell = state.selected;
   const input = document.getElementById("fmPlayerSearchInput");
@@ -2806,7 +2812,7 @@ async function submitAnswer(selection = null, options = {}) {
     playerId = candidates.length === 1 ? state.database.players[candidates[0]].id : null;
   }
   const [rowIndex, columnIndex] = (attemptedCell || "").split("-").map(Number);
-  const result = FootballMindData.evaluateAnswer(state.database, {
+  const result = FootballMindData.evaluateAnswer(currentAnswerDatabase(), {
     playerId, query, row: state.rows[rowIndex], column: state.columns[columnIndex],
     cellAvailable: Boolean(attemptedCell && !state.answers[attemptedCell]),
     gameOver: state.gameOver, usedPlayerIds: state.usedPlayerNames
@@ -2816,7 +2822,9 @@ async function submitAnswer(selection = null, options = {}) {
   window.FootballMindLastAnswerDebug = result.debug;
   if (!result.accepted) {
     console.warn("FootballMind antwoord afgewezen", result.debug);
-    if (["row_mismatch", "column_mismatch", "already_used"].includes(result.reason)) {
+    if (result.reason === "already_used" && state.mode === "solo" && state.soloPool === "eng") {
+      showPlayerModalFeedback(result.player.name + " is al gebruikt. Kies een andere speler.");
+    } else if (["row_mismatch", "column_mismatch", "already_used"].includes(result.reason)) {
       const label = result.player?.name || rawName || "Onbekende speler";
       finishWrongAttempt(result.reason === "already_used" ? label + " is al gebruikt" : label, attemptedCell);
     } else {

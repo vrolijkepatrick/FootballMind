@@ -1,4 +1,4 @@
-/* Post-round review for Solo Nederland. It never writes to the game or score. */
+/* Post-round review for Solo Nederland and Solo Engeland. It never writes to the game or score. */
 const FootballMindSoloReview = (() => {
   const issueURL = 'https://github.com/vrolijkepatrick/FootballMind/issues/new';
   const reviewClass = 'fm-solo-review-cell';
@@ -10,14 +10,15 @@ const FootballMindSoloReview = (() => {
   };
 
   function candidates(row, column) {
-    const database = state.database;
+    const database = currentAnswerDatabase();
+    const pool = state.soloPool === 'eng' ? FootballMindSoloWorld : FootballMindSoloNederland;
     const valid = [...new Set(validPlayers(row, column))].filter(player =>
       FootballMindData.evaluateAnswer(database, {
         playerId: player.id, query: player.name, row, column, cellAvailable: true,
         gameOver: false, usedPlayerIds: state.usedPlayerNames
       }).accepted
     );
-    return valid.map(player => ({ player, familiar: FootballMindSoloNederland.isFamiliar(player) }))
+    return valid.map(player => ({ player, familiar: pool.isFamiliar(player) }))
       .sort((a, b) => Number(b.familiar) - Number(a.familiar)
         || (b.player.searchPriority || 0) - (a.player.searchPriority || 0)
         || a.player.name.localeCompare(b.player.name, 'nl'));
@@ -68,7 +69,7 @@ const FootballMindSoloReview = (() => {
         return;
       }
       title.value = 'Spelerscheck: ' + row + ' × ' + column;
-      body.value = 'Speler: ' + player + '\nClubs: ' + row + ' × ' + column + '\nSpelstand: Solo Nederland 5×5\nBron of toelichting (optioneel): ';
+      body.value = 'Speler: ' + player + '\nClubs: ' + row + ' × ' + column + '\nSpelstand: Solo ' + (state.soloPool === 'eng' ? 'Engeland' : 'Nederland') + ' 5×5\nBron of toelichting (optioneel): ';
     });
     details.append(form);
     return details;

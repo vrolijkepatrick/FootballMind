@@ -31,7 +31,7 @@
     const host = state.mode === "solo" ? soloReportHost() : document.getElementById("fmAnswerReport");
     if (!host) return;
     const mode = state.mode === "solo"
-      ? (document.getElementById("fmStartScreen")?.dataset.soloPool === "nl" ? "Solo Nederland 5×5" : "Solo 5×5")
+      ? state.soloPool === "eng" ? "Solo Engeland 5×5" : (document.getElementById("fmStartScreen")?.dataset.soloPool === "nl" ? "Solo Nederland 5×5" : "Solo 5×5")
       : state.mode === "teams" ? "Teams 5×5" : "Samen 3×3";
     const report = `FootballMind (${mode}): ${player.name} werd afgekeurd bij ${row} × ${column}.${player.id ? ` Speler-ID: ${player.id}.` : ""}`;
     const button = document.createElement("button");

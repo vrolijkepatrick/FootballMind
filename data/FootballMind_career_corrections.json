@@ -101035,6 +101035,251 @@
       "sources": [
         "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
       ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-janbrand",
+      "name": "Jan Brand",
+      "aliases": [],
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1970"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-teunvandenberg",
+      "name": "Teun van den Berg",
+      "aliases": [],
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/",
+        "https://aalsmeervandaag.nl/sport/sport-op-zondag-19"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-baspaauwejunior",
+      "name": "Bas Paauwe junior",
+      "aliases": [
+        "Bas Paauwe jr.",
+        "Bas Paauwe Jr"
+      ],
+      "clubs": [
+        "Be Quick 1887",
+        "HVC",
+        "PEC Zwolle"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887",
+        "HVC",
+        "PEC Zwolle"
+      ],
+      "sources": [
+        "https://feyenoordhistorie.nl/spelers/483-bas-paauwe",
+        "https://peczwolle.nl/nieuws/zaterdag-minuut-stilte-voor-bas-paauwe",
+        "https://historiebetaaldvoetbal.nl/be-quick/",
+        "https://www.transfermarkt.com/hvc-amersfoort/alletransfers/verein/34729"
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-R2-FOLLOW-baspaauwejunior"
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-klepkuipers",
+      "name": "Klep Kuipers",
+      "aliases": [],
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/be-quick/",
+        "https://www.bequick1887.nl/203/336/in-memoriam-hans-schokkenbroek/",
+        "https://www.bequick1887.nl/242/trainers/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-gerritkleinpoelhuis",
+      "name": "Gerrit Klein Poelhuis",
+      "aliases": [],
+      "clubs": [
+        "Enschedese Boys",
+        "FC Twente"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys",
+        "FC Twente"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=40&persid=26859",
+        "https://www.twenteinsite.nl/fc-twente-nieuws/uitgelicht-40-jaar-vrijwilliger-bij-fc-twente-alles-gaat-vanuit-het-hart",
+        "https://www.twenteinsite.nl/fc-twente-nieuws/seizoen-19651966-2"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-pietdebie",
+      "name": "Piet de Bie",
+      "aliases": [],
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-eugenegerards",
+      "name": "Eugène Gerards",
+      "aliases": [
+        "Gène Gerards"
+      ],
+      "clubs": [
+        "Limburgia",
+        "Fortuna '54"
+      ],
+      "firstTeamClubs": [
+        "Limburgia",
+        "Fortuna '54"
+      ],
+      "sources": [
+        "https://www.vi.nl/pro/overig/god-op-kreta-vergeten-in-nederland",
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-nicogloudemans",
+      "name": "Nico Gloudemans",
+      "aliases": [
+        "Nico Goudemans"
+      ],
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "sources": [
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-1960-1961/",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-wilgiesbers",
+      "name": "Wil Giesbers",
+      "aliases": [
+        "Wil Giesberts"
+      ],
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "sources": [
+        "https://www.weekblad-wegwijs.nl/nieuws/algemeen/16009/in-memoriam-sporticoon-wil-giesbers",
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-bertieharmse",
+      "name": "Bertie Harmse",
+      "aliases": [],
+      "clubs": [
+        "Wilhelmina",
+        "HVC",
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina",
+        "HVC",
+        "BVV"
+      ],
+      "sources": [
+        "https://www.rkvvwilhelmina.nl/sinds1897/",
+        "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1967-1968/",
+        "https://www.kliknieuwsdenbosch.nl/sport/voetbal/257133/supporter-in-de-schijnwerpers-geert-snijders"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-wimvanesch",
+      "name": "Wim van Esch",
+      "aliases": [],
+      "clubs": [
+        "Wilhelmina",
+        "Willem II"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "sources": [
+        "https://www.rkvvwilhelmina.nl/oud-speler-gabor-keresztes-overleden/",
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-antoonhonings",
+      "name": "Antoon Honings",
+      "aliases": [
+        "Anton Honings"
+      ],
+      "clubs": [
+        "Helmondia '55",
+        "Helmond Sport"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55",
+        "Helmond Sport"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/helmondia55/",
+        "https://www.transfermarkt.be/helmond-sport/alletransfers/verein/500",
+        "https://www.weltfussball.de/spielbericht/co52/niederlande-knvb-beker/ma9957377/racing-club-heemstede_helmond-sport/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-maxmeezen",
+      "name": "Max Meezen",
+      "aliases": [],
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "sources": [
+        "https://www.rkvvwilhelmina.nl/sinds1897/",
+        "https://www.rkvvwilhelmina.nl/in-de-media/",
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-FOLLOW-ludwigmokasenyi",
+      "name": "Ludwig Mokasenyi",
+      "aliases": [],
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/",
+        "https://www.fussball-lux.lu/Saison1962-1963.html"
+      ]
     }
   ],
   "identityOverrides": {

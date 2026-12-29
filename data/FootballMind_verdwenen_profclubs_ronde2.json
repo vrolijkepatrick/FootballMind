@@ -4,7 +4,7 @@
   "status": "Deelronde 2; alle twaalf clubs behandeld, niet alle seizoenen volledig.",
   "summary": {
     "oldCount": 97717,
-    "newCount": 97886,
+    "newCount": 97905,
     "baseAudit": [
       155,
       0
@@ -15,19 +15,19 @@
     ],
     "oldAmb": 81,
     "newAmb": 81,
-    "touched": 180,
-    "tests": 194,
-    "passed": 194,
-    "aliasTests": 7,
-    "aliasPassed": 7,
+    "touched": 199,
+    "tests": 214,
+    "passed": 214,
+    "aliasTests": 11,
+    "aliasPassed": 11,
     "stat": {
       "DFC": {
         "checked": 27,
-        "new": 18,
+        "new": 24,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 8
+        "held": 2
       },
       "EDO": {
         "checked": 13,
@@ -39,11 +39,11 @@
       },
       "Be Quick 1887": {
         "checked": 11,
-        "new": 6,
+        "new": 9,
         "links": 0,
         "senior": 0,
         "already": 0,
-        "held": 5
+        "held": 2
       },
       "Enschedese Boys": {
         "checked": 25,
@@ -56,18 +56,18 @@
       "Sittardia": {
         "checked": 31,
         "new": 29,
-        "links": 1,
+        "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 1
+        "held": 0
       },
       "Roda Sport": {
         "checked": 12,
-        "new": 10,
+        "new": 11,
         "links": 0,
         "senior": 0,
         "already": 0,
-        "held": 2
+        "held": 1
       },
       "Limburgia": {
         "checked": 19,
@@ -79,11 +79,11 @@
       },
       "NOAD": {
         "checked": 18,
-        "new": 14,
+        "new": 16,
         "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 2
+        "held": 0
       },
       "LONGA": {
         "checked": 3,
@@ -95,27 +95,27 @@
       },
       "Wilhelmina": {
         "checked": 17,
-        "new": 8,
+        "new": 10,
         "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 7
+        "held": 5
       },
       "BVV": {
         "checked": 26,
-        "new": 22,
+        "new": 25,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 3
+        "held": 0
       },
       "Helmondia '55": {
         "checked": 14,
-        "new": 10,
+        "new": 12,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 3
+        "held": 1
       }
     },
     "pending": [
@@ -123,11 +123,6 @@
         "club": "EDO",
         "name": "Teun van den Berg",
         "reason": "variant Teun van der Berg"
-      },
-      {
-        "club": "Be Quick 1887",
-        "name": "János Bédl",
-        "reason": "rol speler/trainer"
       },
       {
         "club": "Be Quick 1887",
@@ -148,11 +143,6 @@
         "club": "Roda Sport",
         "name": "Piet de Bie",
         "reason": "variant Peter Debie"
-      },
-      {
-        "club": "Roda Sport",
-        "name": "Gerard Rumpen",
-        "reason": "club op fotobijschrift"
       },
       {
         "club": "Limburgia",
@@ -190,52 +180,9 @@
         "reason": "variant Jan"
       },
       {
-        "club": "BVV",
-        "name": "Kees Krijgh sr.",
-        "reason": "niet samenvoegen met junior"
-      },
-      {
-        "club": "Helmondia '55",
-        "name": "Leo van de Linden",
-        "reason": "variant van der Linden"
-      },
-      {
-        "club": "Helmondia '55",
-        "name": "Gerard van der Kerkhof",
-        "reason": "variant van de Kerkhof"
-      },
-      {
         "club": "Helmondia '55",
         "name": "Anton Honings",
         "reason": "variant Antoon"
-      },
-      {
-        "club": "DFC",
-        "name": "Jan de Jong",
-        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "DFC",
-        "name": "Gerard Bouwer",
-        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "DFC",
-        "name": "Ad Bakker",
-        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "DFC",
-        "name": "Peter Drijver",
-        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
       },
       {
         "club": "DFC",
@@ -254,85 +201,8 @@
       },
       {
         "club": "DFC",
-        "name": "Jan van der Dussen",
-        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "DFC",
         "name": "Jan Brand",
         "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "DFC",
-        "name": "Hans de Vos",
-        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "Be Quick 1887",
-        "name": "Wim van Dalsem",
-        "source": "https://historiebetaaldvoetbal.nl/be-quick/",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "Be Quick 1887",
-        "name": "Johan de Wolf",
-        "source": "https://historiebetaaldvoetbal.nl/be-quick/",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "Sittardia",
-        "name": "Leo van der Linden",
-        "source": "https://www.voetbalstats.nl/allespereclub.php?clubid=97",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "NOAD",
-        "name": "Frans de Rooij",
-        "source": "https://www.voetbalstats.nl/listcluberetot.php?clubid=76",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "NOAD",
-        "name": "Jan Meijer",
-        "source": "https://www.voetbalstats.nl/listcluberetot.php?clubid=76",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "Wilhelmina",
-        "name": "Wim van den Heuvel",
-        "source": "https://historiebetaaldvoetbal.nl/wilhelmina/",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "Wilhelmina",
-        "name": "Jan Boor",
-        "source": "https://historiebetaaldvoetbal.nl/wilhelmina/",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "BVV",
-        "name": "Jan Remmers",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
-      },
-      {
-        "club": "BVV",
-        "name": "Wim van der Gaag",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957",
         "reason": "identiteit/naam vereist aanvullende controle",
         "candidates": []
       }
@@ -1759,6 +1629,106 @@
       "name": "Ad Frie",
       "club": "Helmondia '55",
       "ok": true
+    },
+    {
+      "name": "Jan de Jong",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Gerard Bouwer",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Ad Bakker",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Peter Drijver",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Jan van der Dussen",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Hans de Vos",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Wim van Dalsum",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "János Bédl",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Johan de Wolf",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Jan Meijer",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Frans de Rooij",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Jan Remmers",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Kees Krijgh senior",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Wim van der Gaag",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Leo van der Linden",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Leo van der Linden",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Gerard van de Kerkhof",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Jan Boor",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Wim van den Heuvel",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Gerard Rumpen",
+      "club": "Roda Sport",
+      "ok": true
     }
   ],
   "aliasTests": [
@@ -1796,6 +1766,26 @@
       "name": "Ned Bulatović",
       "alias": "Ned Bulatovic",
       "ok": true
+    },
+    {
+      "name": "Wim van Dalsum",
+      "alias": "Wim van Dalsem",
+      "ok": true
+    },
+    {
+      "name": "Kees Krijgh senior",
+      "alias": "Kees Krijgh sr.",
+      "ok": true
+    },
+    {
+      "name": "Leo van der Linden",
+      "alias": "Leo van de Linden",
+      "ok": true
+    },
+    {
+      "name": "Gerard van de Kerkhof",
+      "alias": "Gerard van der Kerkhof",
+      "ok": true
     }
   ],
   "limitations": [
@@ -1803,5 +1793,567 @@
     "Historische elftalfoto's gelden als eerste-elftalbewijs, niet als bewijs van individuele wedstrijden.",
     "Clubcompetities volgens bestaande spelregel, niet per speler per seizoen.",
     "Niet alle jaargangen en carrières zijn onderzocht. Kandidaten met naam/identiteitsproblemen uitgesteld."
-  ]
+  ],
+  "followUp": {
+    "resolved": [
+      {
+        "club": "DFC",
+        "name": "Jan de Jong",
+        "resolvedAs": "Jan de Jong",
+        "id": "FM-HIST-NL-R2-jandejong",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Gerard Bouwer",
+        "resolvedAs": "Gerard Bouwer",
+        "id": "FM-HIST-NL-R2-gerardbouwer",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Ad Bakker",
+        "resolvedAs": "Ad Bakker",
+        "id": "FM-HIST-NL-R2-adbakker",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Peter Drijver",
+        "resolvedAs": "Peter Drijver",
+        "id": "FM-HIST-NL-R2-peterdrijver",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Jan van der Dussen",
+        "resolvedAs": "Jan van der Dussen",
+        "id": "FM-HIST-NL-R2-janvanderdussen",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Hans de Vos",
+        "resolvedAs": "Hans de Vos",
+        "id": "FM-HIST-NL-R2-hansdevos",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/"
+        ]
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Wim van Dalsem",
+        "resolvedAs": "Wim van Dalsum",
+        "id": "FM-HIST-NL-R2-wimvandalsum",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/",
+          "https://www.weltfussball.de/teams/te213/alle-spieler/"
+        ]
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "János Bédl",
+        "resolvedAs": "János Bédl",
+        "id": "FM-HIST-NL-R2-janosbedl",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/"
+        ]
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Johan de Wolf",
+        "resolvedAs": "Johan de Wolf",
+        "id": "FM-HIST-NL-R2-johandewolf",
+        "sources": [
+          "https://www.bequick1887.nl/1/1547/in-memoriam-jan-johann-caspar-doorn/"
+        ]
+      },
+      {
+        "club": "NOAD",
+        "name": "Jan Meijer",
+        "resolvedAs": "Jan Meijer",
+        "id": "FM-HIST-NL-R2-janmeijer",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=76&persid=26086"
+        ]
+      },
+      {
+        "club": "NOAD",
+        "name": "Frans de Rooij",
+        "resolvedAs": "Frans de Rooij",
+        "id": "FM-HIST-NL-R2-fransderooij",
+        "sources": [
+          "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+        ]
+      },
+      {
+        "club": "BVV",
+        "name": "Jan Remmers",
+        "resolvedAs": "Jan Remmers",
+        "id": "FM-HIST-NL-R2-janremmers",
+        "sources": [
+          "https://www.omroepbrabant.nl/nieuws/1306847/voormalig-fc-den-bosch-trainer-jan-remmers-overleden",
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+        ]
+      },
+      {
+        "club": "BVV",
+        "name": "Kees Krijgh sr.",
+        "resolvedAs": "Kees Krijgh senior",
+        "id": "FM-HIST-NL-R2-keeskrijghsenior",
+        "sources": [
+          "https://www.bossche-encyclopedie.nl/Personen/krijgh%2C%20kees.htm",
+          "https://en.wikipedia.org/wiki/Kees_Krijgh_Sr."
+        ]
+      },
+      {
+        "club": "BVV",
+        "name": "Wim van der Gaag",
+        "resolvedAs": "Wim van der Gaag",
+        "id": "FM-HIST-NL-R2-wimvandergaag",
+        "sources": [
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957",
+          "https://en.wikipedia.org/wiki/Wim_van_der_Gaag"
+        ]
+      },
+      {
+        "club": "Helmondia '55",
+        "name": "Leo van de Linden",
+        "resolvedAs": "Leo van der Linden",
+        "id": "FM-HIST-NL-R2-leovanderlinden",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://historiebetaaldvoetbal.nl/helmondia55/",
+          "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+        ]
+      },
+      {
+        "club": "Sittardia",
+        "name": "Leo van der Linden",
+        "resolvedAs": "Leo van der Linden",
+        "id": "FM-HIST-NL-R2-leovanderlinden",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://historiebetaaldvoetbal.nl/helmondia55/",
+          "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+        ]
+      },
+      {
+        "club": "Helmondia '55",
+        "name": "Gerard van der Kerkhof",
+        "resolvedAs": "Gerard van de Kerkhof",
+        "id": "FM-HIST-NL-R2-gerardvandekerkhof",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-a-1964-1965/"
+        ]
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Jan Boor",
+        "resolvedAs": "Jan Boor",
+        "id": "FM-HIST-NL-R2-janboor",
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ]
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Wim van den Heuvel",
+        "resolvedAs": "Wim van den Heuvel",
+        "id": "FM-HIST-NL-R2-wimvandenheuvel",
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ]
+      },
+      {
+        "club": "Roda Sport",
+        "name": "Gerard Rumpen",
+        "resolvedAs": "Gerard Rumpen",
+        "id": "FM-HIST-NL-R2-gerardrumpen",
+        "sources": [
+          "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+        ]
+      }
+    ],
+    "players": [
+      {
+        "n": "Jan de Jong",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-jandejong"
+      },
+      {
+        "n": "Gerard Bouwer",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-gerardbouwer"
+      },
+      {
+        "n": "Ad Bakker",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-adbakker"
+      },
+      {
+        "n": "Peter Drijver",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-peterdrijver"
+      },
+      {
+        "n": "Jan van der Dussen",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-janvanderdussen"
+      },
+      {
+        "n": "Hans de Vos",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/"
+        ],
+        "id": "FM-HIST-NL-R2-hansdevos"
+      },
+      {
+        "n": "Wim van Dalsum",
+        "alias": [
+          "Wim van Dalsem"
+        ],
+        "original": "Wim van Dalsem",
+        "clubs": [
+          "Be Quick 1887"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/",
+          "https://www.weltfussball.de/teams/te213/alle-spieler/"
+        ],
+        "id": "FM-HIST-NL-R2-wimvandalsum"
+      },
+      {
+        "n": "János Bédl",
+        "clubs": [
+          "Be Quick 1887"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/"
+        ],
+        "id": "FM-HIST-NL-R2-janosbedl"
+      },
+      {
+        "n": "Johan de Wolf",
+        "clubs": [
+          "Be Quick 1887"
+        ],
+        "s": [
+          "https://www.bequick1887.nl/1/1547/in-memoriam-jan-johann-caspar-doorn/"
+        ],
+        "id": "FM-HIST-NL-R2-johandewolf"
+      },
+      {
+        "n": "Jan Meijer",
+        "clubs": [
+          "NOAD"
+        ],
+        "s": [
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=76&persid=26086"
+        ],
+        "id": "FM-HIST-NL-R2-janmeijer"
+      },
+      {
+        "n": "Frans de Rooij",
+        "clubs": [
+          "NOAD"
+        ],
+        "s": [
+          "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+        ],
+        "id": "FM-HIST-NL-R2-fransderooij"
+      },
+      {
+        "n": "Jan Remmers",
+        "clubs": [
+          "BVV"
+        ],
+        "s": [
+          "https://www.omroepbrabant.nl/nieuws/1306847/voormalig-fc-den-bosch-trainer-jan-remmers-overleden",
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+        ],
+        "id": "FM-HIST-NL-R2-janremmers"
+      },
+      {
+        "n": "Kees Krijgh senior",
+        "original": "Kees Krijgh sr.",
+        "alias": [
+          "Kees Krijgh sr."
+        ],
+        "clubs": [
+          "BVV"
+        ],
+        "s": [
+          "https://www.bossche-encyclopedie.nl/Personen/krijgh%2C%20kees.htm",
+          "https://en.wikipedia.org/wiki/Kees_Krijgh_Sr."
+        ],
+        "separate": true,
+        "id": "FM-HIST-NL-R2-keeskrijghsenior"
+      },
+      {
+        "n": "Wim van der Gaag",
+        "clubs": [
+          "BVV"
+        ],
+        "s": [
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957",
+          "https://en.wikipedia.org/wiki/Wim_van_der_Gaag"
+        ],
+        "id": "FM-HIST-NL-R2-wimvandergaag"
+      },
+      {
+        "n": "Leo van der Linden",
+        "originals": [
+          [
+            "Helmondia '55",
+            "Leo van de Linden"
+          ],
+          [
+            "Sittardia",
+            "Leo van der Linden"
+          ]
+        ],
+        "alias": [
+          "Leo van de Linden"
+        ],
+        "clubs": [
+          "Helmondia '55",
+          "Sittardia"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://historiebetaaldvoetbal.nl/helmondia55/",
+          "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+        ],
+        "id": "FM-HIST-NL-R2-leovanderlinden"
+      },
+      {
+        "n": "Gerard van de Kerkhof",
+        "original": "Gerard van der Kerkhof",
+        "alias": [
+          "Gerard van der Kerkhof"
+        ],
+        "clubs": [
+          "Helmondia '55"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-a-1964-1965/"
+        ],
+        "id": "FM-HIST-NL-R2-gerardvandekerkhof"
+      },
+      {
+        "n": "Jan Boor",
+        "clubs": [
+          "Wilhelmina"
+        ],
+        "s": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "id": "FM-HIST-NL-R2-janboor"
+      },
+      {
+        "n": "Wim van den Heuvel",
+        "clubs": [
+          "Wilhelmina"
+        ],
+        "s": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "id": "FM-HIST-NL-R2-wimvandenheuvel"
+      },
+      {
+        "n": "Gerard Rumpen",
+        "clubs": [
+          "Roda Sport"
+        ],
+        "s": [
+          "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+        ],
+        "id": "FM-HIST-NL-R2-gerardrumpen"
+      }
+    ],
+    "tests": [
+      {
+        "name": "Jan de Jong",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Gerard Bouwer",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Ad Bakker",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Peter Drijver",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Jan van der Dussen",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Hans de Vos",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Wim van Dalsum",
+        "club": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "János Bédl",
+        "club": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "Johan de Wolf",
+        "club": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "Jan Meijer",
+        "club": "NOAD",
+        "ok": true
+      },
+      {
+        "name": "Frans de Rooij",
+        "club": "NOAD",
+        "ok": true
+      },
+      {
+        "name": "Jan Remmers",
+        "club": "BVV",
+        "ok": true
+      },
+      {
+        "name": "Kees Krijgh senior",
+        "club": "BVV",
+        "ok": true
+      },
+      {
+        "name": "Wim van der Gaag",
+        "club": "BVV",
+        "ok": true
+      },
+      {
+        "name": "Leo van der Linden",
+        "club": "Helmondia '55",
+        "ok": true
+      },
+      {
+        "name": "Leo van der Linden",
+        "club": "Sittardia",
+        "ok": true
+      },
+      {
+        "name": "Gerard van de Kerkhof",
+        "club": "Helmondia '55",
+        "ok": true
+      },
+      {
+        "name": "Jan Boor",
+        "club": "Wilhelmina",
+        "ok": true
+      },
+      {
+        "name": "Wim van den Heuvel",
+        "club": "Wilhelmina",
+        "ok": true
+      },
+      {
+        "name": "Gerard Rumpen",
+        "club": "Roda Sport",
+        "ok": true
+      }
+    ],
+    "aliasTests": [
+      {
+        "name": "Wim van Dalsum",
+        "alias": "Wim van Dalsem",
+        "ok": true
+      },
+      {
+        "name": "Kees Krijgh senior",
+        "alias": "Kees Krijgh sr.",
+        "ok": true
+      },
+      {
+        "name": "Leo van der Linden",
+        "alias": "Leo van de Linden",
+        "ok": true
+      },
+      {
+        "name": "Gerard van de Kerkhof",
+        "alias": "Gerard van der Kerkhof",
+        "ok": true
+      }
+    ]
+  }
 }

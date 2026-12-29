@@ -234,7 +234,19 @@
     "excelsior rotterdam": "Excelsior",
     "cambuur": "SC Cambuur",
     "sc cambuur leeuwarden": "SC Cambuur",
-    "heerenveen": "SC Heerenveen"
+    "heerenveen": "SC Heerenveen",
+    "h.f.c. haarlem": "HFC Haarlem",
+    "wageningen": "FC Wageningen",
+    "wvv wageningen": "FC Wageningen",
+    "veendam": "SC Veendam",
+    "dws amsterdam": "DWS",
+    "dws/amsterdam": "DWS",
+    "sportclub enschede": "SC Enschede",
+    "fortuna ’54": "Fortuna '54",
+    "svv schiedam": "SVV",
+    "scheveningen holland sport": "SHS",
+    "scheveningen-holland sport": "SHS",
+    "gvav rapiditas": "GVAV"
   },
   "clubCompetitions": {
     "Ajax": [
@@ -620,6 +632,91 @@
     ],
     "OGC Nice": [
       "Ligue 1"
+    ],
+    "HFC Haarlem": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "RBC Roosendaal": [
+      "Eredivisie",
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "SC Veendam": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "AGOVV Apeldoorn": [
+      "Eerste Divisie"
+    ],
+    "FC Wageningen": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "DWS": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "DOS": [
+      "Eredivisie"
+    ],
+    "Elinkwijk": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "GVAV": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "SC Enschede": [
+      "Eredivisie"
+    ],
+    "Fortuna '54": [
+      "Eredivisie"
+    ],
+    "Rapid JC": [
+      "Eredivisie"
+    ],
+    "FC Amsterdam": [
+      "Eredivisie"
+    ],
+    "HVC": [
+      "Eerste Divisie"
+    ],
+    "De Valk": [
+      "Tweede Divisie"
+    ],
+    "Blauw-Wit": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "De Volewijckers": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "Velox": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "SVV": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "Xerxes": [
+      "Eredivisie",
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Xerxes/DHC": [
+      "Eredivisie"
+    ],
+    "SHS": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "Holland Sport": [
+      "Eredivisie",
+      "Eerste Divisie"
     ]
   },
   "playerAwards": {

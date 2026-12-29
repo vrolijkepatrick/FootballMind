@@ -96630,14 +96630,20 @@
       "id": "FM-HIST-NL-bramvanderhoeven",
       "name": "Bram van der Hoeven",
       "clubs": [
-        "GVAV"
+        "GVAV",
+        "Emma"
       ],
       "firstTeamClubs": [
-        "GVAV"
+        "GVAV",
+        "Emma"
       ],
       "sources": [
-        "https://historiebetaaldvoetbal.nl/gvav/"
-      ]
+        "https://historiebetaaldvoetbal.nl/gvav/",
+        "https://www.sportinstad.nl/artikel/eredivisie",
+        "https://historiebetaaldvoetbal.nl/emma/",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=47&persid=26212"
+      ],
+      "aliases": []
     },
     {
       "id": "FM-HIST-NL-henkdrewes",
@@ -100923,15 +100929,20 @@
       "name": "Hans de Vos",
       "aliases": [],
       "clubs": [
-        "DFC"
+        "DFC",
+        "EBOH"
       ],
       "firstTeamClubs": [
-        "DFC"
+        "DFC",
+        "EBOH"
       ],
       "sources": [
         "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
         "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
-        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/"
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+        "https://www.voetbalarchieven.nl/competitie/knvb-beker-1958-1959/",
+        "https://www.transfermarkt.com/dfc-dordrecht/transfers/verein/28663/saison_id/1959",
+        "https://historiebetaaldvoetbal.nl/eboh/"
       ]
     },
     {
@@ -101723,15 +101734,33 @@
     {
       "id": "FM-HIST-NL-R3-johanengelsma",
       "name": "Johan Engelsma",
-      "aliases": [],
+      "aliases": [
+        "John Engelsma",
+        "Joannes Engelsma"
+      ],
       "clubs": [
-        "Alkmaar '54"
+        "Alkmaar '54",
+        "RCH",
+        "Ajax",
+        "De Volewijckers",
+        "Velox",
+        "EDO"
       ],
       "firstTeamClubs": [
-        "Alkmaar '54"
+        "Alkmaar '54",
+        "RCH",
+        "Ajax",
+        "De Volewijckers"
       ],
       "sources": [
-        "https://www.voetbalstats.nl/listclubere.php?clubid=2606"
+        "https://www.voetbalstats.nl/listclubere.php?clubid=2606",
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Johan_Engelsma",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://www.afc-ajax.info/nl/seizoen-competitie/1958-59/beker",
+        "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1964-1965/",
+        "https://historiebetaaldvoetbal.nl/velox/",
+        "https://www.ajaxdaily.com/2024/the-youngest-goalscorers-in-the-history-of-ajax/"
       ]
     },
     {
@@ -103981,6 +104010,265 @@
       "sources": [
         "https://historiebetaaldvoetbal.nl/sc-gooiland/"
       ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-hansdejongh",
+      "name": "Hans de Jongh",
+      "clubs": [
+        "Baronie"
+      ],
+      "firstTeamClubs": [
+        "Baronie"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/de-baronie/",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1965-1966/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-jansegers",
+      "name": "Jan Segers",
+      "clubs": [
+        "Baronie"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/de-baronie/",
+        "https://www.psv.nl/teams/psv-academy/speler/hans-segers"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-janvandervelden",
+      "name": "Jan van der Velden",
+      "clubs": [
+        "DHC"
+      ],
+      "firstTeamClubs": [
+        "DHC"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/dhc/",
+        "https://www.delftopzondag.nl/nieuws/algemeen/95039/hoe-gaat-het-met-cees-van-velzen-",
+        "https://www.delftopzondag.nl/nieuws/sport/29697/hoe-gaat-het-met-nelis-kalden-"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-gerritlupker",
+      "name": "Gerrit Lupker",
+      "clubs": [
+        "DHC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/dhc/",
+        "https://sportprenten.nl/een-gouden-eeuw-voor-dhc-2/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-johanschouten",
+      "name": "Johan Schouten",
+      "clubs": [
+        "SC Gooiland"
+      ],
+      "firstTeamClubs": [
+        "SC Gooiland"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+        "https://www.svsgraveland.nl/1/528/elftal-van-de-eeuw---line-up-012/",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-1970-1971/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-paulkramer",
+      "name": "Paul Kramer",
+      "clubs": [
+        "SC Gooiland"
+      ],
+      "firstTeamClubs": [
+        "SC Gooiland"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-joopdehaan",
+      "name": "Joop de Haan",
+      "clubs": [
+        "FC Hilversum"
+      ],
+      "firstTeamClubs": [
+        "FC Hilversum"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://www.geheugenvanbaarn.nl/lezen/herinneringen-van-hans-5-s-zondags-naar-t-voetballen-de-gloriejaren-van-v-v-baarn"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-keesvanmaren-fchilversum",
+      "name": "Kees van Maren",
+      "clubs": [
+        "FC Hilversum"
+      ],
+      "firstTeamClubs": [
+        "FC Hilversum"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://feyenoordhistorie.nl/wedstrijden/4235-fc-hilversum-feyenoord-1965",
+        "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+        "https://www.adostats.nl/wedstrijd-details/002356/1930-10-12-a-d-o--sparta-rotterdam"
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-R3-FOLLOW-keesvanmaren-fchilversum"
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-gerarddejongh",
+      "name": "Gerard de Jongh",
+      "clubs": [
+        "FC Hilversum"
+      ],
+      "firstTeamClubs": [
+        "FC Hilversum"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+        "https://historiebetaaldvoetbal.nl/t-gooi/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-joopkaptein",
+      "name": "Joop Kaptein",
+      "clubs": [
+        "Oldenzaal"
+      ],
+      "firstTeamClubs": [
+        "Oldenzaal"
+      ],
+      "aliases": [
+        "Jo Kaptein"
+      ],
+      "sources": [
+        "https://vvoldenzaal-historie.jouwweb.nl/boeken/vv-oldenzaal-en-t-heuveltje-1914-1976",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1957-1958/",
+        "https://historiebetaaldvoetbal.nl/oldenzaal/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-eddyvermeer",
+      "name": "Eddy Vermeer",
+      "clubs": [
+        "Oldenzaal"
+      ],
+      "firstTeamClubs": [
+        "Oldenzaal"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://vvoldenzaal-historie.jouwweb.nl/boeken/vv-oldenzaal-en-t-heuveltje-1914-1976",
+        "https://vvoldenzaal-historie.jouwweb.nl/de-foto-en-zijn-verhaal"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-ceesvandenberg-ona",
+      "name": "Cees van den Berg",
+      "clubs": [
+        "ONA"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/ona/",
+        "https://www.voetbalstats.nl/spelerrefere.php?refpersid=25090&spelerpersid=25719",
+        "https://www.onsoranje.nl/teams/185189/speler/15314"
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-R3-FOLLOW-ceesvandenberg-ona"
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-nicokoster",
+      "name": "Nico Koster",
+      "clubs": [
+        "ONA"
+      ],
+      "firstTeamClubs": [
+        "ONA"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/ona/",
+        "https://feyenoordhistorie.nl/wedstrijden/2170-feyenoord-ona-1956",
+        "https://en.wikipedia.org/wiki/Nick_Koster_%28footballer%29"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-abkoning",
+      "name": "Ab Koning",
+      "clubs": [
+        "RCH"
+      ],
+      "firstTeamClubs": [
+        "RCH"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://heraclesstatistieken.nl/wedstrijd.asp?dd=9-4-1967&seiz=196667",
+        "https://www.nhnieuws.nl/nieuws/99045/bob-koning-terug-bij-hollandia"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+      "name": "László Nánai",
+      "clubs": [
+        "RCH"
+      ],
+      "firstTeamClubs": [
+        "RCH"
+      ],
+      "aliases": [
+        "Laslo Nanai",
+        "Laszlo Nanai"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://heraclesstatistieken.nl/wedstrijd.asp?dd=9-4-1967&seiz=196667",
+        "https://www.voetbalarchieven.nl/competitie/eerste-divisie-b-1959-1960/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+      "name": "Loek Biesbrouck junior",
+      "clubs": [
+        "RCH"
+      ],
+      "firstTeamClubs": [
+        "RCH"
+      ],
+      "aliases": [
+        "Loek Biesbrouck jr.",
+        "Louk Biesbrouck junior",
+        "Louis Biesbrouck junior"
+      ],
+      "sources": [
+        "https://www.rch-voetbal.nl/in-memoriam-loek-biesbrouck-jr/",
+        "https://nos.nl/artikel/2047085-rivaldo-en-zoon-scoren-in-een-duel",
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Lijst_van_spelers_van_RCH"
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch"
     }
   ],
   "identityOverrides": {

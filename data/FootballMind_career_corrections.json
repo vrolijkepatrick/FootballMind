@@ -3192,12 +3192,21 @@
     },
     {
       "id": "FM-PANINI-15bf565d9785da",
-      "name": "Ron Collewijn",
+      "name": "Rob Collewijn",
       "clubs": [
         "HFC Haarlem"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.voetbalstats.nl/spelerere.php?persid=29326",
+        "https://www.weltfussball.de/spielbericht/co37/niederlande-eredivisie/ma2099198/fc-twente_hfc-haarlem/",
+        "https://www.stickersone.com/es/album-voetbal-1985-1986-panini-1707"
+      ],
+      "aliases": [
+        "Ron Collewijn"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem"
       ]
     },
     {
@@ -3895,12 +3904,19 @@
       "id": "FM-PANINI-229aadedaa11d3",
       "name": "Edwin Bakker",
       "clubs": [
-        "FC Groningen"
+        "FC Groningen",
+        "HFC Haarlem"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.weltfussball.de/person/pe135385/edwin-bakker/"
+      ],
+      "aliases": [],
+      "firstTeamClubs": [
+        "HFC Haarlem",
+        "FC Groningen"
       ]
     },
     {
@@ -7355,11 +7371,24 @@
       "name": "Rick Talan",
       "clubs": [
         "HFC Haarlem",
-        "Vitesse"
+        "Vitesse",
+        "AZ",
+        "Cercle Brugge"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://nos.nl/artikel/2060462-oud-voetballer-ricky-talan-54-overleden",
+        "https://www.vi.nl/nieuws/oudprof-ricky-talan-54-overleden"
+      ],
+      "aliases": [
+        "Ricky Talan"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem",
+        "AZ",
+        "Cercle Brugge",
+        "Vitesse"
       ]
     },
     {
@@ -11065,10 +11094,18 @@
       "id": "FM-PANINI-a56a2af3aeb756",
       "name": "Frans Jansen",
       "clubs": [
-        "Telstar"
+        "Telstar",
+        "HFC Haarlem"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.bdfutbol.com/en/j/j63725.html",
+        "https://www.telstarfans.nl/statistieken/kennemerderby/"
+      ],
+      "aliases": [],
+      "firstTeamClubs": [
+        "HFC Haarlem",
+        "Telstar"
       ]
     },
     {
@@ -15373,12 +15410,21 @@
     },
     {
       "id": "FM-PANINI-ebf6a86d17db5d",
-      "name": "Tatsua Mochizuki",
+      "name": "Tatsuya Mochizuki",
       "clubs": [
-        "Telstar"
+        "Telstar",
+        "HFC Haarlem"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.weltfussball.de/person/pe278139/tatsuya-mochizuki/",
+        "https://en.wikipedia.org/wiki/Tatsuya_Mochizuki"
+      ],
+      "aliases": [
+        "Tatsua Mochizuki"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem"
       ]
     },
     {
@@ -82520,17 +82566,21 @@
         "Wim Anderiesen Jr."
       ],
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "SHS"
       ],
       "firstTeamClubs": [
-        "Ajax"
+        "Ajax",
+        "SHS"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.afc-ajax.info/nl/overzicht/club-van-100-wedstrijden",
       "sources": [
-        "https://www.afc-ajax.info/nl/overzicht/club-van-100-wedstrijden"
+        "https://www.afc-ajax.info/nl/overzicht/club-van-100-wedstrijden",
+        "https://dehaagsevoetbalhistorie.nl/trainer/anderiesen-wim-%E2%80%A0/",
+        "https://dehaagsevoetbalhistorie.nl/club/holland_sport__bvo_/"
       ]
     },
     {
@@ -88067,17 +88117,21 @@
       "name": "Cees van den Berg",
       "aliases": [],
       "clubs": [
-        "FC Utrecht"
+        "FC Utrecht",
+        "FC Wageningen"
       ],
       "firstTeamClubs": [
-        "FC Utrecht"
+        "FC Utrecht",
+        "FC Wageningen"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.voetbalstats.nl/allespereclub.php?clubid=41",
       "sources": [
-        "https://www.voetbalstats.nl/allespereclub.php?clubid=41"
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=41",
+        "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=121&persid=25719",
+        "https://www.voetbalstats.nl/opstelere.php?match=05-10-1980-eredivisie-fc-wageningen-fc-utrecht"
       ]
     },
     {
@@ -96384,13 +96438,27 @@
       "id": "FM-HIST-NL-gerriehup",
       "name": "Gerrie Hup",
       "clubs": [
-        "DOS"
+        "DOS",
+        "SHS",
+        "ADO Den Haag",
+        "EDO",
+        "RCH"
       ],
       "firstTeamClubs": [
-        "DOS"
+        "DOS",
+        "SHS",
+        "ADO Den Haag",
+        "EDO",
+        "RCH"
       ],
       "sources": [
-        "https://www.voetbalstats.nl/listclubcluberetot.php?clubid1=27&clubid2=42"
+        "https://www.voetbalstats.nl/listclubcluberetot.php?clubid1=27&clubid2=42",
+        "https://dehaagsevoetbalhistorie.nl/club/holland_sport__bvo_/",
+        "https://www.vvwilhelmus.nl/1/136/oud-voetballer-en-trainer-ger-hup-overleden/",
+        "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/overig/8544-voormalig-speler-ger-hup-81-overleden"
+      ],
+      "aliases": [
+        "Ger Hup"
       ]
     },
     {
@@ -98000,6 +98068,286 @@
       ],
       "sources": [
         "https://historiebetaaldvoetbal.nl/shs/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-wimdejong-1948",
+      "name": "Wim de Jong",
+      "clubs": [
+        "HFC Haarlem",
+        "FC Den Bosch"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem",
+        "FC Den Bosch"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerere.php?persid=27108",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=36&persid=27108"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-gerrietewinkel",
+      "name": "Gerrie te Winkel",
+      "clubs": [
+        "HFC Haarlem"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=48&persid=26927"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-pauldejong-1949",
+      "name": "Paul de Jong",
+      "clubs": [
+        "HFC Haarlem"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerere.php?persid=28554"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-jan-roye-junior",
+      "name": "Jan Royé junior",
+      "aliases": [
+        "Jan Royé Jr.",
+        "Jan Royé"
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-jan-roye-junior",
+      "clubs": [
+        "HFC Haarlem"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem"
+      ],
+      "sources": [
+        "https://www.bdfutbol.com/en/j/j63815.html"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-patrickdejong-1970",
+      "name": "Patrick de Jong",
+      "clubs": [
+        "HFC Haarlem"
+      ],
+      "firstTeamClubs": [
+        "HFC Haarlem"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelercoachere.php?coachpersid=2885&spelerpersid=31288"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-bertwierenga",
+      "name": "Bert Wierenga",
+      "clubs": [
+        "SC Veendam"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
+      ],
+      "sources": [
+        "https://www.menterwolde.info/nieuws/noordbroek/bert-wierenga-terug-aan-de-langeleegte%3A-ik-sta-hier-met-kippenvel/",
+        "https://veendam4-ever.jimdofree.com/sc-veendam/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-andrebrouwer",
+      "name": "André Brouwer",
+      "clubs": [
+        "SC Veendam"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
+      ],
+      "sources": [
+        "https://www.transfermarkt.us/andre-brouwer/profil/spieler/247776",
+        "https://veendam4-ever.jimdofree.com/sc-veendam/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-janbont",
+      "name": "Jan Bont",
+      "clubs": [
+        "SC Veendam"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
+      ],
+      "sources": [
+        "https://www.heraclesstatistieken.nl/wedstrijd.asp?dd=12-1-1975&seiz=197475",
+        "https://veendam4-ever.jimdofree.com/sc-veendam/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-joopdejong-1939",
+      "name": "Joop de Jong",
+      "clubs": [
+        "DWS"
+      ],
+      "firstTeamClubs": [
+        "DWS"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=2612&persid=26277",
+        "https://www.transfermarkt.com/joop-de-jong/profil/spieler/241202"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-henniemoddejonge",
+      "name": "Hennie Moddejonge",
+      "clubs": [
+        "SC Enschede"
+      ],
+      "firstTeamClubs": [
+        "SC Enschede"
+      ],
+      "sources": [
+        "https://www.twentesport.com/rubrieken/column-van-de-dag/ter-herinnering-aan-gerrit-moddejonge/",
+        "https://www.twentesport.com/voetbal/amateur-voetbal/verhaalties-van-de-moddejonges/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-gerritmoddejonge",
+      "name": "Gerrit Moddejonge",
+      "clubs": [
+        "SC Enschede",
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "SC Enschede",
+        "Enschedese Boys"
+      ],
+      "sources": [
+        "https://www.twentesport.com/rubrieken/column-van-de-dag/ter-herinnering-aan-gerrit-moddejonge/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-hennienieuwenhuis",
+      "name": "Hennie Nieuwenhuis",
+      "clubs": [
+        "SC Enschede"
+      ],
+      "firstTeamClubs": [
+        "SC Enschede"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/alledebereclub.php?clubid=93",
+        "https://www.statscrew.com/worldfootball/stats/p-nieuwhen001"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-jan-roye-senior-1936",
+      "name": "Jan Royé senior",
+      "aliases": [
+        "Jan Royé",
+        "Jan Royé Sr."
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-jan-roye-senior-1936",
+      "clubs": [
+        "Blauw-Wit"
+      ],
+      "firstTeamClubs": [
+        "Blauw-Wit"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=9&persid=26156",
+        "https://commons.wikimedia.org/wiki/Category%3AJan_Roy%C3%A9"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-driesmul-1933",
+      "name": "Dries Mul",
+      "aliases": [
+        "Andries Mul"
+      ],
+      "clubs": [
+        "Blauw-Wit",
+        "EDO",
+        "KFC",
+        "RCH",
+        "PEC Zwolle",
+        "FC Zaanstreek"
+      ],
+      "firstTeamClubs": [
+        "Blauw-Wit",
+        "EDO",
+        "KFC",
+        "RCH",
+        "PEC Zwolle",
+        "FC Zaanstreek"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=17&persid=26266",
+        "https://nl.wikipedia.org/wiki/Dries_Mul"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-ceessluijk",
+      "name": "Cees Sluijk",
+      "clubs": [
+        "Velox"
+      ],
+      "firstTeamClubs": [
+        "Velox"
+      ],
+      "sources": [
+        "https://www.nieuws030.nl/nieuws/velox-voetballer-cees-sluijk-1941-2024/",
+        "https://badger-bagpipe-sppt.squarespace.com/home/cees-sluijk-82-overleden"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-henkdevisser-shs",
+      "name": "Henk de Visser",
+      "clubs": [
+        "SHS"
+      ],
+      "firstTeamClubs": [
+        "SHS"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/shs/",
+        "https://vvzwijndrecht.jouwweb.nl/nieuwste"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-branimirvratnjan",
+      "name": "Branimir Vratnjan",
+      "clubs": [
+        "Holland Sport"
+      ],
+      "firstTeamClubs": [
+        "Holland Sport"
+      ],
+      "sources": [
+        "https://www.adostats.nl/details/001462/holland-sport-a-d-o-/gamestats.htm",
+        "https://www.dnevnik.rs/lat/sport/fudbal/ne-zaboravljeni-branimir-vratnjan-s-fudbalom-na-sniranje-sanjao-velikim-stadionima-pa-stigao-do-proletera-novog-sada-crvene-zvezde-den-haga-2026-06-21"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-veljkoaleksic",
+      "name": "Veljko Aleksić",
+      "aliases": [
+        "Valjko Aleksic"
+      ],
+      "clubs": [
+        "Holland Sport"
+      ],
+      "firstTeamClubs": [
+        "Holland Sport"
+      ],
+      "sources": [
+        "https://www.weltfussball.de/person/pe369828/veljko-aleksic/",
+        "https://fss.rs/en/in-memoriam-veljko-aleksic/",
+        "https://meridiansport.rs/fudbal/veljko-aleksic-in-memoriam-crvena-zvezda/"
       ]
     }
   ],

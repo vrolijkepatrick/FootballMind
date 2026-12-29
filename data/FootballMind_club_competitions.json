@@ -840,7 +840,8 @@
       "Eerste Divisie"
     ],
     "KFC": [
-      "Eerste Divisie"
+      "Eerste Divisie",
+      "Tweede Divisie"
     ],
     "Leeuwarden": [
       "Eerste Divisie",
@@ -856,6 +857,10 @@
       "Tweede Divisie"
     ],
     "RCH": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "HVV Helmond": [
       "Eerste Divisie",
       "Tweede Divisie"
     ]
@@ -1587,7 +1592,7 @@
         ]
       },
       {
-        "id": "FM-EREDIVISIE-TOP-piet-kruiver",
+        "id": "FM-PSV-HIST-pietkruiver",
         "name": "Piet Kruiver",
         "seasons": [
           {

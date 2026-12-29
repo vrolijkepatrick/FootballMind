@@ -4,8 +4,8 @@
   "status": "Ronde 3, gedeeltelijke historische uitbreiding; geen volledige seizoensinventaris",
   "summary": {
     "oldCount": 97919,
-    "newCount": 98112,
-    "added": 193,
+    "newCount": 98128,
+    "added": 209,
     "append": 189,
     "updated": 17,
     "stat": {
@@ -29,11 +29,11 @@
       },
       "Baronie": {
         "checked": 20,
-        "new": 17,
+        "new": 19,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 2,
+        "held": 0,
         "aliases": 0
       },
       "DOSKO": {
@@ -56,29 +56,29 @@
       },
       "DHC": {
         "checked": 12,
-        "new": 9,
+        "new": 11,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 2,
+        "held": 0,
         "aliases": 0
       },
       "EBOH": {
         "checked": 14,
         "new": 12,
-        "links": 0,
+        "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 2,
+        "held": 1,
         "aliases": 1
       },
       "Emma": {
         "checked": 12,
         "new": 10,
-        "links": 1,
+        "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 1,
+        "held": 0,
         "aliases": 0
       },
       "'t Gooi": {
@@ -92,11 +92,11 @@
       },
       "SC Gooiland": {
         "checked": 20,
-        "new": 14,
+        "new": 16,
         "links": 4,
         "senior": 0,
         "already": 0,
-        "held": 2,
+        "held": 0,
         "aliases": 0
       },
       "HVV Helmond": {
@@ -119,11 +119,11 @@
       },
       "FC Hilversum": {
         "checked": 15,
-        "new": 10,
+        "new": 13,
         "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 3,
+        "held": 0,
         "aliases": 0
       },
       "SC Amersfoort": {
@@ -155,20 +155,20 @@
       },
       "Oldenzaal": {
         "checked": 18,
-        "new": 15,
+        "new": 17,
         "links": 0,
         "senior": 0,
         "already": 0,
-        "held": 3,
-        "aliases": 0
+        "held": 1,
+        "aliases": 1
       },
       "ONA": {
         "checked": 11,
-        "new": 9,
+        "new": 11,
         "links": 0,
         "senior": 0,
         "already": 0,
-        "held": 2,
+        "held": 0,
         "aliases": 0
       },
       "Oosterparkers": {
@@ -182,16 +182,16 @@
       },
       "RCH": {
         "checked": 14,
-        "new": 9,
-        "links": 1,
+        "new": 12,
+        "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 4,
-        "aliases": 1
+        "held": 0,
+        "aliases": 8
       }
     },
-    "extraLinks": 50,
-    "pending": 21,
+    "extraLinks": 54,
+    "pending": 2,
     "baseAudit": [
       155,
       0
@@ -202,11 +202,11 @@
     ],
     "oldAmb": 81,
     "newAmb": 81,
-    "tests": 278,
-    "testsPassed": 278,
-    "distinctClueTests": 274,
-    "aliasTests": 10,
-    "aliasPassed": 10,
+    "tests": 301,
+    "testsPassed": 301,
+    "distinctClueTests": 297,
+    "aliasTests": 18,
+    "aliasPassed": 18,
     "followUpResolved": 13,
     "existingDuplicatesMerged": 1,
     "excluded": 1
@@ -767,61 +767,10 @@
   ],
   "pending": [
     {
-      "club": "Baronie",
-      "name": "Hans de Jongh",
-      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "Baronie",
-      "name": "Jan Segers",
-      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-PSV-HIST-hanssegers",
-          "name": "Hans Segers",
-          "clubs": [
-            "PSV"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "DHC",
-      "name": "Jan van der Velden",
-      "source": "https://historiebetaaldvoetbal.nl/dhc/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "DHC",
-      "name": "Gerrit Lupker",
-      "source": "https://historiebetaaldvoetbal.nl/dhc/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "EBOH",
-      "name": "Hans de Vos",
-      "source": "https://historiebetaaldvoetbal.nl/eboh/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-HIST-NL-R2-hansdevos",
-          "name": "Hans de Vos",
-          "clubs": [
-            "DFC"
-          ]
-        }
-      ]
-    },
-    {
       "club": "EBOH",
       "name": "Wim van den Heuvel",
       "source": "https://historiebetaaldvoetbal.nl/eboh/",
-      "reason": "identiteits- of spellingcontrole nodig",
+      "reason": "EBOH-voetballer daadwerkelijk bevestigd door bekerdoelpunt in 1959. Wilhelmina-naamgenoot behoorde rond 1962 tot jeugdselectie en werd later aan FC Den Bosch verbonden; leeftijdsverschil aannemelijk, maar geen definitief identiteitsbewijs. Geen onzekere samenvoeging of tweede record.",
       "candidates": [
         {
           "id": "FM-HIST-NL-R2-wimvandenheuvel",
@@ -830,155 +779,24 @@
             "Wilhelmina"
           ]
         }
+      ],
+      "reviewSources": [
+        "https://historiebetaaldvoetbal.nl/eboh/",
+        "https://www.voetbalarchieven.nl/competitie/knvb-beker-1958-1959/",
+        "https://www.rkvvwilhelmina.nl/talenten-van-weleer-zien-elkaar-na-60-jaar-terug-bij-wilhelmina/"
       ]
-    },
-    {
-      "club": "Emma",
-      "name": "Bram van der Hoeven",
-      "source": "https://historiebetaaldvoetbal.nl/emma/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-HIST-NL-bramvanderhoeven",
-          "name": "Bram van der Hoeven",
-          "clubs": [
-            "GVAV"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "SC Gooiland",
-      "name": "Johan Schouten",
-      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "SC Gooiland",
-      "name": "Paul Kramer",
-      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "FC Hilversum",
-      "name": "Joop de Haan",
-      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "FC Hilversum",
-      "name": "Cor van Maren",
-      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "LEGEND-COR-VAN-MAREN",
-          "name": "Cor van Maren",
-          "clubs": [
-            "ADO Den Haag"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "FC Hilversum",
-      "name": "Gerard de Jongh",
-      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "Oldenzaal",
-      "name": "Jo Kaptein",
-      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "Oldenzaal",
-      "name": "Eddy Vermeer",
-      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
     },
     {
       "club": "Oldenzaal",
       "name": "Evert Vermeer",
       "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "ONA",
-      "name": "Cees van den Berg",
-      "source": "https://historiebetaaldvoetbal.nl/ona/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "LEGEND-CEES-VAN-DEN-BERG",
-          "name": "Cees van den Berg",
-          "clubs": [
-            "FC Utrecht",
-            "FC Wageningen"
-          ]
-        }
+      "reason": "Fotobijschrift Oldenzaal 1960/61 vermeldt Evert; andere seizoenen en wedstrijdbeelden noemen Eddy. Eddy is aantoonbaar toegevoegd. Nog niet bewezen of Evert een fout, een roepnaamvariant of andere persoon is.",
+      "candidates": [],
+      "reviewSources": [
+        "https://vvoldenzaal-historie.jouwweb.nl/boeken/vv-oldenzaal-en-t-heuveltje-1914-1976",
+        "https://historiebetaaldvoetbal.nl/oldenzaal/",
+        "https://www.oldenzaalaz.nl/w/wim-de-bois"
       ]
-    },
-    {
-      "club": "ONA",
-      "name": "Nico Koster",
-      "source": "https://historiebetaaldvoetbal.nl/ona/",
-      "reason": "mogelijke bestaande speler of naamvariant",
-      "candidates": [
-        {
-          "id": "TM704077",
-          "name": "Nick Koster",
-          "clubs": [
-            "AFC Amsterdam",
-            "Aalsmeer",
-            "FC Aalsmeer"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "RCH",
-      "name": "John Engelsma",
-      "source": "https://historiebetaaldvoetbal.nl/rch/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "RCH",
-      "name": "Ab Koning",
-      "source": "https://historiebetaaldvoetbal.nl/rch/",
-      "reason": "mogelijke bestaande speler of naamvariant",
-      "candidates": [
-        {
-          "id": "FM-SC-koninbob001",
-          "name": "Bob Koning",
-          "clubs": [
-            "Telstar"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "RCH",
-      "name": "Laslo Nanai",
-      "source": "https://historiebetaaldvoetbal.nl/rch/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "RCH",
-      "name": "Loek Biesbrouck junior",
-      "source": "https://historiebetaaldvoetbal.nl/rch/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
     }
   ],
   "extraLinks": [
@@ -1231,6 +1049,62 @@
       "name": "Piet Kruiver",
       "club": "DWS",
       "source": "https://historiebetaaldvoetbal.nl/kfc/"
+    },
+    {
+      "name": "Johan Engelsma",
+      "club": "Ajax",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Johan_Engelsma",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://www.afc-ajax.info/nl/seizoen-competitie/1958-59/beker",
+        "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1964-1965/",
+        "https://historiebetaaldvoetbal.nl/velox/",
+        "https://www.ajaxdaily.com/2024/the-youngest-goalscorers-in-the-history-of-ajax/"
+      ]
+    },
+    {
+      "name": "Johan Engelsma",
+      "club": "De Volewijckers",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Johan_Engelsma",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://www.afc-ajax.info/nl/seizoen-competitie/1958-59/beker",
+        "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1964-1965/",
+        "https://historiebetaaldvoetbal.nl/velox/",
+        "https://www.ajaxdaily.com/2024/the-youngest-goalscorers-in-the-history-of-ajax/"
+      ]
+    },
+    {
+      "name": "Johan Engelsma",
+      "club": "Velox",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Johan_Engelsma",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://www.afc-ajax.info/nl/seizoen-competitie/1958-59/beker",
+        "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1964-1965/",
+        "https://historiebetaaldvoetbal.nl/velox/",
+        "https://www.ajaxdaily.com/2024/the-youngest-goalscorers-in-the-history-of-ajax/"
+      ]
+    },
+    {
+      "name": "Johan Engelsma",
+      "club": "EDO",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/rch/",
+        "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Johan_Engelsma",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://www.afc-ajax.info/nl/seizoen-competitie/1958-59/beker",
+        "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1964-1965/",
+        "https://historiebetaaldvoetbal.nl/velox/",
+        "https://www.ajaxdaily.com/2024/the-youngest-goalscorers-in-the-history-of-ajax/"
+      ]
     }
   ],
   "competitions": {
@@ -3570,6 +3444,213 @@
       "secondClue": "Willem II",
       "distinctClues": true,
       "ok": true
+    },
+    {
+      "name": "Hans de Jongh",
+      "id": "FM-HIST-NL-R3-FOLLOW-hansdejongh",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Segers",
+      "id": "FM-HIST-NL-R3-FOLLOW-jansegers",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan van der Velden",
+      "id": "FM-HIST-NL-R3-FOLLOW-janvandervelden",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Gerrit Lupker",
+      "id": "FM-HIST-NL-R3-FOLLOW-gerritlupker",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hans de Vos",
+      "id": "FM-HIST-NL-R2-hansdevos",
+      "club": "EBOH",
+      "secondClue": "DFC",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Bram van der Hoeven",
+      "id": "FM-HIST-NL-bramvanderhoeven",
+      "club": "Emma",
+      "secondClue": "GVAV",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Johan Schouten",
+      "id": "FM-HIST-NL-R3-FOLLOW-johanschouten",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Paul Kramer",
+      "id": "FM-HIST-NL-R3-FOLLOW-paulkramer",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Joop de Haan",
+      "id": "FM-HIST-NL-R3-FOLLOW-joopdehaan",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Kees van Maren",
+      "id": "FM-HIST-NL-R3-FOLLOW-keesvanmaren-fchilversum",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Gerard de Jongh",
+      "id": "FM-HIST-NL-R3-FOLLOW-gerarddejongh",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Joop Kaptein",
+      "id": "FM-HIST-NL-R3-FOLLOW-joopkaptein",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Eddy Vermeer",
+      "id": "FM-HIST-NL-R3-FOLLOW-eddyvermeer",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cees van den Berg",
+      "id": "FM-HIST-NL-R3-FOLLOW-ceesvandenberg-ona",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Nico Koster",
+      "id": "FM-HIST-NL-R3-FOLLOW-nicokoster",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "id": "FM-HIST-NL-R3-johanengelsma",
+      "club": "RCH",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "id": "FM-HIST-NL-R3-johanengelsma",
+      "club": "Ajax",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "id": "FM-HIST-NL-R3-johanengelsma",
+      "club": "De Volewijckers",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "id": "FM-HIST-NL-R3-johanengelsma",
+      "club": "Velox",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "id": "FM-HIST-NL-R3-johanengelsma",
+      "club": "EDO",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ab Koning",
+      "id": "FM-HIST-NL-R3-FOLLOW-abkoning",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "László Nánai",
+      "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Loek Biesbrouck junior",
+      "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
     }
   ],
   "aliasTests": [
@@ -3621,6 +3702,54 @@
     {
       "name": "Ries Fok senior",
       "alias": "Ries Fok sr.",
+      "ok": true
+    },
+    {
+      "name": "Joop Kaptein",
+      "id": "FM-HIST-NL-R3-FOLLOW-joopkaptein",
+      "alias": "Jo Kaptein",
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "id": "FM-HIST-NL-R3-johanengelsma",
+      "alias": "John Engelsma",
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "id": "FM-HIST-NL-R3-johanengelsma",
+      "alias": "Joannes Engelsma",
+      "ok": true
+    },
+    {
+      "name": "László Nánai",
+      "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+      "alias": "Laslo Nanai",
+      "ok": true
+    },
+    {
+      "name": "László Nánai",
+      "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+      "alias": "Laszlo Nanai",
+      "ok": true
+    },
+    {
+      "name": "Loek Biesbrouck junior",
+      "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+      "alias": "Loek Biesbrouck jr.",
+      "ok": true
+    },
+    {
+      "name": "Loek Biesbrouck junior",
+      "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+      "alias": "Louk Biesbrouck junior",
+      "ok": true
+    },
+    {
+      "name": "Loek Biesbrouck junior",
+      "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+      "alias": "Louis Biesbrouck junior",
       "ok": true
     }
   ],
@@ -3843,6 +3972,1012 @@
     "notes": [
       "Cees van Ierssel: Kees is bevestigd bij Baronie; exacte roepnaam Cees onbewezen.",
       "Ries Fok senior onderscheiden van zoon; historische foto, geen individuele wedstrijdstatistiek."
+    ]
+  },
+  "identityFollowUp": {
+    "date": "2026-12-29",
+    "baseCommit": "5354d37558a2b00f4c442f8f8dda4872b762cf86",
+    "summary": {
+      "before": 98112,
+      "after": 98128,
+      "reviewed": 21,
+      "resolved": 19,
+      "remaining": 2,
+      "newPlayers": 16,
+      "existingPlayersUpdated": 3,
+      "newClubLinksForExistingPlayers": 7,
+      "extraLinksOutsidePrimaryCases": 4,
+      "newSeniorFlags": 18,
+      "aliasAdds": 8,
+      "audit": [
+        155,
+        0
+      ],
+      "tests": 23,
+      "testsPassed": 23,
+      "distinctClueTests": 23,
+      "aliasTests": 8,
+      "aliasPassed": 8,
+      "identityChecks": 6,
+      "identityChecksPassed": 6,
+      "priorAnswerTests": 278,
+      "priorAnswerTestsPassed": 278,
+      "oldAmb": 81,
+      "newAmb": 81
+    },
+    "originalPending": [
+      {
+        "club": "Baronie",
+        "name": "Hans de Jongh",
+        "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "Baronie",
+        "name": "Jan Segers",
+        "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": [
+          {
+            "id": "FM-PSV-HIST-hanssegers",
+            "name": "Hans Segers",
+            "clubs": [
+              "PSV"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "DHC",
+        "name": "Jan van der Velden",
+        "source": "https://historiebetaaldvoetbal.nl/dhc/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "DHC",
+        "name": "Gerrit Lupker",
+        "source": "https://historiebetaaldvoetbal.nl/dhc/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "EBOH",
+        "name": "Hans de Vos",
+        "source": "https://historiebetaaldvoetbal.nl/eboh/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": [
+          {
+            "id": "FM-HIST-NL-R2-hansdevos",
+            "name": "Hans de Vos",
+            "clubs": [
+              "DFC"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "EBOH",
+        "name": "Wim van den Heuvel",
+        "source": "https://historiebetaaldvoetbal.nl/eboh/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": [
+          {
+            "id": "FM-HIST-NL-R2-wimvandenheuvel",
+            "name": "Wim van den Heuvel",
+            "clubs": [
+              "Wilhelmina"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "Emma",
+        "name": "Bram van der Hoeven",
+        "source": "https://historiebetaaldvoetbal.nl/emma/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": [
+          {
+            "id": "FM-HIST-NL-bramvanderhoeven",
+            "name": "Bram van der Hoeven",
+            "clubs": [
+              "GVAV"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "SC Gooiland",
+        "name": "Johan Schouten",
+        "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "SC Gooiland",
+        "name": "Paul Kramer",
+        "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "FC Hilversum",
+        "name": "Joop de Haan",
+        "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "FC Hilversum",
+        "name": "Cor van Maren",
+        "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": [
+          {
+            "id": "LEGEND-COR-VAN-MAREN",
+            "name": "Cor van Maren",
+            "clubs": [
+              "ADO Den Haag"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "FC Hilversum",
+        "name": "Gerard de Jongh",
+        "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "Oldenzaal",
+        "name": "Jo Kaptein",
+        "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "Oldenzaal",
+        "name": "Eddy Vermeer",
+        "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "Oldenzaal",
+        "name": "Evert Vermeer",
+        "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "ONA",
+        "name": "Cees van den Berg",
+        "source": "https://historiebetaaldvoetbal.nl/ona/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": [
+          {
+            "id": "LEGEND-CEES-VAN-DEN-BERG",
+            "name": "Cees van den Berg",
+            "clubs": [
+              "FC Utrecht",
+              "FC Wageningen"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "ONA",
+        "name": "Nico Koster",
+        "source": "https://historiebetaaldvoetbal.nl/ona/",
+        "reason": "mogelijke bestaande speler of naamvariant",
+        "candidates": [
+          {
+            "id": "TM704077",
+            "name": "Nick Koster",
+            "clubs": [
+              "AFC Amsterdam",
+              "Aalsmeer",
+              "FC Aalsmeer"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "RCH",
+        "name": "John Engelsma",
+        "source": "https://historiebetaaldvoetbal.nl/rch/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "RCH",
+        "name": "Ab Koning",
+        "source": "https://historiebetaaldvoetbal.nl/rch/",
+        "reason": "mogelijke bestaande speler of naamvariant",
+        "candidates": [
+          {
+            "id": "FM-SC-koninbob001",
+            "name": "Bob Koning",
+            "clubs": [
+              "Telstar"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "RCH",
+        "name": "Laslo Nanai",
+        "source": "https://historiebetaaldvoetbal.nl/rch/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      },
+      {
+        "club": "RCH",
+        "name": "Loek Biesbrouck junior",
+        "source": "https://historiebetaaldvoetbal.nl/rch/",
+        "reason": "identiteits- of spellingcontrole nodig",
+        "candidates": []
+      }
+    ],
+    "players": [
+      {
+        "club": "Baronie",
+        "name": "Hans de Jongh",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/de-baronie/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1965-1966/"
+        ],
+        "note": "Doelpunt voor Baronie tegen Hermes DVS op 9 januari 1966.",
+        "id": "FM-HIST-NL-R3-FOLLOW-hansdejongh",
+        "existing": false,
+        "addedClubs": [
+          "Baronie"
+        ],
+        "addedFirstTeamClubs": [
+          "Baronie"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "Baronie",
+        "name": "Jan Segers",
+        "senior": false,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/de-baronie/",
+          "https://www.psv.nl/teams/psv-academy/speler/hans-segers"
+        ],
+        "note": "Selectiefoto 1964. Hans Segers van PSV geboren in 1961; niet dezelfde speler. Geen individueel duel bevestigd.",
+        "id": "FM-HIST-NL-R3-FOLLOW-jansegers",
+        "existing": false,
+        "addedClubs": [
+          "Baronie"
+        ],
+        "addedFirstTeamClubs": [],
+        "addedAliases": []
+      },
+      {
+        "club": "DHC",
+        "name": "Jan van der Velden",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/dhc/",
+          "https://www.delftopzondag.nl/nieuws/algemeen/95039/hoe-gaat-het-met-cees-van-velzen-",
+          "https://www.delftopzondag.nl/nieuws/sport/29697/hoe-gaat-het-met-nelis-kalden-"
+        ],
+        "note": "DHC-ploegfoto 1959/60 en oud-ploeggenoot Nelis Kalden bevestigen de identiteit. Niet gelijkgesteld aan de in 2012 overleden keeper van Sparta/SVV; DHC-ploeggenoot spreekt in 2014 over jaarlijks samenkomen.",
+        "id": "FM-HIST-NL-R3-FOLLOW-janvandervelden",
+        "existing": false,
+        "addedClubs": [
+          "DHC"
+        ],
+        "addedFirstTeamClubs": [
+          "DHC"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "DHC",
+        "name": "Gerrit Lupker",
+        "senior": false,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/dhc/",
+          "https://sportprenten.nl/een-gouden-eeuw-voor-dhc-2/"
+        ],
+        "note": "Gedateerde selectie 1959/60; nog geen individuele wedstrijdgegevens.",
+        "id": "FM-HIST-NL-R3-FOLLOW-gerritlupker",
+        "existing": false,
+        "addedClubs": [
+          "DHC"
+        ],
+        "addedFirstTeamClubs": [],
+        "addedAliases": []
+      },
+      {
+        "club": "EBOH",
+        "name": "Hans de Vos",
+        "id": "FM-HIST-NL-R2-hansdevos",
+        "senior": true,
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/knvb-beker-1958-1959/",
+          "https://www.transfermarkt.com/dfc-dordrecht/transfers/verein/28663/saison_id/1959",
+          "https://historiebetaaldvoetbal.nl/eboh/"
+        ],
+        "note": "Scoorde in de beker voor EBOH in januari 1959; transfer EBOH naar DFC in 1959 expliciet vermeld.",
+        "existing": true,
+        "addedClubs": [
+          "EBOH"
+        ],
+        "addedFirstTeamClubs": [
+          "EBOH"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "Emma",
+        "name": "Bram van der Hoeven",
+        "id": "FM-HIST-NL-bramvanderhoeven",
+        "senior": true,
+        "sources": [
+          "https://www.sportinstad.nl/artikel/eredivisie",
+          "https://historiebetaaldvoetbal.nl/emma/",
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=47&persid=26212"
+        ],
+        "note": "Overgang van Emma naar GVAV expliciet beschreven; foto Emma 1954 en wedstrijdgegevens GVAV.",
+        "existing": true,
+        "addedClubs": [
+          "Emma"
+        ],
+        "addedFirstTeamClubs": [
+          "Emma"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "SC Gooiland",
+        "name": "Johan Schouten",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+          "https://www.svsgraveland.nl/1/528/elftal-van-de-eeuw---line-up-012/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-1970-1971/"
+        ],
+        "note": "Clubhistorie beschrijft zijn jubileumwedstrijd in 1969; doelpunt tegen AGOVV 31 januari 1971.",
+        "id": "FM-HIST-NL-R3-FOLLOW-johanschouten",
+        "existing": false,
+        "addedClubs": [
+          "SC Gooiland"
+        ],
+        "addedFirstTeamClubs": [
+          "SC Gooiland"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "SC Gooiland",
+        "name": "Paul Kramer",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+        ],
+        "note": "Wedstrijdfoto en expliciete identificatie als aanvaller in Gooiland-Hilversum van 7 augustus 1966; teamfoto 1969/70.",
+        "id": "FM-HIST-NL-R3-FOLLOW-paulkramer",
+        "existing": false,
+        "addedClubs": [
+          "SC Gooiland"
+        ],
+        "addedFirstTeamClubs": [
+          "SC Gooiland"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "FC Hilversum",
+        "name": "Joop de Haan",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+          "https://www.geheugenvanbaarn.nl/lezen/herinneringen-van-hans-5-s-zondags-naar-t-voetballen-de-gloriejaren-van-v-v-baarn"
+        ],
+        "note": "Doelpunt voor Hilversum tegen PEC op 15 april 1963 en in de beker.",
+        "id": "FM-HIST-NL-R3-FOLLOW-joopdehaan",
+        "existing": false,
+        "addedClubs": [
+          "FC Hilversum"
+        ],
+        "addedFirstTeamClubs": [
+          "FC Hilversum"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "FC Hilversum",
+        "original": "Cor van Maren",
+        "name": "Kees van Maren",
+        "senior": true,
+        "separate": true,
+        "sources": [
+          "https://feyenoordhistorie.nl/wedstrijden/4235-fc-hilversum-feyenoord-1965",
+          "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+          "https://www.adostats.nl/wedstrijd-details/002356/1930-10-12-a-d-o--sparta-rotterdam"
+        ],
+        "note": "Wedstrijdverslag gebaseerd op drie kranten van 17 mei 1965 noemt keeper Kees. Retrospectief clubarchief noemt bij hetzelfde duel Cor en bij foto Cees van Maaren. Kees geregistreerd zonder onbewezen alias; niet samengevoegd met de ADO-speler die al in 1930 speelde. Exacte naamvariant blijft een bronverschil.",
+        "id": "FM-HIST-NL-R3-FOLLOW-keesvanmaren-fchilversum",
+        "existing": false,
+        "addedClubs": [
+          "FC Hilversum"
+        ],
+        "addedFirstTeamClubs": [
+          "FC Hilversum"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "FC Hilversum",
+        "name": "Gerard de Jongh",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+          "https://historiebetaaldvoetbal.nl/t-gooi/"
+        ],
+        "note": "Bij de 2-0 zege van Hilversum op 't Gooi in 1958/59 expliciet als doelpuntenmaker genoemd.",
+        "id": "FM-HIST-NL-R3-FOLLOW-gerarddejongh",
+        "existing": false,
+        "addedClubs": [
+          "FC Hilversum"
+        ],
+        "addedFirstTeamClubs": [
+          "FC Hilversum"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "Oldenzaal",
+        "original": "Jo Kaptein",
+        "name": "Joop Kaptein",
+        "aliases": [
+          "Jo Kaptein"
+        ],
+        "senior": true,
+        "sources": [
+          "https://vvoldenzaal-historie.jouwweb.nl/boeken/vv-oldenzaal-en-t-heuveltje-1914-1976",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1957-1958/",
+          "https://historiebetaaldvoetbal.nl/oldenzaal/"
+        ],
+        "note": "Jo Kaptein in scoregegevens 1957/58 en foto; Joop Kaptein op wedstrijdfoto 18 oktober 1959 en ploegfoto 1960/61.",
+        "id": "FM-HIST-NL-R3-FOLLOW-joopkaptein",
+        "existing": false,
+        "addedClubs": [
+          "Oldenzaal"
+        ],
+        "addedFirstTeamClubs": [
+          "Oldenzaal"
+        ],
+        "addedAliases": [
+          "Jo Kaptein"
+        ]
+      },
+      {
+        "club": "Oldenzaal",
+        "name": "Eddy Vermeer",
+        "senior": true,
+        "sources": [
+          "https://vvoldenzaal-historie.jouwweb.nl/boeken/vv-oldenzaal-en-t-heuveltje-1914-1976",
+          "https://vvoldenzaal-historie.jouwweb.nl/de-foto-en-zijn-verhaal"
+        ],
+        "note": "Wedstrijdfoto's tegen Be Quick in 1958 en PEC in 1963 en huldiging eerste elftal in 1965. Evert Vermeer niet als alias zonder bewijs.",
+        "id": "FM-HIST-NL-R3-FOLLOW-eddyvermeer",
+        "existing": false,
+        "addedClubs": [
+          "Oldenzaal"
+        ],
+        "addedFirstTeamClubs": [
+          "Oldenzaal"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "ONA",
+        "name": "Cees van den Berg",
+        "senior": false,
+        "separate": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/ona/",
+          "https://www.voetbalstats.nl/spelerrefere.php?refpersid=25090&spelerpersid=25719",
+          "https://www.onsoranje.nl/teams/185189/speler/15314"
+        ],
+        "note": "ONA-selectiefoto 1957/58. Naamgenoot FC Utrecht/Wageningen geboren 8 maart 1950, dus toen een kind. Apart historisch record; geen individueel duel vastgesteld.",
+        "id": "FM-HIST-NL-R3-FOLLOW-ceesvandenberg-ona",
+        "existing": false,
+        "addedClubs": [
+          "ONA"
+        ],
+        "addedFirstTeamClubs": [],
+        "addedAliases": []
+      },
+      {
+        "club": "ONA",
+        "name": "Nico Koster",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/ona/",
+          "https://feyenoordhistorie.nl/wedstrijden/2170-feyenoord-ona-1956",
+          "https://en.wikipedia.org/wiki/Nick_Koster_%28footballer%29"
+        ],
+        "note": "Scoorde tweemaal voor ONA in het bekerduel tegen Feyenoord op 16 september 1956. Niet de moderne Nick Koster, geboren 2003.",
+        "id": "FM-HIST-NL-R3-FOLLOW-nicokoster",
+        "existing": false,
+        "addedClubs": [
+          "ONA"
+        ],
+        "addedFirstTeamClubs": [
+          "ONA"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "RCH",
+        "original": "John Engelsma",
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "aliases": [
+          "John Engelsma",
+          "Joannes Engelsma"
+        ],
+        "senior": true,
+        "extra": [
+          {
+            "club": "Ajax",
+            "senior": true
+          },
+          {
+            "club": "De Volewijckers",
+            "senior": true
+          },
+          {
+            "club": "Velox",
+            "senior": false
+          },
+          {
+            "club": "EDO",
+            "senior": false
+          }
+        ],
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/rch/",
+          "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Johan_Engelsma",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+          "https://www.afc-ajax.info/nl/seizoen-competitie/1958-59/beker",
+          "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1964-1965/",
+          "https://historiebetaaldvoetbal.nl/velox/",
+          "https://www.ajaxdaily.com/2024/the-youngest-goalscorers-in-the-history-of-ajax/"
+        ],
+        "note": "Biografie noemt beide roepnamen, bestaande Alkmaar-speler. RCH, Ajax en Volewijckers met wedstrijdgegevens bevestigd; Velox en EDO met loopbaan-/selectiebewijs. Geen jeugdinterlands als senior Oranje toegevoegd.",
+        "existing": true,
+        "addedClubs": [
+          "RCH",
+          "Ajax",
+          "De Volewijckers",
+          "Velox",
+          "EDO"
+        ],
+        "addedFirstTeamClubs": [
+          "RCH",
+          "Ajax",
+          "De Volewijckers"
+        ],
+        "addedAliases": [
+          "John Engelsma",
+          "Joannes Engelsma"
+        ]
+      },
+      {
+        "club": "RCH",
+        "name": "Ab Koning",
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/rch/",
+          "https://heraclesstatistieken.nl/wedstrijd.asp?dd=9-4-1967&seiz=196667",
+          "https://www.nhnieuws.nl/nieuws/99045/bob-koning-terug-bij-hollandia"
+        ],
+        "note": "Opstelling Heracles-RCH 9 april 1967. Niet de decennia later bij Telstar spelende Bob Koning.",
+        "id": "FM-HIST-NL-R3-FOLLOW-abkoning",
+        "existing": false,
+        "addedClubs": [
+          "RCH"
+        ],
+        "addedFirstTeamClubs": [
+          "RCH"
+        ],
+        "addedAliases": []
+      },
+      {
+        "club": "RCH",
+        "original": "Laslo Nanai",
+        "name": "László Nánai",
+        "aliases": [
+          "Laslo Nanai",
+          "Laszlo Nanai"
+        ],
+        "senior": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/rch/",
+          "https://heraclesstatistieken.nl/wedstrijd.asp?dd=9-4-1967&seiz=196667",
+          "https://www.voetbalarchieven.nl/competitie/eerste-divisie-b-1959-1960/"
+        ],
+        "note": "Opstelling bij RCH 1967 bevestigt Laszlo Nanai; wedstrijdarchief gebruikt Hongaarse schrijfwijze László Nánai.",
+        "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+        "existing": false,
+        "addedClubs": [
+          "RCH"
+        ],
+        "addedFirstTeamClubs": [
+          "RCH"
+        ],
+        "addedAliases": [
+          "Laslo Nanai",
+          "Laszlo Nanai"
+        ]
+      },
+      {
+        "club": "RCH",
+        "name": "Loek Biesbrouck junior",
+        "aliases": [
+          "Loek Biesbrouck jr.",
+          "Louk Biesbrouck junior",
+          "Louis Biesbrouck junior"
+        ],
+        "senior": true,
+        "separate": true,
+        "sources": [
+          "https://www.rch-voetbal.nl/in-memoriam-loek-biesbrouck-jr/",
+          "https://nos.nl/artikel/2047085-rivaldo-en-zoon-scoren-in-een-duel",
+          "https://historiebetaaldvoetbal.nl/rch/",
+          "https://kiwix.tader.nl/content/wikipedia_nl_all_maxi_2024-04/A/Lijst_van_spelers_van_RCH"
+        ],
+        "note": "Vader en zoon speelden samen in de eerste divisie op 7 februari 1960. Geen gedeelde naamalias zonder junior-toevoeging.",
+        "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+        "existing": false,
+        "addedClubs": [
+          "RCH"
+        ],
+        "addedFirstTeamClubs": [
+          "RCH"
+        ],
+        "addedAliases": [
+          "Loek Biesbrouck jr.",
+          "Louk Biesbrouck junior",
+          "Louis Biesbrouck junior"
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "club": "EBOH",
+        "name": "Wim van den Heuvel",
+        "source": "https://historiebetaaldvoetbal.nl/eboh/",
+        "reason": "EBOH-voetballer daadwerkelijk bevestigd door bekerdoelpunt in 1959. Wilhelmina-naamgenoot behoorde rond 1962 tot jeugdselectie en werd later aan FC Den Bosch verbonden; leeftijdsverschil aannemelijk, maar geen definitief identiteitsbewijs. Geen onzekere samenvoeging of tweede record.",
+        "candidates": [
+          {
+            "id": "FM-HIST-NL-R2-wimvandenheuvel",
+            "name": "Wim van den Heuvel",
+            "clubs": [
+              "Wilhelmina"
+            ]
+          }
+        ],
+        "reviewSources": [
+          "https://historiebetaaldvoetbal.nl/eboh/",
+          "https://www.voetbalarchieven.nl/competitie/knvb-beker-1958-1959/",
+          "https://www.rkvvwilhelmina.nl/talenten-van-weleer-zien-elkaar-na-60-jaar-terug-bij-wilhelmina/"
+        ]
+      },
+      {
+        "club": "Oldenzaal",
+        "name": "Evert Vermeer",
+        "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+        "reason": "Fotobijschrift Oldenzaal 1960/61 vermeldt Evert; andere seizoenen en wedstrijdbeelden noemen Eddy. Eddy is aantoonbaar toegevoegd. Nog niet bewezen of Evert een fout, een roepnaamvariant of andere persoon is.",
+        "candidates": [],
+        "reviewSources": [
+          "https://vvoldenzaal-historie.jouwweb.nl/boeken/vv-oldenzaal-en-t-heuveltje-1914-1976",
+          "https://historiebetaaldvoetbal.nl/oldenzaal/",
+          "https://www.oldenzaalaz.nl/w/wim-de-bois"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "name": "Hans de Jongh",
+        "id": "FM-HIST-NL-R3-FOLLOW-hansdejongh",
+        "club": "Baronie",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Jan Segers",
+        "id": "FM-HIST-NL-R3-FOLLOW-jansegers",
+        "club": "Baronie",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": false,
+        "ok": true
+      },
+      {
+        "name": "Jan van der Velden",
+        "id": "FM-HIST-NL-R3-FOLLOW-janvandervelden",
+        "club": "DHC",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Gerrit Lupker",
+        "id": "FM-HIST-NL-R3-FOLLOW-gerritlupker",
+        "club": "DHC",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": false,
+        "ok": true
+      },
+      {
+        "name": "Hans de Vos",
+        "id": "FM-HIST-NL-R2-hansdevos",
+        "club": "EBOH",
+        "secondClue": "DFC",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Bram van der Hoeven",
+        "id": "FM-HIST-NL-bramvanderhoeven",
+        "club": "Emma",
+        "secondClue": "GVAV",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Johan Schouten",
+        "id": "FM-HIST-NL-R3-FOLLOW-johanschouten",
+        "club": "SC Gooiland",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Paul Kramer",
+        "id": "FM-HIST-NL-R3-FOLLOW-paulkramer",
+        "club": "SC Gooiland",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Joop de Haan",
+        "id": "FM-HIST-NL-R3-FOLLOW-joopdehaan",
+        "club": "FC Hilversum",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Kees van Maren",
+        "id": "FM-HIST-NL-R3-FOLLOW-keesvanmaren-fchilversum",
+        "club": "FC Hilversum",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Gerard de Jongh",
+        "id": "FM-HIST-NL-R3-FOLLOW-gerarddejongh",
+        "club": "FC Hilversum",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Joop Kaptein",
+        "id": "FM-HIST-NL-R3-FOLLOW-joopkaptein",
+        "club": "Oldenzaal",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Eddy Vermeer",
+        "id": "FM-HIST-NL-R3-FOLLOW-eddyvermeer",
+        "club": "Oldenzaal",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Cees van den Berg",
+        "id": "FM-HIST-NL-R3-FOLLOW-ceesvandenberg-ona",
+        "club": "ONA",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": false,
+        "ok": true
+      },
+      {
+        "name": "Nico Koster",
+        "id": "FM-HIST-NL-R3-FOLLOW-nicokoster",
+        "club": "ONA",
+        "secondClue": "Tweede Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "club": "RCH",
+        "secondClue": "Alkmaar '54",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "club": "Ajax",
+        "secondClue": "Alkmaar '54",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "club": "De Volewijckers",
+        "secondClue": "Alkmaar '54",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "club": "Velox",
+        "secondClue": "Alkmaar '54",
+        "distinctClues": true,
+        "senior": false,
+        "ok": true
+      },
+      {
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "club": "EDO",
+        "secondClue": "Alkmaar '54",
+        "distinctClues": true,
+        "senior": false,
+        "ok": true
+      },
+      {
+        "name": "Ab Koning",
+        "id": "FM-HIST-NL-R3-FOLLOW-abkoning",
+        "club": "RCH",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "László Nánai",
+        "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+        "club": "RCH",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      },
+      {
+        "name": "Loek Biesbrouck junior",
+        "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+        "club": "RCH",
+        "secondClue": "Eerste Divisie",
+        "distinctClues": true,
+        "senior": true,
+        "ok": true
+      }
+    ],
+    "aliasTests": [
+      {
+        "name": "Joop Kaptein",
+        "id": "FM-HIST-NL-R3-FOLLOW-joopkaptein",
+        "alias": "Jo Kaptein",
+        "ok": true
+      },
+      {
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "alias": "John Engelsma",
+        "ok": true
+      },
+      {
+        "name": "Johan Engelsma",
+        "id": "FM-HIST-NL-R3-johanengelsma",
+        "alias": "Joannes Engelsma",
+        "ok": true
+      },
+      {
+        "name": "László Nánai",
+        "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+        "alias": "Laslo Nanai",
+        "ok": true
+      },
+      {
+        "name": "László Nánai",
+        "id": "FM-HIST-NL-R3-FOLLOW-laszlonanai",
+        "alias": "Laszlo Nanai",
+        "ok": true
+      },
+      {
+        "name": "Loek Biesbrouck junior",
+        "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+        "alias": "Loek Biesbrouck jr.",
+        "ok": true
+      },
+      {
+        "name": "Loek Biesbrouck junior",
+        "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+        "alias": "Louk Biesbrouck junior",
+        "ok": true
+      },
+      {
+        "name": "Loek Biesbrouck junior",
+        "id": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch",
+        "alias": "Louis Biesbrouck junior",
+        "ok": true
+      }
+    ],
+    "separateChecks": [
+      {
+        "check": "Cees van den Berg: ONA en Utrecht/Wageningen niet gecombineerd",
+        "ok": true
+      },
+      {
+        "check": "ADO-speler Cor van Maren krijgt geen Hilversum",
+        "ok": true
+      },
+      {
+        "check": "Jan Segers geen PSV-koppeling",
+        "ok": true
+      },
+      {
+        "check": "Bob Koning geen RCH-koppeling",
+        "ok": true
+      },
+      {
+        "check": "Loek Biesbrouck vader en zoon gescheiden",
+        "ok": true
+      },
+      {
+        "check": "Johan/John Engelsma één speler",
+        "ok": true
+      }
+    ],
+    "notes": [
+      "Kees/Cor/Cees van Maren: match report uses Kees, no unproved aliases; ADO record preserved.",
+      "Two outstanding identities: Wim van den Heuvel and Evert Vermeer. Older round 2 cases unchanged.",
+      "Jan Segers, Gerrit Lupker and the ONA Cees van den Berg: squad evidence only; not marked as individual senior appearances.",
+      "The game validator tests acceptance, not independent historical accuracy."
     ]
   }
 }

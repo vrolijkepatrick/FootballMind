@@ -83152,18 +83152,31 @@
       "aliases": [],
       "clubs": [
         "PSV",
-        "Feyenoord"
+        "Feyenoord",
+        "KFC",
+        "LR Vicenza",
+        "DWS"
       ],
       "firstTeamClubs": [
         "PSV",
-        "Feyenoord"
+        "Feyenoord",
+        "KFC",
+        "LR Vicenza",
+        "DWS"
       ],
-      "internationalTeams": [],
+      "internationalTeams": [
+        "Nederland"
+      ],
       "awards": [],
       "competitions": [],
       "source": "https://www.voetbalarchieven.nl/clubs/PSV/",
       "sources": [
-        "https://www.voetbalarchieven.nl/clubs/PSV/"
+        "https://www.voetbalarchieven.nl/clubs/PSV/",
+        "https://historiebetaaldvoetbal.nl/kfc/",
+        "https://www.nporadio5.nl/nieuws/adres-onbekend/adbf0a8e-9672-4ae9-b8d2-498edc64ad1a/nabestaanden-van-piet-kruiver"
+      ],
+      "sourceIds": [
+        "FM-EREDIVISIE-TOP-piet-kruiver"
       ]
     },
     {
@@ -85521,17 +85534,20 @@
       "name": "Kees van Ierssel",
       "aliases": [],
       "clubs": [
-        "FC Twente"
+        "FC Twente",
+        "Baronie"
       ],
       "firstTeamClubs": [
-        "FC Twente"
+        "FC Twente",
+        "Baronie"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.voetbalstats.nl/listclubclubere.php?clubid1=40&clubid2=42",
       "sources": [
-        "https://www.voetbalstats.nl/listclubclubere.php?clubid1=40&clubid2=42"
+        "https://www.voetbalstats.nl/listclubclubere.php?clubid1=40&clubid2=42",
+        "https://www.twenteinsite.nl/fc-twente-nieuws/het-fc-twente-alfabet-f-tm-k"
       ]
     },
     {
@@ -86669,17 +86685,21 @@
       "name": "Karel Jansen",
       "aliases": [],
       "clubs": [
-        "ADO Den Haag"
+        "ADO Den Haag",
+        "DHC"
       ],
       "firstTeamClubs": [
-        "ADO Den Haag"
+        "ADO Den Haag",
+        "DHC"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.adostats.nl/clubvan100",
       "sources": [
-        "https://www.adostats.nl/clubvan100"
+        "https://www.adostats.nl/clubvan100",
+        "https://www.vi.nl/nieuws/karel-jansen-rode-rakker-en-godfather",
+        "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/overig/2161-nieuwe-prijzen-tijdens-internationaal-jeugdtoernooi"
       ]
     },
     {
@@ -89238,7 +89258,8 @@
         "Brabantia"
       ],
       "firstTeamClubs": [
-        "Willem II"
+        "Willem II",
+        "Brabantia"
       ],
       "internationalTeams": [],
       "awards": [],
@@ -89246,7 +89267,9 @@
       "source": "https://www.tilbo.com/41814-2/",
       "sources": [
         "https://www.tilbo.com/41814-2/",
-        "https://www.eindhoveninbeeld.com/photodetail.php?id=46643"
+        "https://www.eindhoveninbeeld.com/photodetail.php?id=46643",
+        "https://www.vvbrabantia.nl/1/358/in-memoriam-nico-van-elderen/",
+        "https://www.willem-ii.nl/artikel/bekerwinnaar-nico-van-elderen-overleden"
       ]
     },
     {
@@ -92360,17 +92383,23 @@
       "name": "Dick Schouten",
       "aliases": [],
       "clubs": [
-        "AZ"
+        "AZ",
+        "KFC",
+        "FC Zaanstreek"
       ],
       "firstTeamClubs": [
-        "AZ"
+        "AZ",
+        "KFC",
+        "FC Zaanstreek"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.voetbalstats.nl/allespereclub.php?clubid=160",
       "sources": [
-        "https://www.voetbalstats.nl/allespereclub.php?clubid=160"
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=160",
+        "https://kfc1910.voetbalassist.nl/1/118/schijnwerpers-op-dick-schouten/",
+        "https://www.azmuseum.nl/?p=3349"
       ]
     },
     {
@@ -94085,14 +94114,19 @@
       "id": "FM-HIST-NL-ariekoopman",
       "name": "Arie Koopman",
       "clubs": [
-        "HFC Haarlem"
+        "HFC Haarlem",
+        "Alkmaar '54"
       ],
       "firstTeamClubs": [
-        "HFC Haarlem"
+        "HFC Haarlem",
+        "Alkmaar '54"
       ],
       "sources": [
-        "https://www.voetbalstats.nl/allespereclub.php?clubid=48"
-      ]
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=48",
+        "https://flessenpostuitegmond.nl/voetbalplaatjes-verzamelen/",
+        "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc"
+      ],
+      "aliases": []
     },
     {
       "id": "FM-HIST-NL-janfransz",
@@ -101913,20 +101947,6 @@
       ]
     },
     {
-      "id": "FM-HIST-NL-R3-carolschuurman",
-      "name": "Carol Schuurman",
-      "aliases": [],
-      "clubs": [
-        "Alkmaar '54"
-      ],
-      "firstTeamClubs": [
-        "Alkmaar '54"
-      ],
-      "sources": [
-        "https://www.voetbalstats.nl/opstelere.php?match=28-05-1961-eredivisie-alkmaar-54-ado"
-      ]
-    },
-    {
       "id": "FM-HIST-NL-R3-hennievandezon",
       "name": "Hennie van de Zon",
       "aliases": [],
@@ -103835,6 +103855,131 @@
       "firstTeamClubs": [],
       "sources": [
         "https://historiebetaaldvoetbal.nl/rch/"
+      ]
+    },
+    {
+      "id": "VS25938",
+      "name": "Jan van Houten",
+      "clubs": [
+        "BVC Amsterdam"
+      ],
+      "firstTeamClubs": [
+        "BVC Amsterdam"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerrefere.php?refpersid=25009&spelerpersid=25938"
+      ]
+    },
+    {
+      "id": "VS25946",
+      "name": "Ad Visser",
+      "clubs": [
+        "BVC Amsterdam",
+        "DWS/Amsterdam"
+      ],
+      "firstTeamClubs": [
+        "BVC Amsterdam",
+        "DWS/Amsterdam"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/p-vissead0001",
+        "https://www.voetbalstats.nl/spelerere.php?persid=25946"
+      ]
+    },
+    {
+      "id": "VS26478",
+      "name": "Wim Visser",
+      "clubs": [
+        "Alkmaar '54",
+        "GVAV",
+        "FC Groningen"
+      ],
+      "firstTeamClubs": [
+        "Alkmaar '54",
+        "GVAV",
+        "FC Groningen"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerere.php?persid=26478"
+      ]
+    },
+    {
+      "id": "VS26477",
+      "name": "Jan Visser",
+      "clubs": [
+        "Alkmaar '54",
+        "AZ"
+      ],
+      "firstTeamClubs": [
+        "Alkmaar '54",
+        "AZ"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=160&persid=26477"
+      ]
+    },
+    {
+      "id": "VS26475",
+      "name": "Jan Smidt",
+      "clubs": [
+        "Alkmaar '54"
+      ],
+      "firstTeamClubs": [
+        "Alkmaar '54"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=43&persid=26475",
+        "https://www.vanalkmaardevictorie.nl/az-game/01-05-1960-alkmaar-shs"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-fransroelandt",
+      "name": "Frans Roelandt",
+      "clubs": [
+        "Baronie"
+      ],
+      "firstTeamClubs": [
+        "Baronie"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://vvbaronie.nl/im-frans-roelandt/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R3-riesfok-senior",
+      "name": "Ries Fok senior",
+      "clubs": [
+        "EBOH"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [
+        "Ries Fok sr."
+      ],
+      "sources": [
+        "https://eboh.nl/tien-jubilarissen-in-het-zonnetje/",
+        "https://historiebetaaldvoetbal.nl/eboh/"
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-R3-riesfok-senior"
+    },
+    {
+      "id": "FM-HIST-NL-R3-karelsulzle",
+      "name": "Karel Sulzle",
+      "clubs": [
+        "SC Gooiland",
+        "Velox"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/sc-gooiland/"
       ]
     }
   ],

@@ -4,36 +4,36 @@
   "status": "Ronde 3, gedeeltelijke historische uitbreiding; geen volledige seizoensinventaris",
   "summary": {
     "oldCount": 97919,
-    "newCount": 98106,
-    "added": 187,
+    "newCount": 98112,
+    "added": 193,
     "append": 189,
     "updated": 17,
     "stat": {
       "BVC Amsterdam": {
         "checked": 19,
-        "new": 16,
+        "new": 18,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 2,
+        "held": 0,
         "aliases": 6
       },
       "Alkmaar '54": {
         "checked": 35,
-        "new": 28,
-        "links": 3,
+        "new": 30,
+        "links": 4,
         "senior": 0,
         "already": 0,
-        "held": 4,
+        "held": 0,
         "aliases": 2
       },
       "Baronie": {
         "checked": 20,
-        "new": 16,
-        "links": 0,
+        "new": 17,
+        "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 4,
+        "held": 2,
         "aliases": 0
       },
       "DOSKO": {
@@ -57,20 +57,20 @@
       "DHC": {
         "checked": 12,
         "new": 9,
-        "links": 0,
+        "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 3,
+        "held": 2,
         "aliases": 0
       },
       "EBOH": {
         "checked": 14,
-        "new": 11,
+        "new": 12,
         "links": 0,
         "senior": 0,
         "already": 0,
-        "held": 3,
-        "aliases": 0
+        "held": 2,
+        "aliases": 1
       },
       "Emma": {
         "checked": 12,
@@ -92,11 +92,11 @@
       },
       "SC Gooiland": {
         "checked": 20,
-        "new": 13,
+        "new": 14,
         "links": 4,
         "senior": 0,
         "already": 0,
-        "held": 3,
+        "held": 2,
         "aliases": 0
       },
       "HVV Helmond": {
@@ -138,10 +138,10 @@
       "KFC": {
         "checked": 2,
         "new": 0,
-        "links": 0,
+        "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 2,
+        "held": 0,
         "aliases": 0
       },
       "Leeuwarden": {
@@ -190,8 +190,8 @@
         "aliases": 1
       }
     },
-    "extraLinks": 42,
-    "pending": 34,
+    "extraLinks": 50,
+    "pending": 21,
     "baseAudit": [
       155,
       0
@@ -202,11 +202,14 @@
     ],
     "oldAmb": 81,
     "newAmb": 81,
-    "tests": 256,
-    "testsPassed": 256,
-    "distinctClueTests": 250,
-    "aliasTests": 9,
-    "aliasPassed": 9
+    "tests": 278,
+    "testsPassed": 278,
+    "distinctClueTests": 274,
+    "aliasTests": 10,
+    "aliasPassed": 10,
+    "followUpResolved": 13,
+    "existingDuplicatesMerged": 1,
+    "excluded": 1
   },
   "sourceGroups": [
     {
@@ -764,127 +767,11 @@
   ],
   "pending": [
     {
-      "club": "BVC Amsterdam",
-      "name": "Jan van Houten",
-      "source": "https://www.voetbalstats.nl/listclubere.php?clubid=2619",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "BVC Amsterdam",
-      "name": "Ad Visser",
-      "source": "https://www.voetbalstats.nl/listclubere.php?clubid=2619",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "TM1096365",
-          "name": "Andy Visser",
-          "clubs": [
-            "MASV",
-            "MSV Duisburg",
-            "VV Dieren",
-            "Vitesse",
-            "TOP Oss"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "Alkmaar '54",
-      "name": "Wim Visser",
-      "source": "https://www.voetbalstats.nl/listclubere.php?clubid=2606",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "Alkmaar '54",
-      "name": "Jan Visser",
-      "source": "https://www.voetbalstats.nl/listclubere.php?clubid=2606",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-FOTMOB-1737697",
-          "name": "Daan Visser",
-          "clubs": [
-            "SC Cambuur"
-          ]
-        },
-        {
-          "id": "FM-PANINI-3ca5984faec065",
-          "name": "Hans Visser",
-          "clubs": [
-            "AZ",
-            "FC Utrecht",
-            "MVV Maastricht"
-          ]
-        },
-        {
-          "id": "FM-PANINI-f3567a9efa7b3c",
-          "name": "Jan de Visser",
-          "clubs": [
-            "Feyenoord",
-            "SC Heerenveen"
-          ]
-        },
-        {
-          "id": "FM-FOTMOB-1309497",
-          "name": "Kian Visser",
-          "clubs": [
-            "SC Cambuur"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "Alkmaar '54",
-      "name": "Jan Smidt",
-      "source": "https://www.voetbalstats.nl/listclubere.php?clubid=2606",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "Alkmaar '54",
-      "name": "Arie Koopman",
-      "source": "https://www.voetbalstats.nl/listcluberetot.php?clubid=2606",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-HIST-NL-ariekoopman",
-          "name": "Arie Koopman",
-          "clubs": [
-            "HFC Haarlem"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "Baronie",
-      "name": "Frans Roelandt",
-      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
       "club": "Baronie",
       "name": "Hans de Jongh",
       "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
       "reason": "identiteits- of spellingcontrole nodig",
       "candidates": []
-    },
-    {
-      "club": "Baronie",
-      "name": "Cees van Ierssel",
-      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
-      "reason": "mogelijke bestaande speler of naamvariant",
-      "candidates": [
-        {
-          "id": "LEGEND-KEES-VAN-IERSSEL",
-          "name": "Kees van Ierssel",
-          "clubs": [
-            "FC Twente"
-          ]
-        }
-      ]
     },
     {
       "club": "Baronie",
@@ -914,36 +801,6 @@
       "source": "https://historiebetaaldvoetbal.nl/dhc/",
       "reason": "identiteits- of spellingcontrole nodig",
       "candidates": []
-    },
-    {
-      "club": "DHC",
-      "name": "Karel Jansen",
-      "source": "https://historiebetaaldvoetbal.nl/dhc/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "LEGEND-KAREL-JANSEN",
-          "name": "Karel Jansen",
-          "clubs": [
-            "ADO Den Haag"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "EBOH",
-      "name": "Ries Fok",
-      "source": "https://historiebetaaldvoetbal.nl/eboh/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-PANINI-e99f4744fbab2c",
-          "name": "Ries Fok",
-          "clubs": [
-            "SVV/Dordrecht '90"
-          ]
-        }
-      ]
     },
     {
       "club": "EBOH",
@@ -999,13 +856,6 @@
     },
     {
       "club": "SC Gooiland",
-      "name": "Karel Sulzle",
-      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": []
-    },
-    {
-      "club": "SC Gooiland",
       "name": "Paul Kramer",
       "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
       "reason": "identiteits- of spellingcontrole nodig",
@@ -1039,44 +889,6 @@
       "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
       "reason": "identiteits- of spellingcontrole nodig",
       "candidates": []
-    },
-    {
-      "club": "KFC",
-      "name": "Piet Kruiver",
-      "source": "https://historiebetaaldvoetbal.nl/kfc/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-EREDIVISIE-TOP-piet-kruiver",
-          "name": "Piet Kruiver",
-          "clubs": [
-            "Feyenoord"
-          ]
-        },
-        {
-          "id": "FM-PSV-HIST-pietkruiver",
-          "name": "Piet Kruiver",
-          "clubs": [
-            "PSV",
-            "Feyenoord"
-          ]
-        }
-      ]
-    },
-    {
-      "club": "KFC",
-      "name": "Dick Schouten",
-      "source": "https://historiebetaaldvoetbal.nl/kfc/",
-      "reason": "identiteits- of spellingcontrole nodig",
-      "candidates": [
-        {
-          "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
-          "name": "Dick Schouten",
-          "clubs": [
-            "AZ"
-          ]
-        }
-      ]
     },
     {
       "club": "Oldenzaal",
@@ -1379,6 +1191,46 @@
       "name": "Klaas Snip",
       "club": "GRC Groningen",
       "source": "https://historiebetaaldvoetbal.nl/oosterparkers/"
+    },
+    {
+      "name": "Ad Visser",
+      "club": "DWS/Amsterdam",
+      "source": "https://www.statscrew.com/worldfootball/stats/p-vissead0001"
+    },
+    {
+      "name": "Wim Visser",
+      "club": "GVAV",
+      "source": "https://www.voetbalstats.nl/spelerere.php?persid=26478"
+    },
+    {
+      "name": "Wim Visser",
+      "club": "FC Groningen",
+      "source": "https://www.voetbalstats.nl/spelerere.php?persid=26478"
+    },
+    {
+      "name": "Jan Visser",
+      "club": "AZ",
+      "source": "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc"
+    },
+    {
+      "name": "Karel Sulzle",
+      "club": "Velox",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "FC Zaanstreek",
+      "source": "https://kfc1910.voetbalassist.nl/1/118/schijnwerpers-op-dick-schouten/"
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "LR Vicenza",
+      "source": "https://historiebetaaldvoetbal.nl/kfc/"
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "DWS",
+      "source": "https://historiebetaaldvoetbal.nl/kfc/"
     }
   ],
   "competitions": {
@@ -1427,7 +1279,8 @@
       "Eerste Divisie"
     ],
     "KFC": [
-      "Eerste Divisie"
+      "Eerste Divisie",
+      "Tweede Divisie"
     ],
     "Leeuwarden": [
       "Eerste Divisie",
@@ -1443,6 +1296,10 @@
       "Tweede Divisie"
     ],
     "RCH": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "HVV Helmond": [
       "Eerste Divisie",
       "Tweede Divisie"
     ]
@@ -1913,14 +1770,6 @@
       "secondClue": "Eredivisie",
       "distinctClues": true,
       "senior": false,
-      "ok": true
-    },
-    {
-      "name": "Carol Schuurman",
-      "club": "Alkmaar '54",
-      "secondClue": "Eredivisie",
-      "distinctClues": true,
-      "senior": true,
       "ok": true
     },
     {
@@ -2806,16 +2655,16 @@
     {
       "name": "Frans Overzier",
       "club": "HVV Helmond",
-      "secondClue": "HVV Helmond",
-      "distinctClues": false,
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
       "senior": true,
       "ok": true
     },
     {
       "name": "Theo Spierings",
       "club": "HVV Helmond",
-      "secondClue": "HVV Helmond",
-      "distinctClues": false,
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
       "senior": true,
       "ok": true
     },
@@ -3514,6 +3363,213 @@
       "distinctClues": true,
       "senior": false,
       "ok": true
+    },
+    {
+      "name": "Jan van Houten",
+      "club": "BVC Amsterdam",
+      "senior": true,
+      "id": "VS25938",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Ad Visser",
+      "club": "BVC Amsterdam",
+      "senior": true,
+      "id": "VS25946",
+      "secondClue": "DWS",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Ad Visser",
+      "club": "DWS/Amsterdam",
+      "senior": true,
+      "id": "VS25946",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Wim Visser",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "VS26478",
+      "secondClue": "GVAV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Wim Visser",
+      "club": "GVAV",
+      "senior": true,
+      "id": "VS26478",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Wim Visser",
+      "club": "FC Groningen",
+      "senior": true,
+      "id": "VS26478",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Visser",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "VS26477",
+      "secondClue": "AZ",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Visser",
+      "club": "AZ",
+      "senior": true,
+      "id": "VS26477",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Smidt",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "VS26475",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Arie Koopman",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "FM-HIST-NL-ariekoopman",
+      "secondClue": "HFC Haarlem",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Frans Roelandt",
+      "club": "Baronie",
+      "senior": true,
+      "id": "FM-HIST-NL-R3-fransroelandt",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Kees van Ierssel",
+      "club": "Baronie",
+      "senior": true,
+      "id": "LEGEND-KEES-VAN-IERSSEL",
+      "secondClue": "FC Twente",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Karel Jansen",
+      "club": "DHC",
+      "senior": true,
+      "id": "LEGEND-KAREL-JANSEN",
+      "secondClue": "ADO Den Haag",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Ries Fok senior",
+      "club": "EBOH",
+      "senior": false,
+      "id": "FM-HIST-NL-R3-riesfok-senior",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Karel Sulzle",
+      "club": "SC Gooiland",
+      "senior": false,
+      "id": "FM-HIST-NL-R3-karelsulzle",
+      "secondClue": "Velox",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Karel Sulzle",
+      "club": "Velox",
+      "senior": false,
+      "id": "FM-HIST-NL-R3-karelsulzle",
+      "secondClue": "SC Gooiland",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "KFC",
+      "senior": true,
+      "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+      "secondClue": "AZ",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "FC Zaanstreek",
+      "senior": true,
+      "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+      "secondClue": "AZ",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "AZ",
+      "senior": true,
+      "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+      "secondClue": "KFC",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "KFC",
+      "senior": true,
+      "id": "FM-PSV-HIST-pietkruiver",
+      "secondClue": "PSV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "LR Vicenza",
+      "senior": true,
+      "id": "FM-PSV-HIST-pietkruiver",
+      "secondClue": "PSV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "DWS",
+      "senior": true,
+      "id": "FM-PSV-HIST-pietkruiver",
+      "secondClue": "PSV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Nico van Elderen",
+      "club": "Brabantia",
+      "senior": true,
+      "id": "FM-NL-HIST-05fa26e8d65284e7",
+      "secondClue": "Willem II",
+      "distinctClues": true,
+      "ok": true
     }
   ],
   "aliasTests": [
@@ -3561,14 +3617,232 @@
       "name": "Louis Biesbrouck",
       "alias": "Loek Biesbrouck",
       "ok": true
+    },
+    {
+      "name": "Ries Fok senior",
+      "alias": "Ries Fok sr.",
+      "ok": true
     }
   ],
   "limitations": [
     "De lijst bevat alleen in geraadpleegde bronnen genoemde spelers. Seizoensoverzichten zijn onvolledig; clubperioden niet voor iedere club exact vastgesteld.",
     "match = individuele wedstrijd of expliciete wedstrijdgegevens; photo = elftalfoto, career = loopbaan of selectie. Foto/loopbaangegevens niet automatisch als individueel senioroptreden gemarkeerd.",
-    "Clubcompetities volgens bestaande FootballMind-clubregel, niet per individueel seizoen. Brabantia speelde voor invoering van de divisies; geen onjuiste Eredivisie-/divisiekoppeling gemaakt. HVV Helmond wordt nog niet gemapt zonder expliciete competitiebron.",
+    "Clubcompetities volgens bestaande FootballMind-clubregel; Brabantia niet gekoppeld aan latere divisies. HVV Helmond en KFC aangevuld met historische divisies.",
     "Tests met één beschikbare clue gebruiken dezelfde club aan beide zijden; dat is geen volledige twee-clubcombinatie.",
-    "Oude drie identiteitsvragen zijn ongewijzigd. Bestaande mogelijke dubbels (o.a. Piet Kruiver) niet automatisch samengevoegd.",
+    "Oude drie identiteitsvragen zijn ongewijzigd. Dubbele Piet Kruiver gecorrigeerd op basis van clubhistorie; oude bron-ID behouden.",
     "Geen code of vormgeving aangepast; live publicatie afzonderlijk controleren."
-  ]
+  ],
+  "sourceCorrections": [
+    {
+      "name": "Carol Schuurman",
+      "excludedClub": "Alkmaar '54",
+      "reason": "ADO-speler, tegenstander van Alkmaar",
+      "sources": [
+        "https://www.adostats.nl/wedstrijd-details/001369/1956-11-25-alkmaar-54-a-d-o-",
+        "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=2606&persid=457"
+      ]
+    }
+  ],
+  "competitionSources": {
+    "HVV Helmond": [
+      "https://www.volendamvoetbalhistorie.nl/statistieken-per-tegenstander/hvv-helmond/",
+      "https://historiebetaaldvoetbal.nl/helmond/"
+    ],
+    "KFC": [
+      "https://historiebetaaldvoetbal.nl/kfc/"
+    ]
+  },
+  "followUp": {
+    "resolved": [
+      {
+        "club": "BVC Amsterdam",
+        "name": "Jan van Houten",
+        "id": "VS25938",
+        "clubs": [
+          "BVC Amsterdam"
+        ],
+        "sources": [
+          "https://www.voetbalstats.nl/spelerrefere.php?refpersid=25009&spelerpersid=25938"
+        ]
+      },
+      {
+        "club": "BVC Amsterdam",
+        "name": "Ad Visser",
+        "id": "VS25946",
+        "clubs": [
+          "BVC Amsterdam",
+          "DWS/Amsterdam"
+        ],
+        "sources": [
+          "https://www.statscrew.com/worldfootball/stats/p-vissead0001",
+          "https://www.voetbalstats.nl/spelerere.php?persid=25946"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Wim Visser",
+        "id": "VS26478",
+        "clubs": [
+          "Alkmaar '54",
+          "GVAV",
+          "FC Groningen"
+        ],
+        "sources": [
+          "https://www.voetbalstats.nl/spelerere.php?persid=26478"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Jan Visser",
+        "id": "VS26477",
+        "clubs": [
+          "Alkmaar '54",
+          "AZ"
+        ],
+        "sources": [
+          "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc",
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=160&persid=26477"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Jan Smidt",
+        "id": "VS26475",
+        "clubs": [
+          "Alkmaar '54"
+        ],
+        "sources": [
+          "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=43&persid=26475",
+          "https://www.vanalkmaardevictorie.nl/az-game/01-05-1960-alkmaar-shs"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Arie Koopman",
+        "id": "FM-HIST-NL-ariekoopman",
+        "clubs": [
+          "Alkmaar '54"
+        ],
+        "existing": true,
+        "sources": [
+          "https://flessenpostuitegmond.nl/voetbalplaatjes-verzamelen/",
+          "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc"
+        ]
+      },
+      {
+        "club": "Baronie",
+        "name": "Frans Roelandt",
+        "id": "FM-HIST-NL-R3-fransroelandt",
+        "clubs": [
+          "Baronie"
+        ],
+        "sources": [
+          "https://vvbaronie.nl/im-frans-roelandt/"
+        ]
+      },
+      {
+        "club": "Baronie",
+        "name": "Kees van Ierssel",
+        "pendingName": "Cees van Ierssel",
+        "id": "LEGEND-KEES-VAN-IERSSEL",
+        "clubs": [
+          "Baronie"
+        ],
+        "existing": true,
+        "sources": [
+          "https://www.twenteinsite.nl/fc-twente-nieuws/het-fc-twente-alfabet-f-tm-k"
+        ],
+        "note": "Kees bevestigd bij Baronie; Cees niet als alias toegevoegd."
+      },
+      {
+        "club": "DHC",
+        "name": "Karel Jansen",
+        "id": "LEGEND-KAREL-JANSEN",
+        "clubs": [
+          "DHC"
+        ],
+        "existing": true,
+        "sources": [
+          "https://www.vi.nl/nieuws/karel-jansen-rode-rakker-en-godfather",
+          "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/overig/2161-nieuwe-prijzen-tijdens-internationaal-jeugdtoernooi"
+        ]
+      },
+      {
+        "club": "EBOH",
+        "name": "Ries Fok senior",
+        "pendingName": "Ries Fok",
+        "id": "FM-HIST-NL-R3-riesfok-senior",
+        "clubs": [
+          "EBOH"
+        ],
+        "aliases": [
+          "Ries Fok sr."
+        ],
+        "separate": true,
+        "sources": [
+          "https://eboh.nl/tien-jubilarissen-in-het-zonnetje/",
+          "https://historiebetaaldvoetbal.nl/eboh/"
+        ],
+        "note": "Oudere speler; zoon geboren in 1969. Eerste elftal op historische foto; geen individuele wedstrijdstatistiek.",
+        "senior": []
+      },
+      {
+        "club": "SC Gooiland",
+        "name": "Karel Sulzle",
+        "id": "FM-HIST-NL-R3-karelsulzle",
+        "clubs": [
+          "SC Gooiland",
+          "Velox"
+        ],
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+        ],
+        "senior": [],
+        "note": "Fotobijschrift noemt ex-Velox; andere spelling niet als alias toegevoegd."
+      },
+      {
+        "club": "KFC",
+        "name": "Dick Schouten",
+        "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+        "clubs": [
+          "KFC",
+          "FC Zaanstreek",
+          "AZ"
+        ],
+        "existing": true,
+        "sources": [
+          "https://kfc1910.voetbalassist.nl/1/118/schijnwerpers-op-dick-schouten/",
+          "https://www.azmuseum.nl/?p=3349"
+        ]
+      },
+      {
+        "club": "KFC",
+        "name": "Piet Kruiver",
+        "id": "FM-PSV-HIST-pietkruiver",
+        "clubs": [
+          "KFC",
+          "LR Vicenza",
+          "DWS"
+        ],
+        "existing": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/kfc/",
+          "https://www.nporadio5.nl/nieuws/adres-onbekend/adbf0a8e-9672-4ae9-b8d2-498edc64ad1a/nabestaanden-van-piet-kruiver"
+        ]
+      }
+    ],
+    "mergedDuplicate": {
+      "name": "Piet Kruiver",
+      "canonicalId": "FM-PSV-HIST-pietkruiver",
+      "previousId": "FM-EREDIVISIE-TOP-piet-kruiver",
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/kfc/",
+        "https://www.nporadio5.nl/nieuws/adres-onbekend/adbf0a8e-9672-4ae9-b8d2-498edc64ad1a/nabestaanden-van-piet-kruiver"
+      ]
+    },
+    "notes": [
+      "Cees van Ierssel: Kees is bevestigd bij Baronie; exacte roepnaam Cees onbewezen.",
+      "Ries Fok senior onderscheiden van zoon; historische foto, geen individuele wedstrijdstatistiek."
+    ]
+  }
 }

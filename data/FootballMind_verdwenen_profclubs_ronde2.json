@@ -4,7 +4,7 @@
   "status": "Deelronde 2; alle twaalf clubs behandeld, niet alle seizoenen volledig.",
   "summary": {
     "oldCount": 97717,
-    "newCount": 97905,
+    "newCount": 97919,
     "baseAudit": [
       155,
       0
@@ -15,43 +15,43 @@
     ],
     "oldAmb": 81,
     "newAmb": 81,
-    "touched": 199,
-    "tests": 214,
-    "passed": 214,
-    "aliasTests": 11,
-    "aliasPassed": 11,
+    "touched": 213,
+    "tests": 236,
+    "passed": 236,
+    "aliasTests": 17,
+    "aliasPassed": 17,
     "stat": {
       "DFC": {
         "checked": 27,
+        "new": 25,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 1
+      },
+      "EDO": {
+        "checked": 13,
+        "new": 13,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 0
+      },
+      "Be Quick 1887": {
+        "checked": 11,
+        "new": 11,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 0
+      },
+      "Enschedese Boys": {
+        "checked": 25,
         "new": 24,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 2
-      },
-      "EDO": {
-        "checked": 13,
-        "new": 12,
-        "links": 0,
-        "senior": 0,
-        "already": 0,
-        "held": 1
-      },
-      "Be Quick 1887": {
-        "checked": 11,
-        "new": 9,
-        "links": 0,
-        "senior": 0,
-        "already": 0,
-        "held": 2
-      },
-      "Enschedese Boys": {
-        "checked": 25,
-        "new": 23,
-        "links": 1,
-        "senior": 0,
-        "already": 0,
-        "held": 1
+        "held": 0
       },
       "Sittardia": {
         "checked": 31,
@@ -63,19 +63,19 @@
       },
       "Roda Sport": {
         "checked": 12,
-        "new": 11,
+        "new": 12,
         "links": 0,
         "senior": 0,
         "already": 0,
-        "held": 1
+        "held": 0
       },
       "Limburgia": {
         "checked": 19,
-        "new": 15,
+        "new": 17,
         "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 2
+        "held": 1
       },
       "NOAD": {
         "checked": 18,
@@ -95,11 +95,11 @@
       },
       "Wilhelmina": {
         "checked": 17,
-        "new": 10,
+        "new": 15,
         "links": 2,
         "senior": 0,
         "already": 0,
-        "held": 5
+        "held": 1
       },
       "BVV": {
         "checked": 26,
@@ -111,84 +111,38 @@
       },
       "Helmondia '55": {
         "checked": 14,
-        "new": 12,
+        "new": 13,
         "links": 1,
         "senior": 0,
         "already": 0,
-        "held": 1
+        "held": 0
       }
     },
     "pending": [
       {
-        "club": "EDO",
-        "name": "Teun van den Berg",
-        "reason": "variant Teun van der Berg"
-      },
-      {
-        "club": "Be Quick 1887",
-        "name": "Bas Paauwe",
-        "reason": "rol speler/trainer"
-      },
-      {
-        "club": "Be Quick 1887",
-        "name": "Klep Kuipers",
-        "reason": "volledige naam"
-      },
-      {
-        "club": "Enschedese Boys",
-        "name": "Gerard Klein Poelhuis",
-        "reason": "variant Gerrit"
-      },
-      {
-        "club": "Roda Sport",
-        "name": "Piet de Bie",
-        "reason": "variant Peter Debie"
-      },
-      {
         "club": "Limburgia",
         "name": "Lajos Mokosenyi",
-        "reason": "naamvariant"
-      },
-      {
-        "club": "Limburgia",
-        "name": "Gène Gerards",
-        "reason": "initiaal onduidelijk"
-      },
-      {
-        "club": "Wilhelmina",
-        "name": "Nico Goudemans",
-        "reason": "variant Gloudemans"
+        "reason": "Ludwig Mokasenyi toegevoegd; identiteit met Lajos Mokosenyi onbevestigd.",
+        "reviewSources": [
+          "https://historiebetaaldvoetbal.nl/limburgia/",
+          "https://www.fussball-lux.lu/Saison1962-1963.html"
+        ]
       },
       {
         "club": "Wilhelmina",
         "name": "Rob Meezen",
-        "reason": "variant Max"
-      },
-      {
-        "club": "Wilhelmina",
-        "name": "Wil Giesberts",
-        "reason": "variant Giesbers"
-      },
-      {
-        "club": "Wilhelmina",
-        "name": "Bertie Harmse",
-        "reason": "variant Bert"
-      },
-      {
-        "club": "Wilhelmina",
-        "name": "Wim van Esch",
-        "reason": "variant Jan"
-      },
-      {
-        "club": "Helmondia '55",
-        "name": "Anton Honings",
-        "reason": "variant Antoon"
+        "reason": "Max Meezen toegevoegd; Rob/Max identiteit onbevestigd.",
+        "reviewSources": [
+          "https://www.rkvvwilhelmina.nl/sinds1897/",
+          "https://www.rkvvwilhelmina.nl/in-de-media/",
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ]
       },
       {
         "club": "DFC",
         "name": "Henk de Visser",
         "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
+        "reason": "DFC wedstrijd bevestigd, maar identiteit ten opzichte van bestaande SHS-speler nog niet bewezen; geen dubbele registratie of samenvoeging.",
         "candidates": [
           {
             "id": "FM-HIST-NL-henkdevisser-shs",
@@ -197,14 +151,12 @@
               "SHS"
             ]
           }
+        ],
+        "reviewSources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1965-1966/",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://historiebetaaldvoetbal.nl/shs/"
         ]
-      },
-      {
-        "club": "DFC",
-        "name": "Jan Brand",
-        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
-        "reason": "identiteit/naam vereist aanvullende controle",
-        "candidates": []
       }
     ],
     "fails": [],
@@ -1729,6 +1681,138 @@
       "name": "Gerard Rumpen",
       "club": "Roda Sport",
       "ok": true
+    },
+    {
+      "name": "Jan Brand",
+      "club": "DFC",
+      "other": "Eerste Divisie",
+      "ok": true
+    },
+    {
+      "name": "Teun van den Berg",
+      "club": "EDO",
+      "other": "Eerste Divisie",
+      "ok": true
+    },
+    {
+      "name": "Bas Paauwe junior",
+      "club": "Be Quick 1887",
+      "other": "HVC",
+      "ok": true
+    },
+    {
+      "name": "Bas Paauwe junior",
+      "club": "HVC",
+      "other": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Bas Paauwe junior",
+      "club": "PEC Zwolle",
+      "other": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Klep Kuipers",
+      "club": "Be Quick 1887",
+      "other": "Eerste Divisie",
+      "ok": true
+    },
+    {
+      "name": "Gerrit Klein Poelhuis",
+      "club": "Enschedese Boys",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Gerrit Klein Poelhuis",
+      "club": "FC Twente",
+      "other": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Piet de Bie",
+      "club": "Roda Sport",
+      "other": "Eerste Divisie",
+      "ok": true
+    },
+    {
+      "name": "Eugène Gerards",
+      "club": "Limburgia",
+      "other": "Fortuna '54",
+      "ok": true
+    },
+    {
+      "name": "Eugène Gerards",
+      "club": "Fortuna '54",
+      "other": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Nico Gloudemans",
+      "club": "Wilhelmina",
+      "other": "Tweede Divisie",
+      "ok": true
+    },
+    {
+      "name": "Wil Giesbers",
+      "club": "Wilhelmina",
+      "other": "Tweede Divisie",
+      "ok": true
+    },
+    {
+      "name": "Bertie Harmse",
+      "club": "Wilhelmina",
+      "other": "HVC",
+      "ok": true
+    },
+    {
+      "name": "Bertie Harmse",
+      "club": "HVC",
+      "other": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Bertie Harmse",
+      "club": "BVV",
+      "other": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Wim van Esch",
+      "club": "Wilhelmina",
+      "other": "Willem II",
+      "ok": true
+    },
+    {
+      "name": "Wim van Esch",
+      "club": "Willem II",
+      "other": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Antoon Honings",
+      "club": "Helmondia '55",
+      "other": "Helmond Sport",
+      "ok": true
+    },
+    {
+      "name": "Antoon Honings",
+      "club": "Helmond Sport",
+      "other": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Max Meezen",
+      "club": "Wilhelmina",
+      "other": "Tweede Divisie",
+      "ok": true
+    },
+    {
+      "name": "Ludwig Mokasenyi",
+      "club": "Limburgia",
+      "other": "Eerste Divisie",
+      "ok": true
     }
   ],
   "aliasTests": [
@@ -1785,6 +1869,36 @@
     {
       "name": "Gerard van de Kerkhof",
       "alias": "Gerard van der Kerkhof",
+      "ok": true
+    },
+    {
+      "name": "Bas Paauwe junior",
+      "alias": "Bas Paauwe jr.",
+      "ok": true
+    },
+    {
+      "name": "Bas Paauwe junior",
+      "alias": "Bas Paauwe Jr",
+      "ok": true
+    },
+    {
+      "name": "Eugène Gerards",
+      "alias": "Gène Gerards",
+      "ok": true
+    },
+    {
+      "name": "Nico Gloudemans",
+      "alias": "Nico Goudemans",
+      "ok": true
+    },
+    {
+      "name": "Wil Giesbers",
+      "alias": "Wil Giesberts",
+      "ok": true
+    },
+    {
+      "name": "Antoon Honings",
+      "alias": "Anton Honings",
       "ok": true
     }
   ],
@@ -2352,6 +2466,625 @@
       {
         "name": "Gerard van de Kerkhof",
         "alias": "Gerard van der Kerkhof",
+        "ok": true
+      }
+    ]
+  },
+  "identityFollowUp": {
+    "date": "2026-12-29",
+    "baseCommit": "bae9e9cb5454969c8ed759e1c661ad0642471cc5",
+    "summary": {
+      "oldCount": 97905,
+      "newCount": 97919,
+      "added": 14,
+      "resolved": 12,
+      "partial": 2,
+      "pending": 3,
+      "audit": [
+        155,
+        0
+      ],
+      "tests": 22,
+      "testsPassed": 22,
+      "aliasTests": 6,
+      "aliasPassed": 6,
+      "oldAmb": 81,
+      "newAmb": 81
+    },
+    "originalPending": [
+      {
+        "club": "EDO",
+        "name": "Teun van den Berg",
+        "reason": "variant Teun van der Berg"
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Bas Paauwe",
+        "reason": "rol speler/trainer"
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Klep Kuipers",
+        "reason": "volledige naam"
+      },
+      {
+        "club": "Enschedese Boys",
+        "name": "Gerard Klein Poelhuis",
+        "reason": "variant Gerrit"
+      },
+      {
+        "club": "Roda Sport",
+        "name": "Piet de Bie",
+        "reason": "variant Peter Debie"
+      },
+      {
+        "club": "Limburgia",
+        "name": "Lajos Mokosenyi",
+        "reason": "naamvariant"
+      },
+      {
+        "club": "Limburgia",
+        "name": "Gène Gerards",
+        "reason": "initiaal onduidelijk"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Nico Goudemans",
+        "reason": "variant Gloudemans"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Rob Meezen",
+        "reason": "variant Max"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Wil Giesberts",
+        "reason": "variant Giesbers"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Bertie Harmse",
+        "reason": "variant Bert"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Wim van Esch",
+        "reason": "variant Jan"
+      },
+      {
+        "club": "Helmondia '55",
+        "name": "Anton Honings",
+        "reason": "variant Antoon"
+      },
+      {
+        "club": "DFC",
+        "name": "Henk de Visser",
+        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "reason": "identiteit/naam vereist aanvullende controle",
+        "candidates": [
+          {
+            "id": "FM-HIST-NL-henkdevisser-shs",
+            "name": "Henk de Visser",
+            "clubs": [
+              "SHS"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Jan Brand",
+        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "reason": "identiteit/naam vereist aanvullende controle",
+        "candidates": []
+      }
+    ],
+    "players": [
+      {
+        "original": "Jan Brand",
+        "club": "DFC",
+        "name": "Jan Brand",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1970"
+        ],
+        "senior": [],
+        "note": "Geboortedatum 18-10-1947 in twee selecties; geen afzonderlijk wedstrijdoptreden gevonden.",
+        "id": "FM-HIST-NL-R2-FOLLOW-janbrand",
+        "clubs": [
+          "DFC"
+        ]
+      },
+      {
+        "original": "Teun van den Berg",
+        "club": "EDO",
+        "name": "Teun van den Berg",
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/edo/",
+          "https://aalsmeervandaag.nl/sport/sport-op-zondag-19"
+        ],
+        "note": "Clubbiografie bevestigt doelman en eerste elftal; geen honkbalclubs toegevoegd.",
+        "id": "FM-HIST-NL-R2-FOLLOW-teunvandenberg",
+        "clubs": [
+          "EDO"
+        ],
+        "senior": [
+          "EDO"
+        ]
+      },
+      {
+        "original": "Bas Paauwe",
+        "club": "Be Quick 1887",
+        "name": "Bas Paauwe junior",
+        "aliases": [
+          "Bas Paauwe jr.",
+          "Bas Paauwe Jr"
+        ],
+        "separate": true,
+        "extra": [
+          "HVC",
+          "PEC Zwolle"
+        ],
+        "sources": [
+          "https://feyenoordhistorie.nl/spelers/483-bas-paauwe",
+          "https://peczwolle.nl/nieuws/zaterdag-minuut-stilte-voor-bas-paauwe",
+          "https://historiebetaaldvoetbal.nl/be-quick/",
+          "https://www.transfermarkt.com/hvc-amersfoort/alletransfers/verein/34729"
+        ],
+        "note": "Zoon geboren in 1936; vader afzonderlijk behouden; geen trainersclubs toegevoegd.",
+        "id": "FM-HIST-NL-R2-FOLLOW-baspaauwejunior",
+        "clubs": [
+          "Be Quick 1887",
+          "HVC",
+          "PEC Zwolle"
+        ],
+        "senior": [
+          "Be Quick 1887",
+          "HVC",
+          "PEC Zwolle"
+        ]
+      },
+      {
+        "original": "Klep Kuipers",
+        "club": "Be Quick 1887",
+        "name": "Klep Kuipers",
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/be-quick/",
+          "https://www.bequick1887.nl/203/336/in-memoriam-hans-schokkenbroek/",
+          "https://www.bequick1887.nl/242/trainers/"
+        ],
+        "note": "Speler herkenbaar op selectiebeeld 1960; club gebruikt roepnaam Klep; officiële voornaam onbekend, geen extra naam verzonnen.",
+        "id": "FM-HIST-NL-R2-FOLLOW-klepkuipers",
+        "clubs": [
+          "Be Quick 1887"
+        ],
+        "senior": [
+          "Be Quick 1887"
+        ]
+      },
+      {
+        "original": "Gerard Klein Poelhuis",
+        "club": "Enschedese Boys",
+        "name": "Gerrit Klein Poelhuis",
+        "extra": [
+          "FC Twente"
+        ],
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/enschedese-boys/",
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=40&persid=26859",
+          "https://www.twenteinsite.nl/fc-twente-nieuws/uitgelicht-40-jaar-vrijwilliger-bij-fc-twente-alles-gaat-vanuit-het-hart",
+          "https://www.twenteinsite.nl/fc-twente-nieuws/seizoen-19651966-2"
+        ],
+        "note": "Zeldzame achternaam in selectie laatste Boys-seizoen en eerste fusieseizoen; waarschijnlijk voornaamfout in fotoarchief. Gerrit als canonieke naam, Gerard niet automatisch als alias.",
+        "id": "FM-HIST-NL-R2-FOLLOW-gerritkleinpoelhuis",
+        "clubs": [
+          "Enschedese Boys",
+          "FC Twente"
+        ],
+        "senior": [
+          "Enschedese Boys",
+          "FC Twente"
+        ]
+      },
+      {
+        "original": "Piet de Bie",
+        "club": "Roda Sport",
+        "name": "Piet de Bie",
+        "sources": [
+          "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+        ],
+        "note": "Eerste-elftalfoto 1956/57; variant Peter Debie niet bevestigd en niet toegevoegd.",
+        "id": "FM-HIST-NL-R2-FOLLOW-pietdebie",
+        "clubs": [
+          "Roda Sport"
+        ],
+        "senior": [
+          "Roda Sport"
+        ]
+      },
+      {
+        "original": "Gène Gerards",
+        "club": "Limburgia",
+        "name": "Eugène Gerards",
+        "aliases": [
+          "Gène Gerards"
+        ],
+        "extra": [
+          "Fortuna '54"
+        ],
+        "sources": [
+          "https://www.vi.nl/pro/overig/god-op-kreta-vergeten-in-nederland",
+          "https://historiebetaaldvoetbal.nl/limburgia/"
+        ],
+        "note": "VI bevestigt spelerscarrière bij beide clubs; geen trainersclubs.",
+        "id": "FM-HIST-NL-R2-FOLLOW-eugenegerards",
+        "clubs": [
+          "Limburgia",
+          "Fortuna '54"
+        ],
+        "senior": [
+          "Limburgia",
+          "Fortuna '54"
+        ]
+      },
+      {
+        "original": "Nico Goudemans",
+        "club": "Wilhelmina",
+        "name": "Nico Gloudemans",
+        "aliases": [
+          "Nico Goudemans"
+        ],
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-1960-1961/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "note": "Wedstrijduitslagen gebruiken Gloudemans; clubhistorie noemt Goudemans, als bronvariant opgenomen.",
+        "id": "FM-HIST-NL-R2-FOLLOW-nicogloudemans",
+        "clubs": [
+          "Wilhelmina"
+        ],
+        "senior": [
+          "Wilhelmina"
+        ]
+      },
+      {
+        "original": "Wil Giesberts",
+        "club": "Wilhelmina",
+        "name": "Wil Giesbers",
+        "aliases": [
+          "Wil Giesberts"
+        ],
+        "sources": [
+          "https://www.weekblad-wegwijs.nl/nieuws/algemeen/16009/in-memoriam-sporticoon-wil-giesbers",
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "note": "Necrologie bevestigt Wil Giesbers en Wilhelmina; geen Nederlands elftal toegevoegd.",
+        "id": "FM-HIST-NL-R2-FOLLOW-wilgiesbers",
+        "clubs": [
+          "Wilhelmina"
+        ],
+        "senior": [
+          "Wilhelmina"
+        ]
+      },
+      {
+        "original": "Bertie Harmse",
+        "club": "Wilhelmina",
+        "name": "Bertie Harmse",
+        "extra": [
+          "HVC",
+          "BVV"
+        ],
+        "sources": [
+          "https://www.rkvvwilhelmina.nl/sinds1897/",
+          "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1967-1968/",
+          "https://www.kliknieuwsdenbosch.nl/sport/voetbal/257133/supporter-in-de-schijnwerpers-geert-snijders"
+        ],
+        "note": "Wilhelmina clubhistorie, HVC doelpunten en BVV beslissingswedstrijd bevestigd. Geen onbewezen alias Bert toegevoegd.",
+        "id": "FM-HIST-NL-R2-FOLLOW-bertieharmse",
+        "clubs": [
+          "Wilhelmina",
+          "HVC",
+          "BVV"
+        ],
+        "senior": [
+          "Wilhelmina",
+          "HVC",
+          "BVV"
+        ]
+      },
+      {
+        "original": "Wim van Esch",
+        "club": "Wilhelmina",
+        "name": "Wim van Esch",
+        "extra": [
+          "Willem II"
+        ],
+        "senior": [
+          "Wilhelmina"
+        ],
+        "sources": [
+          "https://www.rkvvwilhelmina.nl/oud-speler-gabor-keresztes-overleden/",
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "note": "Club bevestigt komst vanuit Willem II; geen individueel senioroptreden Willem II bewezen, dus alleen carrièreclub. Variant Jan niet toegevoegd.",
+        "id": "FM-HIST-NL-R2-FOLLOW-wimvanesch",
+        "clubs": [
+          "Wilhelmina",
+          "Willem II"
+        ]
+      },
+      {
+        "original": "Anton Honings",
+        "club": "Helmondia '55",
+        "name": "Antoon Honings",
+        "aliases": [
+          "Anton Honings"
+        ],
+        "extra": [
+          "Helmond Sport"
+        ],
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/helmondia55/",
+          "https://www.transfermarkt.be/helmond-sport/alletransfers/verein/500",
+          "https://www.weltfussball.de/spielbericht/co52/niederlande-knvb-beker/ma9957377/racing-club-heemstede_helmond-sport/"
+        ],
+        "note": "Overgang van Helmondia naar Helmond Sport en bekeropstelling bevestigd.",
+        "id": "FM-HIST-NL-R2-FOLLOW-antoonhonings",
+        "clubs": [
+          "Helmondia '55",
+          "Helmond Sport"
+        ],
+        "senior": [
+          "Helmondia '55",
+          "Helmond Sport"
+        ]
+      },
+      {
+        "original": "Rob Meezen",
+        "club": "Wilhelmina",
+        "name": "Max Meezen",
+        "partial": true,
+        "sources": [
+          "https://www.rkvvwilhelmina.nl/sinds1897/",
+          "https://www.rkvvwilhelmina.nl/in-de-media/",
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "note": "Max is aantoonbaar doelman; niet bewezen dat Rob dezelfde persoon is. Alleen Max toevoegen.",
+        "id": "FM-HIST-NL-R2-FOLLOW-maxmeezen",
+        "clubs": [
+          "Wilhelmina"
+        ],
+        "senior": [
+          "Wilhelmina"
+        ]
+      },
+      {
+        "original": "Lajos Mokosenyi",
+        "club": "Limburgia",
+        "name": "Ludwig Mokasenyi",
+        "partial": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/limburgia/",
+          "https://www.fussball-lux.lu/Saison1962-1963.html"
+        ],
+        "note": "Limburgia-foto noemt Ludwig Mokasenyi, Luxemburgse bekerfinale noemt Lajos Mokosenyi. Identiteit niet definitief gekoppeld; uitsluitend Ludwig aan Limburgia koppelen.",
+        "id": "FM-HIST-NL-R2-FOLLOW-ludwigmokasenyi",
+        "clubs": [
+          "Limburgia"
+        ],
+        "senior": [
+          "Limburgia"
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "club": "Limburgia",
+        "name": "Lajos Mokosenyi",
+        "reason": "Ludwig Mokasenyi toegevoegd; identiteit met Lajos Mokosenyi onbevestigd.",
+        "reviewSources": [
+          "https://historiebetaaldvoetbal.nl/limburgia/",
+          "https://www.fussball-lux.lu/Saison1962-1963.html"
+        ]
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Rob Meezen",
+        "reason": "Max Meezen toegevoegd; Rob/Max identiteit onbevestigd.",
+        "reviewSources": [
+          "https://www.rkvvwilhelmina.nl/sinds1897/",
+          "https://www.rkvvwilhelmina.nl/in-de-media/",
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Henk de Visser",
+        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "reason": "DFC wedstrijd bevestigd, maar identiteit ten opzichte van bestaande SHS-speler nog niet bewezen; geen dubbele registratie of samenvoeging.",
+        "candidates": [
+          {
+            "id": "FM-HIST-NL-henkdevisser-shs",
+            "name": "Henk de Visser",
+            "clubs": [
+              "SHS"
+            ]
+          }
+        ],
+        "reviewSources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1965-1966/",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://historiebetaaldvoetbal.nl/shs/"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "name": "Jan Brand",
+        "club": "DFC",
+        "other": "Eerste Divisie",
+        "ok": true
+      },
+      {
+        "name": "Teun van den Berg",
+        "club": "EDO",
+        "other": "Eerste Divisie",
+        "ok": true
+      },
+      {
+        "name": "Bas Paauwe junior",
+        "club": "Be Quick 1887",
+        "other": "HVC",
+        "ok": true
+      },
+      {
+        "name": "Bas Paauwe junior",
+        "club": "HVC",
+        "other": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "Bas Paauwe junior",
+        "club": "PEC Zwolle",
+        "other": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "Klep Kuipers",
+        "club": "Be Quick 1887",
+        "other": "Eerste Divisie",
+        "ok": true
+      },
+      {
+        "name": "Gerrit Klein Poelhuis",
+        "club": "Enschedese Boys",
+        "other": "FC Twente",
+        "ok": true
+      },
+      {
+        "name": "Gerrit Klein Poelhuis",
+        "club": "FC Twente",
+        "other": "Enschedese Boys",
+        "ok": true
+      },
+      {
+        "name": "Piet de Bie",
+        "club": "Roda Sport",
+        "other": "Eerste Divisie",
+        "ok": true
+      },
+      {
+        "name": "Eugène Gerards",
+        "club": "Limburgia",
+        "other": "Fortuna '54",
+        "ok": true
+      },
+      {
+        "name": "Eugène Gerards",
+        "club": "Fortuna '54",
+        "other": "Limburgia",
+        "ok": true
+      },
+      {
+        "name": "Nico Gloudemans",
+        "club": "Wilhelmina",
+        "other": "Tweede Divisie",
+        "ok": true
+      },
+      {
+        "name": "Wil Giesbers",
+        "club": "Wilhelmina",
+        "other": "Tweede Divisie",
+        "ok": true
+      },
+      {
+        "name": "Bertie Harmse",
+        "club": "Wilhelmina",
+        "other": "HVC",
+        "ok": true
+      },
+      {
+        "name": "Bertie Harmse",
+        "club": "HVC",
+        "other": "Wilhelmina",
+        "ok": true
+      },
+      {
+        "name": "Bertie Harmse",
+        "club": "BVV",
+        "other": "Wilhelmina",
+        "ok": true
+      },
+      {
+        "name": "Wim van Esch",
+        "club": "Wilhelmina",
+        "other": "Willem II",
+        "ok": true
+      },
+      {
+        "name": "Wim van Esch",
+        "club": "Willem II",
+        "other": "Wilhelmina",
+        "ok": true
+      },
+      {
+        "name": "Antoon Honings",
+        "club": "Helmondia '55",
+        "other": "Helmond Sport",
+        "ok": true
+      },
+      {
+        "name": "Antoon Honings",
+        "club": "Helmond Sport",
+        "other": "Helmondia '55",
+        "ok": true
+      },
+      {
+        "name": "Max Meezen",
+        "club": "Wilhelmina",
+        "other": "Tweede Divisie",
+        "ok": true
+      },
+      {
+        "name": "Ludwig Mokasenyi",
+        "club": "Limburgia",
+        "other": "Eerste Divisie",
+        "ok": true
+      }
+    ],
+    "aliasTests": [
+      {
+        "name": "Bas Paauwe junior",
+        "alias": "Bas Paauwe jr.",
+        "ok": true
+      },
+      {
+        "name": "Bas Paauwe junior",
+        "alias": "Bas Paauwe Jr",
+        "ok": true
+      },
+      {
+        "name": "Eugène Gerards",
+        "alias": "Gène Gerards",
+        "ok": true
+      },
+      {
+        "name": "Nico Gloudemans",
+        "alias": "Nico Goudemans",
+        "ok": true
+      },
+      {
+        "name": "Wil Giesbers",
+        "alias": "Wil Giesberts",
+        "ok": true
+      },
+      {
+        "name": "Antoon Honings",
+        "alias": "Anton Honings",
         "ok": true
       }
     ]

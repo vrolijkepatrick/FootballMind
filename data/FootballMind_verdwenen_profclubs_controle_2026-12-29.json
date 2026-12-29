@@ -240,53 +240,7 @@
     "ambiguousExistingBefore": 81,
     "ambiguousExistingAfter": 81
   },
-  "pending": {
-    "HFC Haarlem": [
-      "Wim de Jong",
-      "Gerrie te Winkel",
-      "Paul de Jong",
-      "Tatsuya Mochizuki",
-      "Jan Royé",
-      "Rob Collewijn",
-      "Frans Jansen",
-      "Ricky Talan",
-      "Edwin Bakker",
-      "Patrick de Jong"
-    ],
-    "SC Veendam": [
-      "Bert Wierenga",
-      "André Brouwer",
-      "Jan Bont"
-    ],
-    "FC Wageningen": [
-      "Cees van den Berg"
-    ],
-    "DWS": [
-      "Joop de Jong"
-    ],
-    "SC Enschede": [
-      "Hennie Moddejonge",
-      "Gerrit Moddejonge",
-      "Hennie Nieuwenhuis"
-    ],
-    "Blauw-Wit": [
-      "Jan Royé",
-      "Andries Mul",
-      "Dries Mul"
-    ],
-    "Velox": [
-      "Cees Sluijk"
-    ],
-    "SHS": [
-      "Henk de Visser",
-      "Ger Hup",
-      "Wim Anderiesen"
-    ],
-    "Holland Sport": [
-      "Branimir Vratnjan",
-      "Valjko Aleksic"
-    ]
-  },
+  "pending": {},
   "potentialNameMatches": {
     "Tatsuya Mochizuki": "Tatsua Mochizuki; Telstar",
     "Rob Collewijn": "Ron Collewijn; HFC Haarlem",
@@ -346,5 +300,413 @@
     "Niet alle seizoenen, loopbanen of clubidentiteiten zijn onderzocht.",
     "De bestaande spelregel leidt competities af uit clubkoppelingen, niet uit individuele seizoenen.",
     "De 27 uitgestelde combinaties vragen aanvullende bron- of identiteitscontrole."
-  ]
+  ],
+  "followUp": {
+    "date": "2026-12-29",
+    "baseCommit": "130b90d6d32785d24de2eca78d1b4d2d0a96f7ae",
+    "summary": {
+      "oldCount": 97699,
+      "newCount": 97717,
+      "newRecords": 18,
+      "existingRecords": 8,
+      "originalPending": 27,
+      "resolved": 27,
+      "tests": 41,
+      "testsPassed": 41,
+      "aliasTests": 10,
+      "audit": [
+        155,
+        0
+      ],
+      "ambiguousBefore": 81,
+      "ambiguousAfter": 81
+    },
+    "originalPending": {
+      "HFC Haarlem": [
+        "Wim de Jong",
+        "Gerrie te Winkel",
+        "Paul de Jong",
+        "Tatsuya Mochizuki",
+        "Jan Royé",
+        "Rob Collewijn",
+        "Frans Jansen",
+        "Ricky Talan",
+        "Edwin Bakker",
+        "Patrick de Jong"
+      ],
+      "SC Veendam": [
+        "Bert Wierenga",
+        "André Brouwer",
+        "Jan Bont"
+      ],
+      "FC Wageningen": [
+        "Cees van den Berg"
+      ],
+      "DWS": [
+        "Joop de Jong"
+      ],
+      "SC Enschede": [
+        "Hennie Moddejonge",
+        "Gerrit Moddejonge",
+        "Hennie Nieuwenhuis"
+      ],
+      "Blauw-Wit": [
+        "Jan Royé",
+        "Andries Mul",
+        "Dries Mul"
+      ],
+      "Velox": [
+        "Cees Sluijk"
+      ],
+      "SHS": [
+        "Henk de Visser",
+        "Ger Hup",
+        "Wim Anderiesen"
+      ],
+      "Holland Sport": [
+        "Branimir Vratnjan",
+        "Valjko Aleksic"
+      ]
+    },
+    "resolved": [
+      {
+        "original": "Wim de Jong",
+        "club": "HFC Haarlem",
+        "canonicalName": "Wim de Jong",
+        "id": "FM-HIST-NL-wimdejong-1948",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerere.php?persid=27108",
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=36&persid=27108"
+        ],
+        "extraVerifiedClubs": [
+          "FC Den Bosch"
+        ],
+        "note": null
+      },
+      {
+        "original": "Gerrie te Winkel",
+        "club": "HFC Haarlem",
+        "canonicalName": "Gerrie te Winkel",
+        "id": "FM-HIST-NL-gerrietewinkel",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=48&persid=26927"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Paul de Jong",
+        "club": "HFC Haarlem",
+        "canonicalName": "Paul de Jong",
+        "id": "FM-HIST-NL-pauldejong-1949",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerere.php?persid=28554"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Tatsuya Mochizuki",
+        "club": "HFC Haarlem",
+        "canonicalName": "Tatsuya Mochizuki",
+        "id": "FM-PANINI-ebf6a86d17db5d",
+        "sources": [
+          "https://www.weltfussball.de/person/pe278139/tatsuya-mochizuki/",
+          "https://en.wikipedia.org/wiki/Tatsuya_Mochizuki"
+        ],
+        "extraVerifiedClubs": [],
+        "note": "Telstar blijft bestaande carrièreclub; geen seniorwedstrijd toegevoegd (bron vermeldt nul wedstrijden)."
+      },
+      {
+        "original": "Jan Royé",
+        "club": "HFC Haarlem",
+        "canonicalName": "Jan Royé junior",
+        "id": "FM-HIST-NL-jan-roye-junior",
+        "sources": [
+          "https://www.bdfutbol.com/en/j/j63815.html"
+        ],
+        "extraVerifiedClubs": [],
+        "note": "Haarlem-speler 1983/84; niet samenvoegen met senior (1936)."
+      },
+      {
+        "original": "Rob Collewijn",
+        "club": "HFC Haarlem",
+        "canonicalName": "Rob Collewijn",
+        "id": "FM-PANINI-15bf565d9785da",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerere.php?persid=29326",
+          "https://www.weltfussball.de/spielbericht/co37/niederlande-eredivisie/ma2099198/fc-twente_hfc-haarlem/",
+          "https://www.stickersone.com/es/album-voetbal-1985-1986-panini-1707"
+        ],
+        "extraVerifiedClubs": [],
+        "note": "Wedstrijdarchieven Rob; Panini-lijst Ron in dezelfde Haarlem-selectie. Behouden als alias bij het bestaande record."
+      },
+      {
+        "original": "Frans Jansen",
+        "club": "HFC Haarlem",
+        "canonicalName": "Frans Jansen",
+        "id": "FM-PANINI-a56a2af3aeb756",
+        "sources": [
+          "https://www.bdfutbol.com/en/j/j63725.html",
+          "https://www.telstarfans.nl/statistieken/kennemerderby/"
+        ],
+        "extraVerifiedClubs": [
+          "Telstar"
+        ],
+        "note": null
+      },
+      {
+        "original": "Ricky Talan",
+        "club": "HFC Haarlem",
+        "canonicalName": "Rick Talan",
+        "id": "FM-PANINI-5c884599a04309",
+        "sources": [
+          "https://nos.nl/artikel/2060462-oud-voetballer-ricky-talan-54-overleden",
+          "https://www.vi.nl/nieuws/oudprof-ricky-talan-54-overleden"
+        ],
+        "extraVerifiedClubs": [
+          "AZ",
+          "Cercle Brugge",
+          "Vitesse"
+        ],
+        "note": null
+      },
+      {
+        "original": "Edwin Bakker",
+        "club": "HFC Haarlem",
+        "canonicalName": "Edwin Bakker",
+        "id": "FM-PANINI-229aadedaa11d3",
+        "sources": [
+          "https://www.weltfussball.de/person/pe135385/edwin-bakker/"
+        ],
+        "extraVerifiedClubs": [
+          "FC Groningen"
+        ],
+        "note": null
+      },
+      {
+        "original": "Patrick de Jong",
+        "club": "HFC Haarlem",
+        "canonicalName": "Patrick de Jong",
+        "id": "FM-HIST-NL-patrickdejong-1970",
+        "sources": [
+          "https://www.voetbalstats.nl/spelercoachere.php?coachpersid=2885&spelerpersid=31288"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Bert Wierenga",
+        "club": "SC Veendam",
+        "canonicalName": "Bert Wierenga",
+        "id": "FM-HIST-NL-bertwierenga",
+        "sources": [
+          "https://www.menterwolde.info/nieuws/noordbroek/bert-wierenga-terug-aan-de-langeleegte%3A-ik-sta-hier-met-kippenvel/",
+          "https://veendam4-ever.jimdofree.com/sc-veendam/"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "André Brouwer",
+        "club": "SC Veendam",
+        "canonicalName": "André Brouwer",
+        "id": "FM-HIST-NL-andrebrouwer",
+        "sources": [
+          "https://www.transfermarkt.us/andre-brouwer/profil/spieler/247776",
+          "https://veendam4-ever.jimdofree.com/sc-veendam/"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Jan Bont",
+        "club": "SC Veendam",
+        "canonicalName": "Jan Bont",
+        "id": "FM-HIST-NL-janbont",
+        "sources": [
+          "https://www.heraclesstatistieken.nl/wedstrijd.asp?dd=12-1-1975&seiz=197475",
+          "https://veendam4-ever.jimdofree.com/sc-veendam/"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Cees van den Berg",
+        "club": "FC Wageningen",
+        "canonicalName": "Cees van den Berg",
+        "id": "LEGEND-CEES-VAN-DEN-BERG",
+        "sources": [
+          "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=121&persid=25719",
+          "https://www.voetbalstats.nl/opstelere.php?match=05-10-1980-eredivisie-fc-wageningen-fc-utrecht"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Joop de Jong",
+        "club": "DWS",
+        "canonicalName": "Joop de Jong",
+        "id": "FM-HIST-NL-joopdejong-1939",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=2612&persid=26277",
+          "https://www.transfermarkt.com/joop-de-jong/profil/spieler/241202"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Hennie Moddejonge",
+        "club": "SC Enschede",
+        "canonicalName": "Hennie Moddejonge",
+        "id": "FM-HIST-NL-henniemoddejonge",
+        "sources": [
+          "https://www.twentesport.com/rubrieken/column-van-de-dag/ter-herinnering-aan-gerrit-moddejonge/",
+          "https://www.twentesport.com/voetbal/amateur-voetbal/verhaalties-van-de-moddejonges/"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Gerrit Moddejonge",
+        "club": "SC Enschede",
+        "canonicalName": "Gerrit Moddejonge",
+        "id": "FM-HIST-NL-gerritmoddejonge",
+        "sources": [
+          "https://www.twentesport.com/rubrieken/column-van-de-dag/ter-herinnering-aan-gerrit-moddejonge/"
+        ],
+        "extraVerifiedClubs": [
+          "Enschedese Boys"
+        ],
+        "note": null
+      },
+      {
+        "original": "Hennie Nieuwenhuis",
+        "club": "SC Enschede",
+        "canonicalName": "Hennie Nieuwenhuis",
+        "id": "FM-HIST-NL-hennienieuwenhuis",
+        "sources": [
+          "https://www.voetbalstats.nl/alledebereclub.php?clubid=93",
+          "https://www.statscrew.com/worldfootball/stats/p-nieuwhen001"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Jan Royé",
+        "club": "Blauw-Wit",
+        "canonicalName": "Jan Royé senior",
+        "id": "FM-HIST-NL-jan-roye-senior-1936",
+        "sources": [
+          "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=9&persid=26156",
+          "https://commons.wikimedia.org/wiki/Category%3AJan_Roy%C3%A9"
+        ],
+        "extraVerifiedClubs": [],
+        "note": "Senior geboren 1936; andere identiteit dan junior."
+      },
+      {
+        "original": "Dries Mul",
+        "alsoOriginal": "Andries Mul",
+        "club": "Blauw-Wit",
+        "canonicalName": "Dries Mul",
+        "id": "FM-HIST-NL-driesmul-1933",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=17&persid=26266",
+          "https://nl.wikipedia.org/wiki/Dries_Mul"
+        ],
+        "extraVerifiedClubs": [
+          "EDO",
+          "KFC",
+          "RCH",
+          "PEC Zwolle",
+          "FC Zaanstreek"
+        ],
+        "note": "Andries is volledige voornaam; één record."
+      },
+      {
+        "original": "Cees Sluijk",
+        "club": "Velox",
+        "canonicalName": "Cees Sluijk",
+        "id": "FM-HIST-NL-ceessluijk",
+        "sources": [
+          "https://www.nieuws030.nl/nieuws/velox-voetballer-cees-sluijk-1941-2024/",
+          "https://badger-bagpipe-sppt.squarespace.com/home/cees-sluijk-82-overleden"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Henk de Visser",
+        "club": "SHS",
+        "canonicalName": "Henk de Visser",
+        "id": "FM-HIST-NL-henkdevisser-shs",
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/shs/",
+          "https://vvzwijndrecht.jouwweb.nl/nieuwste"
+        ],
+        "extraVerifiedClubs": [],
+        "note": "Elftalfoto seizoen 1963/64; clubarchief koppelt hem aan SHS."
+      },
+      {
+        "original": "Ger Hup",
+        "club": "SHS",
+        "canonicalName": "Gerrie Hup",
+        "id": "FM-HIST-NL-gerriehup",
+        "sources": [
+          "https://dehaagsevoetbalhistorie.nl/club/holland_sport__bvo_/",
+          "https://www.vvwilhelmus.nl/1/136/oud-voetballer-en-trainer-ger-hup-overleden/",
+          "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/overig/8544-voormalig-speler-ger-hup-81-overleden"
+        ],
+        "extraVerifiedClubs": [
+          "ADO Den Haag",
+          "EDO",
+          "RCH"
+        ],
+        "note": "SHS bevestigd door wedstrijdverslag; DOS eerder aanwezig en bevestigd door Wilhelmus."
+      },
+      {
+        "original": "Wim Anderiesen",
+        "club": "SHS",
+        "canonicalName": "Wim Anderiesen junior",
+        "id": "FM-AJAX-HIST-wimanderiesenjunior",
+        "sources": [
+          "https://dehaagsevoetbalhistorie.nl/trainer/anderiesen-wim-%E2%80%A0/",
+          "https://dehaagsevoetbalhistorie.nl/club/holland_sport__bvo_/"
+        ],
+        "extraVerifiedClubs": [],
+        "note": "Uitsluitend junior, niet de vader."
+      },
+      {
+        "original": "Branimir Vratnjan",
+        "club": "Holland Sport",
+        "canonicalName": "Branimir Vratnjan",
+        "id": "FM-HIST-NL-branimirvratnjan",
+        "sources": [
+          "https://www.adostats.nl/details/001462/holland-sport-a-d-o-/gamestats.htm",
+          "https://www.dnevnik.rs/lat/sport/fudbal/ne-zaboravljeni-branimir-vratnjan-s-fudbalom-na-sniranje-sanjao-velikim-stadionima-pa-stigao-do-proletera-novog-sada-crvene-zvezde-den-haga-2026-06-21"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      },
+      {
+        "original": "Valjko Aleksic",
+        "club": "Holland Sport",
+        "canonicalName": "Veljko Aleksić",
+        "id": "FM-HIST-NL-veljkoaleksic",
+        "sources": [
+          "https://www.weltfussball.de/person/pe369828/veljko-aleksic/",
+          "https://fss.rs/en/in-memoriam-veljko-aleksic/",
+          "https://meridiansport.rs/fudbal/veljko-aleksic-in-memoriam-crvena-zvezda/"
+        ],
+        "extraVerifiedClubs": [],
+        "note": null
+      }
+    ],
+    "notes": [
+      "Rob/Ron Collewijn: treated as one record based on matching club and season; explicit source does not establish Ron as legal name.",
+      "Henk de Visser: historical first-team photograph, not individual match statistics.",
+      "Telstar career record for Mochizuki retained, no explicit senior appearance added.",
+      "Existing game competition rules unchanged; broader historical inventory remains incomplete."
+    ]
+  }
 }

@@ -2045,7 +2045,9 @@
       "clubs": [
         "Ajax",
         "FC Utrecht",
-        "Feyenoord"
+        "Feyenoord",
+        "Saint-Étienne",
+        "Al-Ittihad"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
@@ -2057,7 +2059,12 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.weltfussball.de/person/pe45230/"
+      ],
+      "firstTeamClubs": [
+        "Saint-Étienne",
+        "Al-Ittihad"
       ]
     },
     {
@@ -2346,11 +2353,28 @@
       "id": "FM-PANINI-09366c057895d3",
       "name": "Sunday Oliseh",
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "RFC Liège",
+        "Reggiana",
+        "1. FC Köln",
+        "Juventus",
+        "Borussia Dortmund",
+        "VfL Bochum",
+        "KRC Genk"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.vi.nl/pro/hoe-gaat-het-met-sunday-oliseh"
+      ],
+      "firstTeamClubs": [
+        "RFC Liège",
+        "Reggiana",
+        "1. FC Köln",
+        "Juventus",
+        "Borussia Dortmund",
+        "VfL Bochum",
+        "KRC Genk"
       ]
     },
     {
@@ -5111,14 +5135,26 @@
       "id": "FM-PANINI-355b910967b65d",
       "name": "Bryan Roy",
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "Foggia",
+        "Nottingham Forest",
+        "Hertha BSC",
+        "NAC Breda"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.11v11.com/players/bryan-roy-9417/",
+        "https://www.weltfussball.de/person/pe45228/bryan-roy/"
+      ],
+      "firstTeamClubs": [
+        "Foggia",
+        "Nottingham Forest",
+        "Hertha BSC",
+        "NAC Breda"
       ]
     },
     {
@@ -6132,14 +6168,36 @@
       "name": "Sander Westerveld",
       "clubs": [
         "FC Twente",
-        "Vitesse"
+        "Vitesse",
+        "Liverpool",
+        "Real Sociedad",
+        "RCD Mallorca",
+        "Portsmouth",
+        "Everton",
+        "UD Almería",
+        "Sparta Rotterdam",
+        "AC Monza",
+        "Ajax Cape Town"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.onsoranje.nl/nieuws/ex-internationals/4846/westerveld-verlengt-bij-monza",
+        "https://www.vi.nl/nieuws/nederlanders-in-de-premier-league-sander-westerveld"
+      ],
+      "firstTeamClubs": [
+        "Liverpool",
+        "Real Sociedad",
+        "RCD Mallorca",
+        "Portsmouth",
+        "Everton",
+        "UD Almería",
+        "Sparta Rotterdam",
+        "AC Monza",
+        "Ajax Cape Town"
       ]
     },
     {
@@ -9294,13 +9352,29 @@
       "id": "FM-PANINI-81b4693faef05c",
       "name": "Boudewijn Zenden",
       "clubs": [
-        "PSV"
+        "PSV",
+        "Barcelona",
+        "Chelsea",
+        "Middlesbrough",
+        "Liverpool",
+        "Olympique Marseille",
+        "Sunderland"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.uefa.com/uefachampionsleague/news/01c3-0e6e7138485a-06b16a8f4d15-1000--zenden-settles-on-marseille-switch/",
+        "https://www.premierleague.com/en/players/4073/boudewijn-zenden/career"
+      ],
+      "firstTeamClubs": [
+        "Barcelona",
+        "Chelsea",
+        "Middlesbrough",
+        "Liverpool",
+        "Olympique Marseille",
+        "Sunderland"
       ]
     },
     {
@@ -9415,7 +9489,9 @@
         "AZ",
         "Ajax",
         "FC Twente",
-        "PSV"
+        "PSV",
+        "KV Mechelen",
+        "Anderlecht"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
@@ -9425,7 +9501,12 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.11v11.com/players/john-bosman-10568/"
+      ],
+      "firstTeamClubs": [
+        "KV Mechelen",
+        "Anderlecht"
       ]
     },
     {
@@ -10736,7 +10817,9 @@
       "clubs": [
         "Ajax",
         "FC Volendam",
-        "PSV"
+        "PSV",
+        "Inter",
+        "Sheffield Wednesday"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
@@ -10744,7 +10827,12 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.vi.nl/nieuws/jonk-maakt-einde-aan-loopbaan"
+      ],
+      "firstTeamClubs": [
+        "Inter",
+        "Sheffield Wednesday"
       ]
     },
     {
@@ -11966,7 +12054,8 @@
       "name": "Kees van Wonderen",
       "clubs": [
         "Feyenoord",
-        "NAC Breda"
+        "NAC Breda",
+        "NEC"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
@@ -11974,7 +12063,11 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.vi.nl/nieuws/kees-van-wonderen-in-technische-staf-fc-twente"
+      ],
+      "firstTeamClubs": [
+        "NEC"
       ]
     },
     {
@@ -12839,7 +12932,9 @@
       "clubs": [
         "Ajax",
         "PSV",
-        "HFC Haarlem"
+        "HFC Haarlem",
+        "Lierse SK",
+        "Bordeaux"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
@@ -12852,10 +12947,13 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
-        "https://www.voetbalstats.nl/allespereclub.php?clubid=48"
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=48",
+        "https://en.wikipedia.org/wiki/Stanley_Menzo"
       ],
       "firstTeamClubs": [
-        "HFC Haarlem"
+        "HFC Haarlem",
+        "Lierse SK",
+        "Bordeaux"
       ]
     },
     {
@@ -14271,11 +14369,29 @@
       "id": "FM-PANINI-d762e3ac11ae9d",
       "name": "Nordin Wooter",
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "Real Zaragoza",
+        "Watford",
+        "RBC Roosendaal",
+        "Braga",
+        "Anorthosis Famagusta",
+        "Panathinaikos",
+        "AEK Larnaca"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.uefa.com/uefaeuropaleague/news/01a5-0e6c8b1761c0-df0d357bd8f6-1000--athens-calls-for-wooter/",
+        "https://www.transfermarkt.com/nordin-wooter/profil/spieler/12090"
+      ],
+      "firstTeamClubs": [
+        "Real Zaragoza",
+        "Watford",
+        "RBC Roosendaal",
+        "Braga",
+        "Anorthosis Famagusta",
+        "Panathinaikos",
+        "AEK Larnaca"
       ]
     },
     {
@@ -15174,11 +15290,22 @@
       "id": "FM-PANINI-e70243e52669d9",
       "name": "Kevin Hofland",
       "clubs": [
-        "Fortuna Sittard"
+        "Fortuna Sittard",
+        "PSV",
+        "VfL Wolfsburg",
+        "Feyenoord",
+        "AEK Larnaca"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://schatkamer.beeldengeluid.nl/persoon/111055/kevin-hofland"
+      ],
+      "firstTeamClubs": [
+        "PSV",
+        "VfL Wolfsburg",
+        "Feyenoord",
+        "AEK Larnaca"
       ]
     },
     {
@@ -16606,7 +16733,13 @@
       "id": "FM-PANINI-fef6cdfd3907a2",
       "name": "Richard Witschge",
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "Barcelona",
+        "Bordeaux",
+        "Blackburn Rovers",
+        "ADO Den Haag",
+        "Alavés",
+        "Oita Trinita"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
@@ -16614,7 +16747,16 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/4613267/witschge"
+      ],
+      "firstTeamClubs": [
+        "Barcelona",
+        "Bordeaux",
+        "Blackburn Rovers",
+        "ADO Den Haag",
+        "Alavés",
+        "Oita Trinita"
       ]
     },
     {
@@ -16817,15 +16959,27 @@
       "name": "Michael Reiziger",
       "clubs": [
         "FC Groningen",
-        "FC Volendam"
+        "FC Volendam",
+        "AC Milan",
+        "Barcelona",
+        "Middlesbrough",
+        "PSV"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.afc-ajax.info/nl/voetballer/michael-reiziger/transfers-en-media",
+        "https://www.soccerbase.com/players/player.sd?player_id=6661"
       ],
       "identityKey": "michael-reiziger",
       "sourceIds": [
         "LEGEND-MICHAEL-REIZIGER"
+      ],
+      "firstTeamClubs": [
+        "AC Milan",
+        "Barcelona",
+        "Middlesbrough",
+        "PSV"
       ]
     },
     {
@@ -16854,18 +17008,26 @@
       "id": "LEGEND-PHILLIP-COCU",
       "name": "Phillip Cocu",
       "clubs": [
-        "Vitesse"
+        "Vitesse",
+        "AZ",
+        "Al-Jazira"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/4246249/cocu",
+        "https://teamwass.eu/nl/wall-of-fame/phillip-cocu"
       ],
       "identityKey": "phillip-cocu",
       "sourceIds": [
         "LEGEND-PHILLIP-COCU"
+      ],
+      "firstTeamClubs": [
+        "AZ",
+        "Al-Jazira"
       ]
     },
     {
@@ -17161,10 +17323,28 @@
       "id": "LEGEND-BRIAN-LAUDRUP",
       "name": "Brian Laudrup",
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "Brøndby",
+        "KFC Uerdingen",
+        "Bayern München",
+        "Fiorentina",
+        "AC Milan",
+        "Chelsea",
+        "FC Copenhagen"
       ],
       "sources": [
-        "https://www.ajax.nl/artikelen/top-10-goals-betoverende-brian/"
+        "https://www.ajax.nl/artikelen/top-10-goals-betoverende-brian/",
+        "https://150.scottishfa.co.uk/legends/foreign-stars/brian-laudrup/",
+        "https://snl.no/Brian_Laudrup"
+      ],
+      "firstTeamClubs": [
+        "Brøndby",
+        "KFC Uerdingen",
+        "Bayern München",
+        "Fiorentina",
+        "AC Milan",
+        "Chelsea",
+        "FC Copenhagen"
       ]
     },
     {
@@ -30697,13 +30877,18 @@
       "id": "FM-SC-trabehat001",
       "name": "Hatem Trabelsi",
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "CS Sfaxien",
+        "Manchester City"
       ],
       "firstTeamClubs": [
-        "Ajax"
+        "Ajax",
+        "CS Sfaxien",
+        "Manchester City"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-2001"
+        "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-2001",
+        "https://www.11v11.com/players/hatem-trabelsi-18954/"
       ],
       "verifiedSeparateIdentity": true
     },
@@ -34910,19 +35095,27 @@
         "AGOVV Apeldoorn",
         "De Graafschap",
         "PSV",
-        "SC Heerenveen"
+        "SC Heerenveen",
+        "Real Madrid",
+        "AC Milan",
+        "Schalke 04"
       ],
       "firstTeamClubs": [
         "AGOVV Apeldoorn",
         "De Graafschap",
         "PSV",
-        "SC Heerenveen"
+        "SC Heerenveen",
+        "Real Madrid",
+        "AC Milan",
+        "Schalke 04"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-AGOVV350/y-2003",
         "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2002",
         "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-2002",
-        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2004"
+        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2004",
+        "https://www.uefa.com/uefachampionsleague/news/01dc-0e7296554d95-c2b3eaf75845-1000--huntelaar-swaps-madrid-for-milan/",
+        "https://www.uefa.com/uefachampionsleague/news/0204-0e13c243b8ad-77bb32931ce6-1000--huntelaar-prolongs-schalke-stay/"
       ],
       "identityKey": "klaas-jan-huntelaar"
     },
@@ -40904,15 +41097,25 @@
       "name": "Peter van Vossen",
       "clubs": [
         "De Graafschap",
-        "Vitesse"
+        "Vitesse",
+        "KSK Beveren",
+        "Anderlecht",
+        "Istanbulspor",
+        "Rangers"
       ],
       "firstTeamClubs": [
         "De Graafschap",
-        "Vitesse"
+        "Vitesse",
+        "KSK Beveren",
+        "Anderlecht",
+        "Istanbulspor",
+        "Rangers"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2001",
-        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2003"
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2003",
+        "https://en.wikipedia.org/wiki/Peter_van_Vossen",
+        "https://www.11v11.com/players/peter-van-vossen-2604/"
       ]
     },
     {
@@ -43865,13 +44068,21 @@
       "id": "FM-PANINI-c4399aa98a132f",
       "name": "Ronald Waterreus",
       "clubs": [
-        "AZ"
+        "AZ",
+        "Manchester City",
+        "Rangers",
+        "New York Red Bulls"
       ],
       "firstTeamClubs": [
-        "AZ"
+        "AZ",
+        "Manchester City",
+        "Rangers",
+        "New York Red Bulls"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-2006"
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-2006",
+        "https://www.mlssoccer.com/news/bulls-sign-dutch-keeper-waterreus",
+        "https://www.soccerbase.com/players/player.sd?player_id=12654"
       ]
     },
     {
@@ -63226,13 +63437,23 @@
       "id": "LEGEND-RICKY-VAN-WOLFSWINKEL",
       "name": "Ricky van Wolfswinkel",
       "clubs": [
-        "FC Twente"
+        "FC Twente",
+        "Norwich City",
+        "Saint-Étienne",
+        "Real Betis",
+        "FC Basel"
       ],
       "firstTeamClubs": [
-        "FC Twente"
+        "FC Twente",
+        "Norwich City",
+        "Saint-Étienne",
+        "Real Betis",
+        "FC Basel"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2021"
+        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2021",
+        "https://www.fotmob.com/players/116750/ricky-van-wolfswinkel",
+        "https://www.soccerbase.com/players/player.sd?player_id=55754"
       ],
       "identityKey": "ricky-van-wolfswinkel"
     },
@@ -82046,17 +82267,29 @@
       "name": "Gerrie Mühren",
       "aliases": [],
       "clubs": [
-        "Ajax"
+        "Ajax",
+        "FC Volendam",
+        "Real Betis",
+        "MVV Maastricht",
+        "Seiko",
+        "FC Dordrecht"
       ],
       "firstTeamClubs": [
-        "Ajax"
+        "Ajax",
+        "FC Volendam",
+        "Real Betis",
+        "MVV Maastricht",
+        "Seiko",
+        "FC Dordrecht"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.afc-ajax.info/nl/overzicht/club-van-100-wedstrijden",
       "sources": [
-        "https://www.afc-ajax.info/nl/overzicht/club-van-100-wedstrijden"
+        "https://www.afc-ajax.info/nl/overzicht/club-van-100-wedstrijden",
+        "https://www.onsoranje.nl/nieuws/ex-internationals/53742/gerrie-m%C3%BChren-overleden",
+        "https://volendamvoetbalhistorie.nl/portretten/gerry-muhren/"
       ]
     },
     {
@@ -104269,6 +104502,166 @@
       ],
       "verifiedSeparateIdentity": true,
       "identityKey": "FM-HIST-NL-R3-FOLLOW-loekbiesbrouckjunior-rch"
+    },
+    {
+      "id": "LEGEND-PATRICK-KLUIVERT",
+      "name": "Patrick Kluivert",
+      "clubs": [
+        "AC Milan",
+        "Barcelona",
+        "Newcastle United",
+        "Valencia",
+        "PSV",
+        "Lille OSC"
+      ],
+      "firstTeamClubs": [
+        "AC Milan",
+        "Barcelona",
+        "Newcastle United",
+        "Valencia",
+        "PSV",
+        "Lille OSC"
+      ],
+      "sources": [
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/1486625/kluivert",
+        "https://www.fcupdate.nl/voetballers/patrick-kluivert/carriere"
+      ]
+    },
+    {
+      "id": "LEGEND-FRANK-DE-BOER",
+      "name": "Frank de Boer",
+      "clubs": [
+        "Barcelona",
+        "Galatasaray",
+        "Rangers",
+        "Al-Rayyan",
+        "Al-Shamal SC"
+      ],
+      "firstTeamClubs": [
+        "Barcelona",
+        "Galatasaray",
+        "Rangers",
+        "Al-Rayyan",
+        "Al-Shamal SC"
+      ],
+      "sources": [
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/1487328/frank-de-boer",
+        "https://en.wikipedia.org/wiki/Frank_de_Boer"
+      ]
+    },
+    {
+      "id": "LEGEND-ERWIN-KOEMAN",
+      "name": "Erwin Koeman",
+      "clubs": [
+        "KV Mechelen"
+      ],
+      "firstTeamClubs": [
+        "KV Mechelen"
+      ],
+      "sources": [
+        "https://www.vi.nl/nieuws/erwin-koeman-wordt-assistent-van-cocu-bij-fenerbahce"
+      ]
+    },
+    {
+      "id": "LEGEND-PARK-JI-SUNG",
+      "name": "Park Ji-sung",
+      "clubs": [
+        "Queens Park Rangers",
+        "Kyoto Sanga"
+      ],
+      "firstTeamClubs": [
+        "Queens Park Rangers",
+        "Kyoto Sanga"
+      ],
+      "sources": [
+        "https://www.soccerbase.com/players/player.sd?player_id=20757",
+        "https://www.youtube.com/watch?v=pvH-pfAlgFs"
+      ]
+    },
+    {
+      "id": "LEGEND-JEFFERSON-FARFAN",
+      "name": "Jefferson Farfán",
+      "clubs": [
+        "Alianza Lima",
+        "Schalke 04",
+        "Al-Jazira",
+        "Lokomotiv Moscow"
+      ],
+      "firstTeamClubs": [
+        "Alianza Lima",
+        "Schalke 04",
+        "Al-Jazira",
+        "Lokomotiv Moscow"
+      ],
+      "sources": [
+        "https://www.psv.nl/media/artikel/onze-helden-jefferson-farfan"
+      ]
+    },
+    {
+      "id": "LEGEND-JARI-LITMANEN",
+      "name": "Jari Litmanen",
+      "clubs": [
+        "Reipas Lahti",
+        "HJK Helsinki",
+        "MYPA",
+        "Barcelona",
+        "Liverpool",
+        "FC Lahti",
+        "Hansa Rostock",
+        "Malmö FF"
+      ],
+      "firstTeamClubs": [
+        "Reipas Lahti",
+        "HJK Helsinki",
+        "MYPA",
+        "Barcelona",
+        "Liverpool",
+        "FC Lahti",
+        "Hansa Rostock",
+        "Malmö FF"
+      ],
+      "sources": [
+        "https://www.mff.se/nyheter/jari-litmanen-anlander-till-malmo/",
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/1057423/litmanen"
+      ]
+    },
+    {
+      "id": "LEGEND-FINIDI-GEORGE",
+      "name": "Finidi George",
+      "clubs": [
+        "Real Betis",
+        "RCD Mallorca",
+        "Ipswich Town",
+        "Sharks FC",
+        "Calabar Rovers"
+      ],
+      "firstTeamClubs": [
+        "Real Betis",
+        "RCD Mallorca",
+        "Ipswich Town",
+        "Sharks FC",
+        "Calabar Rovers"
+      ],
+      "sources": [
+        "https://www.11v11.com/players/finidi-george-8325/",
+        "https://www.prideofanglia.com/tmwmtt/details.php?id=1174"
+      ]
+    },
+    {
+      "id": "LEGEND-CRISTIAN-CHIVU",
+      "name": "Cristian Chivu",
+      "clubs": [
+        "CSM Resita",
+        "Universitatea Craiova"
+      ],
+      "firstTeamClubs": [
+        "CSM Resita",
+        "Universitatea Craiova"
+      ],
+      "sources": [
+        "https://www.inter.it/en/teams/first-team/coach/cristian-chivu",
+        "https://www.romaniansoccer.ro/players/406/"
+      ]
     }
   ],
   "identityOverrides": {

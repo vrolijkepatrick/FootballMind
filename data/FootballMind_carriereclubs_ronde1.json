@@ -1,0 +1,4066 @@
+{
+  "date": "2026-12-29",
+  "baseCommit": "ed4003dbfc74153d1069ef6f9581ac6959ceaff5",
+  "summary": {
+    "before": 98128,
+    "after": 98128,
+    "playersUpdated": 29,
+    "newClubLinks": 119,
+    "auditPassed": 155,
+    "auditFailed": 0,
+    "baselineAuditPassed": 155,
+    "clubTests": 119,
+    "clubTestsPassed": 119,
+    "pairTests": 467,
+    "pairTestsPassed": 467,
+    "lostFields": 0,
+    "oldAmbiguities": 81,
+    "newAmbiguities": 81
+  },
+  "changes": [
+    {
+      "id": "LEGEND-PATRICK-KLUIVERT",
+      "name": "Patrick Kluivert",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "AC Milan",
+        "Barcelona",
+        "Newcastle United",
+        "Valencia",
+        "PSV",
+        "Lille OSC"
+      ],
+      "sources": [
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/1486625/kluivert",
+        "https://www.fcupdate.nl/voetballers/patrick-kluivert/carriere"
+      ]
+    },
+    {
+      "id": "LEGEND-FRANK-DE-BOER",
+      "name": "Frank de Boer",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "Barcelona",
+        "Galatasaray",
+        "Rangers",
+        "Al-Rayyan",
+        "Al-Shamal SC"
+      ],
+      "sources": [
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/1487328/frank-de-boer",
+        "https://en.wikipedia.org/wiki/Frank_de_Boer"
+      ]
+    },
+    {
+      "id": "LEGEND-ERWIN-KOEMAN",
+      "name": "Erwin Koeman",
+      "previousClubs": [
+        "FC Groningen",
+        "PSV"
+      ],
+      "addedClubs": [
+        "KV Mechelen"
+      ],
+      "sources": [
+        "https://www.vi.nl/nieuws/erwin-koeman-wordt-assistent-van-cocu-bij-fenerbahce"
+      ]
+    },
+    {
+      "id": "LEGEND-PHILLIP-COCU",
+      "name": "Phillip Cocu",
+      "previousClubs": [
+        "PSV",
+        "Barcelona",
+        "Vitesse"
+      ],
+      "addedClubs": [
+        "AZ",
+        "Al-Jazira"
+      ],
+      "sources": [
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/4246249/cocu",
+        "https://teamwass.eu/nl/wall-of-fame/phillip-cocu"
+      ]
+    },
+    {
+      "id": "LEGEND-KLAAS-JAN-HUNTELAAR",
+      "name": "Klaas-Jan Huntelaar",
+      "previousClubs": [
+        "Ajax",
+        "AGOVV Apeldoorn",
+        "De Graafschap",
+        "PSV",
+        "SC Heerenveen"
+      ],
+      "addedClubs": [
+        "Real Madrid",
+        "AC Milan",
+        "Schalke 04"
+      ],
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/01dc-0e7296554d95-c2b3eaf75845-1000--huntelaar-swaps-madrid-for-milan/",
+        "https://www.uefa.com/uefachampionsleague/news/0204-0e13c243b8ad-77bb32931ce6-1000--huntelaar-prolongs-schalke-stay/"
+      ]
+    },
+    {
+      "id": "FM-PANINI-9e5aaec2ac4c5f",
+      "name": "Wim Jonk",
+      "previousClubs": [
+        "Ajax",
+        "FC Volendam",
+        "PSV"
+      ],
+      "addedClubs": [
+        "Inter",
+        "Sheffield Wednesday"
+      ],
+      "sources": [
+        "https://www.vi.nl/nieuws/jonk-maakt-einde-aan-loopbaan"
+      ]
+    },
+    {
+      "id": "FM-PANINI-fef6cdfd3907a2",
+      "name": "Richard Witschge",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "Barcelona",
+        "Bordeaux",
+        "Blackburn Rovers",
+        "ADO Den Haag",
+        "Alavés",
+        "Oita Trinita"
+      ],
+      "sources": [
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/4613267/witschge"
+      ]
+    },
+    {
+      "id": "FM-PANINI-81b4693faef05c",
+      "name": "Boudewijn Zenden",
+      "previousClubs": [
+        "PSV"
+      ],
+      "addedClubs": [
+        "Barcelona",
+        "Chelsea",
+        "Middlesbrough",
+        "Liverpool",
+        "Olympique Marseille",
+        "Sunderland"
+      ],
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/01c3-0e6e7138485a-06b16a8f4d15-1000--zenden-settles-on-marseille-switch/",
+        "https://www.premierleague.com/en/players/4073/boudewijn-zenden/career"
+      ]
+    },
+    {
+      "id": "LEGEND-MICHAEL-REIZIGER",
+      "name": "Michael Reiziger",
+      "previousClubs": [
+        "Ajax",
+        "FC Groningen",
+        "FC Volendam"
+      ],
+      "addedClubs": [
+        "AC Milan",
+        "Barcelona",
+        "Middlesbrough",
+        "PSV"
+      ],
+      "sources": [
+        "https://www.afc-ajax.info/nl/voetballer/michael-reiziger/transfers-en-media",
+        "https://www.soccerbase.com/players/player.sd?player_id=6661"
+      ]
+    },
+    {
+      "id": "FM-PANINI-d762e3ac11ae9d",
+      "name": "Nordin Wooter",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "Real Zaragoza",
+        "Watford",
+        "RBC Roosendaal",
+        "Braga",
+        "Anorthosis Famagusta",
+        "Panathinaikos",
+        "AEK Larnaca"
+      ],
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/01a5-0e6c8b1761c0-df0d357bd8f6-1000--athens-calls-for-wooter/",
+        "https://www.transfermarkt.com/nordin-wooter/profil/spieler/12090"
+      ]
+    },
+    {
+      "id": "FM-PANINI-46a2f4011ca066",
+      "name": "Sander Westerveld",
+      "previousClubs": [
+        "FC Twente",
+        "Vitesse"
+      ],
+      "addedClubs": [
+        "Liverpool",
+        "Real Sociedad",
+        "RCD Mallorca",
+        "Portsmouth",
+        "Everton",
+        "UD Almería",
+        "Sparta Rotterdam",
+        "AC Monza",
+        "Ajax Cape Town"
+      ],
+      "sources": [
+        "https://www.onsoranje.nl/nieuws/ex-internationals/4846/westerveld-verlengt-bij-monza",
+        "https://www.vi.nl/nieuws/nederlanders-in-de-premier-league-sander-westerveld"
+      ]
+    },
+    {
+      "id": "FM-PANINI-c4399aa98a132f",
+      "name": "Ronald Waterreus",
+      "previousClubs": [
+        "PSV",
+        "Roda JC",
+        "AZ"
+      ],
+      "addedClubs": [
+        "Manchester City",
+        "Rangers",
+        "New York Red Bulls"
+      ],
+      "sources": [
+        "https://www.mlssoccer.com/news/bulls-sign-dutch-keeper-waterreus",
+        "https://www.soccerbase.com/players/player.sd?player_id=12654"
+      ]
+    },
+    {
+      "id": "FM-PANINI-b2b75be65e69d2",
+      "name": "Kees van Wonderen",
+      "previousClubs": [
+        "Feyenoord",
+        "NAC Breda"
+      ],
+      "addedClubs": [
+        "NEC"
+      ],
+      "sources": [
+        "https://www.vi.nl/nieuws/kees-van-wonderen-in-technische-staf-fc-twente"
+      ]
+    },
+    {
+      "id": "LEGEND-RICKY-VAN-WOLFSWINKEL",
+      "name": "Ricky van Wolfswinkel",
+      "previousClubs": [
+        "FC Utrecht",
+        "Sporting CP",
+        "Vitesse",
+        "FC Twente"
+      ],
+      "addedClubs": [
+        "Norwich City",
+        "Saint-Étienne",
+        "Real Betis",
+        "FC Basel"
+      ],
+      "sources": [
+        "https://www.fotmob.com/players/116750/ricky-van-wolfswinkel",
+        "https://www.soccerbase.com/players/player.sd?player_id=55754"
+      ]
+    },
+    {
+      "id": "LEGEND-PARK-JI-SUNG",
+      "name": "Park Ji-sung",
+      "previousClubs": [
+        "PSV",
+        "Manchester United"
+      ],
+      "addedClubs": [
+        "Queens Park Rangers",
+        "Kyoto Sanga"
+      ],
+      "sources": [
+        "https://www.soccerbase.com/players/player.sd?player_id=20757",
+        "https://www.youtube.com/watch?v=pvH-pfAlgFs"
+      ]
+    },
+    {
+      "id": "LEGEND-JEFFERSON-FARFAN",
+      "name": "Jefferson Farfán",
+      "previousClubs": [
+        "PSV"
+      ],
+      "addedClubs": [
+        "Alianza Lima",
+        "Schalke 04",
+        "Al-Jazira",
+        "Lokomotiv Moscow"
+      ],
+      "sources": [
+        "https://www.psv.nl/media/artikel/onze-helden-jefferson-farfan"
+      ]
+    },
+    {
+      "id": "LEGEND-JARI-LITMANEN",
+      "name": "Jari Litmanen",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "Reipas Lahti",
+        "HJK Helsinki",
+        "MYPA",
+        "Barcelona",
+        "Liverpool",
+        "FC Lahti",
+        "Hansa Rostock",
+        "Malmö FF"
+      ],
+      "sources": [
+        "https://www.mff.se/nyheter/jari-litmanen-anlander-till-malmo/",
+        "https://www.fcbarcelona.com/en/football/barca-legends/players/1057423/litmanen"
+      ]
+    },
+    {
+      "id": "LEGEND-FINIDI-GEORGE",
+      "name": "Finidi George",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "Real Betis",
+        "RCD Mallorca",
+        "Ipswich Town",
+        "Sharks FC",
+        "Calabar Rovers"
+      ],
+      "sources": [
+        "https://www.11v11.com/players/finidi-george-8325/",
+        "https://www.prideofanglia.com/tmwmtt/details.php?id=1174"
+      ]
+    },
+    {
+      "id": "FM-PANINI-09366c057895d3",
+      "name": "Sunday Oliseh",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "RFC Liège",
+        "Reggiana",
+        "1. FC Köln",
+        "Juventus",
+        "Borussia Dortmund",
+        "VfL Bochum",
+        "KRC Genk"
+      ],
+      "sources": [
+        "https://www.vi.nl/pro/hoe-gaat-het-met-sunday-oliseh"
+      ]
+    },
+    {
+      "id": "LEGEND-BRIAN-LAUDRUP",
+      "name": "Brian Laudrup",
+      "previousClubs": [
+        "Rangers",
+        "Ajax"
+      ],
+      "addedClubs": [
+        "Brøndby",
+        "KFC Uerdingen",
+        "Bayern München",
+        "Fiorentina",
+        "AC Milan",
+        "Chelsea",
+        "FC Copenhagen"
+      ],
+      "sources": [
+        "https://150.scottishfa.co.uk/legends/foreign-stars/brian-laudrup/",
+        "https://snl.no/Brian_Laudrup"
+      ]
+    },
+    {
+      "id": "FM-PANINI-e70243e52669d9",
+      "name": "Kevin Hofland",
+      "previousClubs": [
+        "Fortuna Sittard"
+      ],
+      "addedClubs": [
+        "PSV",
+        "VfL Wolfsburg",
+        "Feyenoord",
+        "AEK Larnaca"
+      ],
+      "sources": [
+        "https://schatkamer.beeldengeluid.nl/persoon/111055/kevin-hofland"
+      ]
+    },
+    {
+      "id": "FM-PANINI-355b910967b65d",
+      "name": "Bryan Roy",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "Foggia",
+        "Nottingham Forest",
+        "Hertha BSC",
+        "NAC Breda"
+      ],
+      "sources": [
+        "https://www.11v11.com/players/bryan-roy-9417/",
+        "https://www.weltfussball.de/person/pe45228/bryan-roy/"
+      ]
+    },
+    {
+      "id": "FM-PANINI-01b6e762c43fee",
+      "name": "Rob Witschge",
+      "previousClubs": [
+        "Ajax",
+        "FC Utrecht",
+        "Feyenoord"
+      ],
+      "addedClubs": [
+        "Saint-Étienne",
+        "Al-Ittihad"
+      ],
+      "sources": [
+        "https://www.weltfussball.de/person/pe45230/"
+      ]
+    },
+    {
+      "id": "FM-PANINI-8404cd3ef15cde",
+      "name": "John Bosman",
+      "previousClubs": [
+        "AZ",
+        "Ajax",
+        "FC Twente",
+        "PSV"
+      ],
+      "addedClubs": [
+        "KV Mechelen",
+        "Anderlecht"
+      ],
+      "sources": [
+        "https://www.11v11.com/players/john-bosman-10568/"
+      ]
+    },
+    {
+      "id": "FM-PANINI-45989437a01bb7",
+      "name": "Peter van Vossen",
+      "previousClubs": [
+        "Ajax",
+        "Feyenoord",
+        "De Graafschap",
+        "Vitesse"
+      ],
+      "addedClubs": [
+        "KSK Beveren",
+        "Anderlecht",
+        "Istanbulspor",
+        "Rangers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peter_van_Vossen",
+        "https://www.11v11.com/players/peter-van-vossen-2604/"
+      ]
+    },
+    {
+      "id": "FM-PANINI-c141c7cc2408a4",
+      "name": "Stanley Menzo",
+      "previousClubs": [
+        "Ajax",
+        "PSV",
+        "HFC Haarlem"
+      ],
+      "addedClubs": [
+        "Lierse SK",
+        "Bordeaux"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stanley_Menzo"
+      ]
+    },
+    {
+      "id": "FM-AJAX-HIST-gerriemuhren",
+      "name": "Gerrie Mühren",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "FC Volendam",
+        "Real Betis",
+        "MVV Maastricht",
+        "Seiko",
+        "FC Dordrecht"
+      ],
+      "sources": [
+        "https://www.onsoranje.nl/nieuws/ex-internationals/53742/gerrie-m%C3%BChren-overleden",
+        "https://volendamvoetbalhistorie.nl/portretten/gerry-muhren/"
+      ]
+    },
+    {
+      "id": "LEGEND-CRISTIAN-CHIVU",
+      "name": "Cristian Chivu",
+      "previousClubs": [
+        "Ajax",
+        "Inter",
+        "AS Roma"
+      ],
+      "addedClubs": [
+        "CSM Resita",
+        "Universitatea Craiova"
+      ],
+      "sources": [
+        "https://www.inter.it/en/teams/first-team/coach/cristian-chivu",
+        "https://www.romaniansoccer.ro/players/406/"
+      ]
+    },
+    {
+      "id": "FM-SC-trabehat001",
+      "name": "Hatem Trabelsi",
+      "previousClubs": [
+        "Ajax"
+      ],
+      "addedClubs": [
+        "CS Sfaxien",
+        "Manchester City"
+      ],
+      "sources": [
+        "https://www.11v11.com/players/hatem-trabelsi-18954/"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "Patrick Kluivert",
+      "club": "AC Milan",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "club": "Barcelona",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "club": "Newcastle United",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "club": "Valencia",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "club": "PSV",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "club": "Lille OSC",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "club": "Barcelona",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "club": "Galatasaray",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "club": "Rangers",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "club": "Al-Rayyan",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "club": "Al-Shamal SC",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Erwin Koeman",
+      "club": "KV Mechelen",
+      "other": "FC Groningen",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "club": "AZ",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "club": "Al-Jazira",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "club": "Real Madrid",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "club": "AC Milan",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "club": "Schalke 04",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "club": "Inter",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "club": "Sheffield Wednesday",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "club": "Barcelona",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "club": "Bordeaux",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "club": "Blackburn Rovers",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "club": "ADO Den Haag",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "club": "Alavés",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "club": "Oita Trinita",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "club": "Barcelona",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "club": "Chelsea",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "club": "Middlesbrough",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "club": "Liverpool",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "club": "Olympique Marseille",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "club": "Sunderland",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "club": "AC Milan",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "club": "Barcelona",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "club": "Middlesbrough",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "club": "PSV",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "club": "Real Zaragoza",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "club": "Watford",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "club": "RBC Roosendaal",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "club": "Braga",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "club": "Anorthosis Famagusta",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "club": "Panathinaikos",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "club": "AEK Larnaca",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "Liverpool",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "Real Sociedad",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "RCD Mallorca",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "Portsmouth",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "Everton",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "UD Almería",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "Sparta Rotterdam",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "AC Monza",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "club": "Ajax Cape Town",
+      "other": "FC Twente",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "club": "Manchester City",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "club": "Rangers",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "club": "New York Red Bulls",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Kees van Wonderen",
+      "club": "NEC",
+      "other": "Feyenoord",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "club": "Norwich City",
+      "other": "FC Utrecht",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "club": "Saint-Étienne",
+      "other": "FC Utrecht",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "club": "Real Betis",
+      "other": "FC Utrecht",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "club": "FC Basel",
+      "other": "FC Utrecht",
+      "ok": true
+    },
+    {
+      "name": "Park Ji-sung",
+      "club": "Queens Park Rangers",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Park Ji-sung",
+      "club": "Kyoto Sanga",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "club": "Alianza Lima",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "club": "Schalke 04",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "club": "Al-Jazira",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "club": "Lokomotiv Moscow",
+      "other": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "Reipas Lahti",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "HJK Helsinki",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "MYPA",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "Barcelona",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "Liverpool",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "FC Lahti",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "Hansa Rostock",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "club": "Malmö FF",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "club": "Real Betis",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "club": "RCD Mallorca",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "club": "Ipswich Town",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "club": "Sharks FC",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "club": "Calabar Rovers",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "club": "RFC Liège",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "club": "Reggiana",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "club": "1. FC Köln",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "club": "Juventus",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "club": "Borussia Dortmund",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "club": "VfL Bochum",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "club": "KRC Genk",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "club": "Brøndby",
+      "other": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "club": "KFC Uerdingen",
+      "other": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "club": "Bayern München",
+      "other": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "club": "Fiorentina",
+      "other": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "club": "AC Milan",
+      "other": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "club": "Chelsea",
+      "other": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "club": "FC Copenhagen",
+      "other": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "club": "PSV",
+      "other": "Fortuna Sittard",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "club": "VfL Wolfsburg",
+      "other": "Fortuna Sittard",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "club": "Feyenoord",
+      "other": "Fortuna Sittard",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "club": "AEK Larnaca",
+      "other": "Fortuna Sittard",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "club": "Foggia",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "club": "Nottingham Forest",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "club": "Hertha BSC",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "club": "NAC Breda",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "club": "Saint-Étienne",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "club": "Al-Ittihad",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "club": "KV Mechelen",
+      "other": "AZ",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "club": "Anderlecht",
+      "other": "AZ",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "club": "KSK Beveren",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "club": "Anderlecht",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "club": "Istanbulspor",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "club": "Rangers",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "club": "Lierse SK",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "club": "Bordeaux",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "club": "FC Volendam",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "club": "Real Betis",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "club": "MVV Maastricht",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "club": "Seiko",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "club": "FC Dordrecht",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "club": "CSM Resita",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "club": "Universitatea Craiova",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Hatem Trabelsi",
+      "club": "CS Sfaxien",
+      "other": "Ajax",
+      "ok": true
+    },
+    {
+      "name": "Hatem Trabelsi",
+      "club": "Manchester City",
+      "other": "Ajax",
+      "ok": true
+    }
+  ],
+  "pairTests": [
+    {
+      "name": "Patrick Kluivert",
+      "row": "Ajax",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Ajax",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Ajax",
+      "column": "Newcastle United",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Ajax",
+      "column": "Valencia",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Ajax",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Ajax",
+      "column": "Lille OSC",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "AC Milan",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "AC Milan",
+      "column": "Newcastle United",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "AC Milan",
+      "column": "Valencia",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "AC Milan",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "AC Milan",
+      "column": "Lille OSC",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Barcelona",
+      "column": "Newcastle United",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Barcelona",
+      "column": "Valencia",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Barcelona",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Barcelona",
+      "column": "Lille OSC",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Newcastle United",
+      "column": "Valencia",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Newcastle United",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Newcastle United",
+      "column": "Lille OSC",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Valencia",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "Valencia",
+      "column": "Lille OSC",
+      "ok": true
+    },
+    {
+      "name": "Patrick Kluivert",
+      "row": "PSV",
+      "column": "Lille OSC",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Ajax",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Ajax",
+      "column": "Galatasaray",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Ajax",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Ajax",
+      "column": "Al-Rayyan",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Ajax",
+      "column": "Al-Shamal SC",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Barcelona",
+      "column": "Galatasaray",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Barcelona",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Barcelona",
+      "column": "Al-Rayyan",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Barcelona",
+      "column": "Al-Shamal SC",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Galatasaray",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Galatasaray",
+      "column": "Al-Rayyan",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Galatasaray",
+      "column": "Al-Shamal SC",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Rangers",
+      "column": "Al-Rayyan",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Rangers",
+      "column": "Al-Shamal SC",
+      "ok": true
+    },
+    {
+      "name": "Frank de Boer",
+      "row": "Al-Rayyan",
+      "column": "Al-Shamal SC",
+      "ok": true
+    },
+    {
+      "name": "Erwin Koeman",
+      "row": "FC Groningen",
+      "column": "KV Mechelen",
+      "ok": true
+    },
+    {
+      "name": "Erwin Koeman",
+      "row": "PSV",
+      "column": "KV Mechelen",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "row": "PSV",
+      "column": "AZ",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "row": "PSV",
+      "column": "Al-Jazira",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "row": "Barcelona",
+      "column": "AZ",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "row": "Barcelona",
+      "column": "Al-Jazira",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "row": "Vitesse",
+      "column": "AZ",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "row": "Vitesse",
+      "column": "Al-Jazira",
+      "ok": true
+    },
+    {
+      "name": "Phillip Cocu",
+      "row": "AZ",
+      "column": "Al-Jazira",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "Ajax",
+      "column": "Real Madrid",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "Ajax",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "Ajax",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "AGOVV Apeldoorn",
+      "column": "Real Madrid",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "AGOVV Apeldoorn",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "AGOVV Apeldoorn",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "De Graafschap",
+      "column": "Real Madrid",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "De Graafschap",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "De Graafschap",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "PSV",
+      "column": "Real Madrid",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "PSV",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "PSV",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "SC Heerenveen",
+      "column": "Real Madrid",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "SC Heerenveen",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "SC Heerenveen",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "Real Madrid",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "Real Madrid",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Klaas-Jan Huntelaar",
+      "row": "AC Milan",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "row": "Ajax",
+      "column": "Inter",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "row": "Ajax",
+      "column": "Sheffield Wednesday",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "row": "FC Volendam",
+      "column": "Inter",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "row": "FC Volendam",
+      "column": "Sheffield Wednesday",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "row": "PSV",
+      "column": "Inter",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "row": "PSV",
+      "column": "Sheffield Wednesday",
+      "ok": true
+    },
+    {
+      "name": "Wim Jonk",
+      "row": "Inter",
+      "column": "Sheffield Wednesday",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Ajax",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Ajax",
+      "column": "Bordeaux",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Ajax",
+      "column": "Blackburn Rovers",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Ajax",
+      "column": "ADO Den Haag",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Ajax",
+      "column": "Alavés",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Ajax",
+      "column": "Oita Trinita",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Barcelona",
+      "column": "Bordeaux",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Barcelona",
+      "column": "Blackburn Rovers",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Barcelona",
+      "column": "ADO Den Haag",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Barcelona",
+      "column": "Alavés",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Barcelona",
+      "column": "Oita Trinita",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Bordeaux",
+      "column": "Blackburn Rovers",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Bordeaux",
+      "column": "ADO Den Haag",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Bordeaux",
+      "column": "Alavés",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Bordeaux",
+      "column": "Oita Trinita",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Blackburn Rovers",
+      "column": "ADO Den Haag",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Blackburn Rovers",
+      "column": "Alavés",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Blackburn Rovers",
+      "column": "Oita Trinita",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "ADO Den Haag",
+      "column": "Alavés",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "ADO Den Haag",
+      "column": "Oita Trinita",
+      "ok": true
+    },
+    {
+      "name": "Richard Witschge",
+      "row": "Alavés",
+      "column": "Oita Trinita",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "PSV",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "PSV",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "PSV",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "PSV",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "PSV",
+      "column": "Olympique Marseille",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "PSV",
+      "column": "Sunderland",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Barcelona",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Barcelona",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Barcelona",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Barcelona",
+      "column": "Olympique Marseille",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Barcelona",
+      "column": "Sunderland",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Chelsea",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Chelsea",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Chelsea",
+      "column": "Olympique Marseille",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Chelsea",
+      "column": "Sunderland",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Middlesbrough",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Middlesbrough",
+      "column": "Olympique Marseille",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Middlesbrough",
+      "column": "Sunderland",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Liverpool",
+      "column": "Olympique Marseille",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Liverpool",
+      "column": "Sunderland",
+      "ok": true
+    },
+    {
+      "name": "Boudewijn Zenden",
+      "row": "Olympique Marseille",
+      "column": "Sunderland",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "Ajax",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "Ajax",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "Ajax",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "Ajax",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Groningen",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Groningen",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Groningen",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Groningen",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Volendam",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Volendam",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Volendam",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "FC Volendam",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "AC Milan",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "AC Milan",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "AC Milan",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "Barcelona",
+      "column": "Middlesbrough",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "Barcelona",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Michael Reiziger",
+      "row": "Middlesbrough",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Ajax",
+      "column": "Real Zaragoza",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Ajax",
+      "column": "Watford",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Ajax",
+      "column": "RBC Roosendaal",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Ajax",
+      "column": "Braga",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Ajax",
+      "column": "Anorthosis Famagusta",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Ajax",
+      "column": "Panathinaikos",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Ajax",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Real Zaragoza",
+      "column": "Watford",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Real Zaragoza",
+      "column": "RBC Roosendaal",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Real Zaragoza",
+      "column": "Braga",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Real Zaragoza",
+      "column": "Anorthosis Famagusta",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Real Zaragoza",
+      "column": "Panathinaikos",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Real Zaragoza",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Watford",
+      "column": "RBC Roosendaal",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Watford",
+      "column": "Braga",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Watford",
+      "column": "Anorthosis Famagusta",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Watford",
+      "column": "Panathinaikos",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Watford",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "RBC Roosendaal",
+      "column": "Braga",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "RBC Roosendaal",
+      "column": "Anorthosis Famagusta",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "RBC Roosendaal",
+      "column": "Panathinaikos",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "RBC Roosendaal",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Braga",
+      "column": "Anorthosis Famagusta",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Braga",
+      "column": "Panathinaikos",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Braga",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Anorthosis Famagusta",
+      "column": "Panathinaikos",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Anorthosis Famagusta",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Nordin Wooter",
+      "row": "Panathinaikos",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "Real Sociedad",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "RCD Mallorca",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "Portsmouth",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "Everton",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "UD Almería",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "FC Twente",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "Real Sociedad",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "RCD Mallorca",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "Portsmouth",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "Everton",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "UD Almería",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Vitesse",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "Real Sociedad",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "RCD Mallorca",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "Portsmouth",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "Everton",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "UD Almería",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Liverpool",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Real Sociedad",
+      "column": "RCD Mallorca",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Real Sociedad",
+      "column": "Portsmouth",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Real Sociedad",
+      "column": "Everton",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Real Sociedad",
+      "column": "UD Almería",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Real Sociedad",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Real Sociedad",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Real Sociedad",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "RCD Mallorca",
+      "column": "Portsmouth",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "RCD Mallorca",
+      "column": "Everton",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "RCD Mallorca",
+      "column": "UD Almería",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "RCD Mallorca",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "RCD Mallorca",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "RCD Mallorca",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Portsmouth",
+      "column": "Everton",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Portsmouth",
+      "column": "UD Almería",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Portsmouth",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Portsmouth",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Portsmouth",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Everton",
+      "column": "UD Almería",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Everton",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Everton",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Everton",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "UD Almería",
+      "column": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "UD Almería",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "UD Almería",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Sparta Rotterdam",
+      "column": "AC Monza",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "Sparta Rotterdam",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Sander Westerveld",
+      "row": "AC Monza",
+      "column": "Ajax Cape Town",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "PSV",
+      "column": "Manchester City",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "PSV",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "PSV",
+      "column": "New York Red Bulls",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "Roda JC",
+      "column": "Manchester City",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "Roda JC",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "Roda JC",
+      "column": "New York Red Bulls",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "AZ",
+      "column": "Manchester City",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "AZ",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "AZ",
+      "column": "New York Red Bulls",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "Manchester City",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "Manchester City",
+      "column": "New York Red Bulls",
+      "ok": true
+    },
+    {
+      "name": "Ronald Waterreus",
+      "row": "Rangers",
+      "column": "New York Red Bulls",
+      "ok": true
+    },
+    {
+      "name": "Kees van Wonderen",
+      "row": "Feyenoord",
+      "column": "NEC",
+      "ok": true
+    },
+    {
+      "name": "Kees van Wonderen",
+      "row": "NAC Breda",
+      "column": "NEC",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Utrecht",
+      "column": "Norwich City",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Utrecht",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Utrecht",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Utrecht",
+      "column": "FC Basel",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Sporting CP",
+      "column": "Norwich City",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Sporting CP",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Sporting CP",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Sporting CP",
+      "column": "FC Basel",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Vitesse",
+      "column": "Norwich City",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Vitesse",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Vitesse",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Vitesse",
+      "column": "FC Basel",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Twente",
+      "column": "Norwich City",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Twente",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Twente",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "FC Twente",
+      "column": "FC Basel",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Norwich City",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Norwich City",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Norwich City",
+      "column": "FC Basel",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Saint-Étienne",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Saint-Étienne",
+      "column": "FC Basel",
+      "ok": true
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "row": "Real Betis",
+      "column": "FC Basel",
+      "ok": true
+    },
+    {
+      "name": "Park Ji-sung",
+      "row": "PSV",
+      "column": "Queens Park Rangers",
+      "ok": true
+    },
+    {
+      "name": "Park Ji-sung",
+      "row": "PSV",
+      "column": "Kyoto Sanga",
+      "ok": true
+    },
+    {
+      "name": "Park Ji-sung",
+      "row": "Manchester United",
+      "column": "Queens Park Rangers",
+      "ok": true
+    },
+    {
+      "name": "Park Ji-sung",
+      "row": "Manchester United",
+      "column": "Kyoto Sanga",
+      "ok": true
+    },
+    {
+      "name": "Park Ji-sung",
+      "row": "Queens Park Rangers",
+      "column": "Kyoto Sanga",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "PSV",
+      "column": "Alianza Lima",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "PSV",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "PSV",
+      "column": "Al-Jazira",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "PSV",
+      "column": "Lokomotiv Moscow",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "Alianza Lima",
+      "column": "Schalke 04",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "Alianza Lima",
+      "column": "Al-Jazira",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "Alianza Lima",
+      "column": "Lokomotiv Moscow",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "Schalke 04",
+      "column": "Al-Jazira",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "Schalke 04",
+      "column": "Lokomotiv Moscow",
+      "ok": true
+    },
+    {
+      "name": "Jefferson Farfán",
+      "row": "Al-Jazira",
+      "column": "Lokomotiv Moscow",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "Reipas Lahti",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "HJK Helsinki",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "MYPA",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "FC Lahti",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "Hansa Rostock",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Ajax",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Reipas Lahti",
+      "column": "HJK Helsinki",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Reipas Lahti",
+      "column": "MYPA",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Reipas Lahti",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Reipas Lahti",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Reipas Lahti",
+      "column": "FC Lahti",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Reipas Lahti",
+      "column": "Hansa Rostock",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Reipas Lahti",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "HJK Helsinki",
+      "column": "MYPA",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "HJK Helsinki",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "HJK Helsinki",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "HJK Helsinki",
+      "column": "FC Lahti",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "HJK Helsinki",
+      "column": "Hansa Rostock",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "HJK Helsinki",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "MYPA",
+      "column": "Barcelona",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "MYPA",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "MYPA",
+      "column": "FC Lahti",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "MYPA",
+      "column": "Hansa Rostock",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "MYPA",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Barcelona",
+      "column": "Liverpool",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Barcelona",
+      "column": "FC Lahti",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Barcelona",
+      "column": "Hansa Rostock",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Barcelona",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Liverpool",
+      "column": "FC Lahti",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Liverpool",
+      "column": "Hansa Rostock",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Liverpool",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "FC Lahti",
+      "column": "Hansa Rostock",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "FC Lahti",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Jari Litmanen",
+      "row": "Hansa Rostock",
+      "column": "Malmö FF",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Ajax",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Ajax",
+      "column": "RCD Mallorca",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Ajax",
+      "column": "Ipswich Town",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Ajax",
+      "column": "Sharks FC",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Ajax",
+      "column": "Calabar Rovers",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Real Betis",
+      "column": "RCD Mallorca",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Real Betis",
+      "column": "Ipswich Town",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Real Betis",
+      "column": "Sharks FC",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Real Betis",
+      "column": "Calabar Rovers",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "RCD Mallorca",
+      "column": "Ipswich Town",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "RCD Mallorca",
+      "column": "Sharks FC",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "RCD Mallorca",
+      "column": "Calabar Rovers",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Ipswich Town",
+      "column": "Sharks FC",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Ipswich Town",
+      "column": "Calabar Rovers",
+      "ok": true
+    },
+    {
+      "name": "Finidi George",
+      "row": "Sharks FC",
+      "column": "Calabar Rovers",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Ajax",
+      "column": "RFC Liège",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Ajax",
+      "column": "Reggiana",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Ajax",
+      "column": "1. FC Köln",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Ajax",
+      "column": "Juventus",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Ajax",
+      "column": "Borussia Dortmund",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Ajax",
+      "column": "VfL Bochum",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Ajax",
+      "column": "KRC Genk",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "RFC Liège",
+      "column": "Reggiana",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "RFC Liège",
+      "column": "1. FC Köln",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "RFC Liège",
+      "column": "Juventus",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "RFC Liège",
+      "column": "Borussia Dortmund",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "RFC Liège",
+      "column": "VfL Bochum",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "RFC Liège",
+      "column": "KRC Genk",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Reggiana",
+      "column": "1. FC Köln",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Reggiana",
+      "column": "Juventus",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Reggiana",
+      "column": "Borussia Dortmund",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Reggiana",
+      "column": "VfL Bochum",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Reggiana",
+      "column": "KRC Genk",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "1. FC Köln",
+      "column": "Juventus",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "1. FC Köln",
+      "column": "Borussia Dortmund",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "1. FC Köln",
+      "column": "VfL Bochum",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "1. FC Köln",
+      "column": "KRC Genk",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Juventus",
+      "column": "Borussia Dortmund",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Juventus",
+      "column": "VfL Bochum",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Juventus",
+      "column": "KRC Genk",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Borussia Dortmund",
+      "column": "VfL Bochum",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "Borussia Dortmund",
+      "column": "KRC Genk",
+      "ok": true
+    },
+    {
+      "name": "Sunday Oliseh",
+      "row": "VfL Bochum",
+      "column": "KRC Genk",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Rangers",
+      "column": "Brøndby",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Rangers",
+      "column": "KFC Uerdingen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Rangers",
+      "column": "Bayern München",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Rangers",
+      "column": "Fiorentina",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Rangers",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Rangers",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Rangers",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Ajax",
+      "column": "Brøndby",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Ajax",
+      "column": "KFC Uerdingen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Ajax",
+      "column": "Bayern München",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Ajax",
+      "column": "Fiorentina",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Ajax",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Ajax",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Ajax",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Brøndby",
+      "column": "KFC Uerdingen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Brøndby",
+      "column": "Bayern München",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Brøndby",
+      "column": "Fiorentina",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Brøndby",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Brøndby",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Brøndby",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "KFC Uerdingen",
+      "column": "Bayern München",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "KFC Uerdingen",
+      "column": "Fiorentina",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "KFC Uerdingen",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "KFC Uerdingen",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "KFC Uerdingen",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Bayern München",
+      "column": "Fiorentina",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Bayern München",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Bayern München",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Bayern München",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Fiorentina",
+      "column": "AC Milan",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Fiorentina",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Fiorentina",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "AC Milan",
+      "column": "Chelsea",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "AC Milan",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Brian Laudrup",
+      "row": "Chelsea",
+      "column": "FC Copenhagen",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "Fortuna Sittard",
+      "column": "PSV",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "Fortuna Sittard",
+      "column": "VfL Wolfsburg",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "Fortuna Sittard",
+      "column": "Feyenoord",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "Fortuna Sittard",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "PSV",
+      "column": "VfL Wolfsburg",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "PSV",
+      "column": "Feyenoord",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "PSV",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "VfL Wolfsburg",
+      "column": "Feyenoord",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "VfL Wolfsburg",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Kevin Hofland",
+      "row": "Feyenoord",
+      "column": "AEK Larnaca",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Ajax",
+      "column": "Foggia",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Ajax",
+      "column": "Nottingham Forest",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Ajax",
+      "column": "Hertha BSC",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Ajax",
+      "column": "NAC Breda",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Foggia",
+      "column": "Nottingham Forest",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Foggia",
+      "column": "Hertha BSC",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Foggia",
+      "column": "NAC Breda",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Nottingham Forest",
+      "column": "Hertha BSC",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Nottingham Forest",
+      "column": "NAC Breda",
+      "ok": true
+    },
+    {
+      "name": "Bryan Roy",
+      "row": "Hertha BSC",
+      "column": "NAC Breda",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "row": "Ajax",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "row": "Ajax",
+      "column": "Al-Ittihad",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "row": "FC Utrecht",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "row": "FC Utrecht",
+      "column": "Al-Ittihad",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "row": "Feyenoord",
+      "column": "Saint-Étienne",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "row": "Feyenoord",
+      "column": "Al-Ittihad",
+      "ok": true
+    },
+    {
+      "name": "Rob Witschge",
+      "row": "Saint-Étienne",
+      "column": "Al-Ittihad",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "AZ",
+      "column": "KV Mechelen",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "AZ",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "Ajax",
+      "column": "KV Mechelen",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "Ajax",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "FC Twente",
+      "column": "KV Mechelen",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "FC Twente",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "PSV",
+      "column": "KV Mechelen",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "PSV",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "John Bosman",
+      "row": "KV Mechelen",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Ajax",
+      "column": "KSK Beveren",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Ajax",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Ajax",
+      "column": "Istanbulspor",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Ajax",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Feyenoord",
+      "column": "KSK Beveren",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Feyenoord",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Feyenoord",
+      "column": "Istanbulspor",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Feyenoord",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "De Graafschap",
+      "column": "KSK Beveren",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "De Graafschap",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "De Graafschap",
+      "column": "Istanbulspor",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "De Graafschap",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Vitesse",
+      "column": "KSK Beveren",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Vitesse",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Vitesse",
+      "column": "Istanbulspor",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Vitesse",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "KSK Beveren",
+      "column": "Anderlecht",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "KSK Beveren",
+      "column": "Istanbulspor",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "KSK Beveren",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Anderlecht",
+      "column": "Istanbulspor",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Anderlecht",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Peter van Vossen",
+      "row": "Istanbulspor",
+      "column": "Rangers",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "row": "Ajax",
+      "column": "Lierse SK",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "row": "Ajax",
+      "column": "Bordeaux",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "row": "PSV",
+      "column": "Lierse SK",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "row": "PSV",
+      "column": "Bordeaux",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "row": "HFC Haarlem",
+      "column": "Lierse SK",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "row": "HFC Haarlem",
+      "column": "Bordeaux",
+      "ok": true
+    },
+    {
+      "name": "Stanley Menzo",
+      "row": "Lierse SK",
+      "column": "Bordeaux",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Ajax",
+      "column": "FC Volendam",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Ajax",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Ajax",
+      "column": "MVV Maastricht",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Ajax",
+      "column": "Seiko",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Ajax",
+      "column": "FC Dordrecht",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "FC Volendam",
+      "column": "Real Betis",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "FC Volendam",
+      "column": "MVV Maastricht",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "FC Volendam",
+      "column": "Seiko",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "FC Volendam",
+      "column": "FC Dordrecht",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Real Betis",
+      "column": "MVV Maastricht",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Real Betis",
+      "column": "Seiko",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Real Betis",
+      "column": "FC Dordrecht",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "MVV Maastricht",
+      "column": "Seiko",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "MVV Maastricht",
+      "column": "FC Dordrecht",
+      "ok": true
+    },
+    {
+      "name": "Gerrie Mühren",
+      "row": "Seiko",
+      "column": "FC Dordrecht",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "row": "Ajax",
+      "column": "CSM Resita",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "row": "Ajax",
+      "column": "Universitatea Craiova",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "row": "Inter",
+      "column": "CSM Resita",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "row": "Inter",
+      "column": "Universitatea Craiova",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "row": "AS Roma",
+      "column": "CSM Resita",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "row": "AS Roma",
+      "column": "Universitatea Craiova",
+      "ok": true
+    },
+    {
+      "name": "Cristian Chivu",
+      "row": "CSM Resita",
+      "column": "Universitatea Craiova",
+      "ok": true
+    },
+    {
+      "name": "Hatem Trabelsi",
+      "row": "Ajax",
+      "column": "CS Sfaxien",
+      "ok": true
+    },
+    {
+      "name": "Hatem Trabelsi",
+      "row": "Ajax",
+      "column": "Manchester City",
+      "ok": true
+    },
+    {
+      "name": "Hatem Trabelsi",
+      "row": "CS Sfaxien",
+      "column": "Manchester City",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "Eerste gerichte ronde bij bekende bestaande spelers; geen volledige wereldwijde carrièrecontrole.",
+    "Geen trainersclubs of uitsluitend jeugdclubs toegevoegd. Fulham bij Litmanen niet toegevoegd zonder bewezen wedstrijdoptreden.",
+    "De bestaande globale clubnaamvarianten en competitiekoppelingen niet veranderd; sommige parallelle schrijfwijzen blijven aanwezig.",
+    "Bestaande mogelijke naamgenootvervuiling bij onder anderen Alex, Ronaldo, Rivaldo, Maxwell en Luis Suárez gesignaleerd; niet gewijzigd in deze ronde.",
+    "Technische antwoordtests bewijzen geen historische juistheid. Live browser niet getest."
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-29",
+  "status": "Eerste deelronde; geen volledige clubinventaris of complete spelerslijsten",
+  "baseCommit": "01283a0bfaf6f44e4fe6601da6d61716a30e274c",
+  "backupBranch": "backup-voor-verdwenen-profclubs-2026-12-29",
+  "columns": [
+    "club",
+    "bekekenSpelerClubCombinaties",
+    "nieuweUniekeSpelersToegewezenAanEersteClub",
+    "extraClubkoppelingen",
+    "bestaandeClubkoppelingenMetSeniorBewijs",
+    "reedsAanwezig",
+    "uitgesteld"
+  ],
+  "clubs": [
+    [
+      "HFC Haarlem",
+      155,
+      96,
+      15,
+      34,
+      0,
+      10
+    ],
+    [
+      "RBC Roosendaal",
+      23,
+      16,
+      3,
+      3,
+      1,
+      0
+    ],
+    [
+      "SC Veendam",
+      36,
+      22,
+      2,
+      9,
+      0,
+      3
+    ],
+    [
+      "AGOVV Apeldoorn",
+      7,
+      3,
+      0,
+      3,
+      1,
+      0
+    ],
+    [
+      "FC Wageningen",
+      30,
+      21,
+      4,
+      4,
+      0,
+      1
+    ],
+    [
+      "DWS",
+      20,
+      11,
+      7,
+      0,
+      1,
+      1
+    ],
+    [
+      "DOS",
+      11,
+      8,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      "Elinkwijk",
+      4,
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      "GVAV",
+      25,
+      22,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      "SC Enschede",
+      22,
+      17,
+      2,
+      0,
+      0,
+      3
+    ],
+    [
+      "Fortuna '54",
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Rapid JC",
+      6,
+      5,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "FC Amsterdam",
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "HVC",
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "De Valk",
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "Blauw-Wit",
+      25,
+      17,
+      5,
+      0,
+      0,
+      3
+    ],
+    [
+      "De Volewijckers",
+      10,
+      9,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "Velox",
+      14,
+      8,
+      5,
+      0,
+      0,
+      1
+    ],
+    [
+      "SVV",
+      13,
+      12,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "Xerxes",
+      8,
+      6,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      "Xerxes/DHC",
+      3,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      "SHS",
+      16,
+      11,
+      2,
+      0,
+      0,
+      3
+    ],
+    [
+      "Holland Sport",
+      8,
+      4,
+      2,
+      0,
+      0,
+      2
+    ]
+  ],
+  "totals": [
+    442,
+    295,
+    63,
+    54,
+    3,
+    27
+  ],
+  "tests": {
+    "before": 97404,
+    "after": 97699,
+    "auditPassed": 155,
+    "auditFailed": 0,
+    "clubAnswerTestsPassed": 415,
+    "clubAnswerTestsFailed": 0,
+    "changedClubAnswerTestsPassed": 412,
+    "ambiguousExistingBefore": 81,
+    "ambiguousExistingAfter": 81
+  },
+  "pending": {
+    "HFC Haarlem": [
+      "Wim de Jong",
+      "Gerrie te Winkel",
+      "Paul de Jong",
+      "Tatsuya Mochizuki",
+      "Jan Royé",
+      "Rob Collewijn",
+      "Frans Jansen",
+      "Ricky Talan",
+      "Edwin Bakker",
+      "Patrick de Jong"
+    ],
+    "SC Veendam": [
+      "Bert Wierenga",
+      "André Brouwer",
+      "Jan Bont"
+    ],
+    "FC Wageningen": [
+      "Cees van den Berg"
+    ],
+    "DWS": [
+      "Joop de Jong"
+    ],
+    "SC Enschede": [
+      "Hennie Moddejonge",
+      "Gerrit Moddejonge",
+      "Hennie Nieuwenhuis"
+    ],
+    "Blauw-Wit": [
+      "Jan Royé",
+      "Andries Mul",
+      "Dries Mul"
+    ],
+    "Velox": [
+      "Cees Sluijk"
+    ],
+    "SHS": [
+      "Henk de Visser",
+      "Ger Hup",
+      "Wim Anderiesen"
+    ],
+    "Holland Sport": [
+      "Branimir Vratnjan",
+      "Valjko Aleksic"
+    ]
+  },
+  "potentialNameMatches": {
+    "Tatsuya Mochizuki": "Tatsua Mochizuki; Telstar",
+    "Rob Collewijn": "Ron Collewijn; HFC Haarlem",
+    "Ricky Talan": "Rick Talan; HFC Haarlem/Vitesse",
+    "Frans Jansen": "Telstar",
+    "Edwin Bakker": "FC Groningen",
+    "Cees van den Berg": "FC Utrecht"
+  },
+  "remainingInventory": [
+    "DFC",
+    "EDO",
+    "Be Quick 1887",
+    "Enschedese Boys",
+    "Sittardia",
+    "Roda Sport",
+    "Limburgia",
+    "NOAD",
+    "LONGA",
+    "Wilhelmina",
+    "BVV",
+    "Helmondia '55",
+    "BVC Amsterdam",
+    "Alkmaar '54",
+    "Baronie",
+    "DOSKO",
+    "Brabantia",
+    "DHC",
+    "EBOH",
+    "Emma",
+    "'t Gooi",
+    "SC Gooiland",
+    "HVV Helmond",
+    "Hermes DVS",
+    "FC Hilversum",
+    "SC Amersfoort",
+    "KFC",
+    "Leeuwarden",
+    "Oldenzaal",
+    "ONA",
+    "Oosterparkers",
+    "RCH",
+    "Rheden",
+    "Rigtersbleek",
+    "Stormvogels",
+    "Tubantia",
+    "UVS",
+    "Velocitas",
+    "VSV",
+    "Zeist",
+    "ZFC",
+    "Zwartemeer",
+    "Zwolsche Boys",
+    "VC Vlissingen/VCV Zeeland"
+  ],
+  "limitations": [
+    "Bronnen per speler staan in career_corrections. De bronlijsten betreffen soms selecties of elftalfoto's, geen bewijs van ieder individueel competitieduel.",
+    "Niet alle seizoenen, loopbanen of clubidentiteiten zijn onderzocht.",
+    "De bestaande spelregel leidt competities af uit clubkoppelingen, niet uit individuele seizoenen.",
+    "De 27 uitgestelde combinaties vragen aanvullende bron- of identiteitscontrole."
+  ]
+}

@@ -17869,7 +17869,8 @@
       "name": "Chris Feijt",
       "clubs": [
         "Feyenoord",
-        "Willem II"
+        "Willem II",
+        "DFC"
       ],
       "firstTeamClubs": [
         "Feyenoord",
@@ -17877,9 +17878,11 @@
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=42&persid=26131",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=26131"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=26131",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "aliases": []
     },
     {
       "id": "VS26100",
@@ -17988,17 +17991,21 @@
       "name": "Jo Walhout",
       "clubs": [
         "Feyenoord",
-        "Willem II"
+        "Willem II",
+        "NOAD"
       ],
       "firstTeamClubs": [
         "Feyenoord",
-        "Willem II"
+        "Willem II",
+        "NOAD"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=42&persid=2742",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=2742"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=2742",
+        "https://historiebetaaldvoetbal.nl/noad/"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "aliases": []
     },
     {
       "id": "VS536",
@@ -31608,15 +31615,19 @@
       "id": "FM-SC-burg0jan001",
       "name": "Jan Burg",
       "clubs": [
-        "FC Den Bosch"
+        "FC Den Bosch",
+        "Wilhelmina"
       ],
       "firstTeamClubs": [
-        "FC Den Bosch"
+        "FC Den Bosch",
+        "Wilhelmina"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-2000"
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-2000",
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "aliases": []
     },
     {
       "id": "FM-SC-veenhjan001",
@@ -83189,17 +83200,20 @@
       "name": "Jan Renders",
       "aliases": [],
       "clubs": [
-        "PSV"
+        "PSV",
+        "Helmondia '55"
       ],
       "firstTeamClubs": [
-        "PSV"
+        "PSV",
+        "Helmondia '55"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.voetbalarchieven.nl/clubs/PSV/",
       "sources": [
-        "https://www.voetbalarchieven.nl/clubs/PSV/"
+        "https://www.voetbalarchieven.nl/clubs/PSV/",
+        "https://historiebetaaldvoetbal.nl/helmondia55/"
       ]
     },
     {
@@ -89924,17 +89938,20 @@
       "name": "Jan van Roessel",
       "aliases": [],
       "clubs": [
-        "Willem II"
+        "Willem II",
+        "BVV"
       ],
       "firstTeamClubs": [
-        "Willem II"
+        "Willem II",
+        "BVV"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.tilbo.com/41814-2/",
       "sources": [
-        "https://www.tilbo.com/41814-2/"
+        "https://www.tilbo.com/41814-2/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957"
       ]
     },
     {
@@ -90032,17 +90049,20 @@
       "name": "Ad Smolders",
       "aliases": [],
       "clubs": [
-        "Willem II"
+        "Willem II",
+        "LONGA"
       ],
       "firstTeamClubs": [
-        "Willem II"
+        "Willem II",
+        "LONGA"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.tilbo.com/41814-2/",
       "sources": [
-        "https://www.tilbo.com/41814-2/"
+        "https://www.tilbo.com/41814-2/",
+        "https://wiki.dnlweijers.nl/content/wikipedia_nl_all_maxi_2026-01/Ad_Smolders"
       ]
     },
     {
@@ -90160,17 +90180,20 @@
       "name": "Cor Stolzenbach",
       "aliases": [],
       "clubs": [
-        "Willem II"
+        "Willem II",
+        "Wilhelmina"
       ],
       "firstTeamClubs": [
-        "Willem II"
+        "Willem II",
+        "Wilhelmina"
       ],
       "internationalTeams": [],
       "awards": [],
       "competitions": [],
       "source": "https://www.tilbo.com/41814-2/",
       "sources": [
-        "https://www.tilbo.com/41814-2/"
+        "https://www.tilbo.com/41814-2/",
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
       ]
     },
     {
@@ -93931,11 +93954,13 @@
       "aliases": [],
       "clubs": [
         "SC Heerenveen",
-        "SC Enschede"
+        "SC Enschede",
+        "Enschedese Boys"
       ],
       "firstTeamClubs": [
         "SC Heerenveen",
-        "SC Enschede"
+        "SC Enschede",
+        "Enschedese Boys"
       ],
       "internationalTeams": [],
       "awards": [],
@@ -93943,7 +93968,8 @@
       "source": "https://www.feanfan.nl/de-helden-van-sc-heerenveen/",
       "sources": [
         "https://www.feanfan.nl/de-helden-van-sc-heerenveen/",
-        "https://historiebetaaldvoetbal.nl/enschede/"
+        "https://historiebetaaldvoetbal.nl/enschede/",
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
       ]
     },
     {
@@ -97066,14 +97092,18 @@
       "id": "FM-HIST-NL-heinzvroomen",
       "name": "Heinz Vroomen",
       "clubs": [
-        "Rapid JC"
+        "Rapid JC",
+        "Limburgia"
       ],
       "firstTeamClubs": [
-        "Rapid JC"
+        "Rapid JC",
+        "Limburgia"
       ],
       "sources": [
-        "https://www.voetbalstats.nl/allespereclub.php?clubid=84"
-      ]
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=84",
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ],
+      "aliases": []
     },
     {
       "id": "FM-HIST-NL-zefmommertz",
@@ -97092,14 +97122,18 @@
       "id": "FM-HIST-NL-sjrajacobs",
       "name": "Sjra Jacobs",
       "clubs": [
-        "Rapid JC"
+        "Rapid JC",
+        "Limburgia"
       ],
       "firstTeamClubs": [
-        "Rapid JC"
+        "Rapid JC",
+        "Limburgia"
       ],
       "sources": [
-        "https://www.voetbalstats.nl/listclubcluberetot.php?clubid1=84&clubid2=2714&sortid=3"
-      ]
+        "https://www.voetbalstats.nl/listclubcluberetot.php?clubid1=84&clubid2=2714&sortid=3",
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ],
+      "aliases": []
     },
     {
       "id": "FM-HIST-NL-noudvanmelis",
@@ -97118,14 +97152,18 @@
       "id": "FM-HIST-NL-johanadang",
       "name": "Johan Adang",
       "clubs": [
-        "Rapid JC"
+        "Rapid JC",
+        "Sittardia"
       ],
       "firstTeamClubs": [
-        "Rapid JC"
+        "Rapid JC",
+        "Sittardia"
       ],
       "sources": [
-        "https://www.voetbalstats.nl/listclubcluberetot.php?clubid1=84&clubid2=2714&sortid=3"
-      ]
+        "https://www.voetbalstats.nl/listclubcluberetot.php?clubid1=84&clubid2=2714&sortid=3",
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ],
+      "aliases": []
     },
     {
       "id": "FM-HIST-NL-woutheinen",
@@ -98348,6 +98386,2654 @@
         "https://www.weltfussball.de/person/pe369828/veljko-aleksic/",
         "https://fss.rs/en/in-memoriam-veljko-aleksic/",
         "https://meridiansport.rs/fudbal/veljko-aleksic-in-memoriam-crvena-zvezda/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leodevisser",
+      "name": "Leo de Visser",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-henkdeblok",
+      "name": "Henk de Blok",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-abvanthoff",
+      "name": "Ab van 't Hoff",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietpunt",
+      "name": "Piet Punt",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jacquesvalk",
+      "name": "Jacques Valk",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-ceesvandenbosch",
+      "name": "Cees van den Bosch",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietvrauwdeunt",
+      "name": "Piet Vrauwdeunt",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-cockluyten",
+      "name": "Cock Luyten",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janvansluysdam",
+      "name": "Jan van Sluysdam",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-chrisbouman",
+      "name": "Chris Bouman",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimdekreek",
+      "name": "Wim de Kreek",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-rinusbennaars",
+      "name": "Rinus Bennaars",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-freekbellaard",
+      "name": "Freek Bellaard",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-heinvangastel",
+      "name": "Hein van Gastel",
+      "clubs": [
+        "DFC",
+        "NOAD"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janklijnjan",
+      "name": "Jan Klijnjan",
+      "clubs": [
+        "DFC",
+        "Sparta Rotterdam",
+        "FC Sochaux"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam",
+        "FC Sochaux",
+        "DFC"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://historiebetaaldvoetbal.nl/dfc/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-johntenoever",
+      "name": "John ten Oever",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-nicovansliedregt",
+      "name": "Nico van Sliedregt",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jovansovric",
+      "name": "Jovan Sovric",
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-theonijssen",
+      "name": "Theo Nijssen",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-ferryhasert",
+      "name": "Ferry Hasert",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-reintlaan",
+      "name": "Reint Laan",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-ferrykock",
+      "name": "Ferry Kock",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-theoblum",
+      "name": "Theo Blüm",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [
+        "Theo Blum"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fritsvanderputten",
+      "name": "Frits van der Putten",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-robbosdijk",
+      "name": "Rob Bosdijk",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvanpolanen",
+      "name": "Wim van Polanen",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-tonbreeuwer",
+      "name": "Ton Breeuwer",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [
+        "Tonnie Breeuwer"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-tonamama",
+      "name": "Ton Amama",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leovanderlubbe",
+      "name": "Leo van der Lubbe",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leokops",
+      "name": "Leo Kops",
+      "clubs": [
+        "EDO"
+      ],
+      "firstTeamClubs": [
+        "EDO"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/edo/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-simonzoetebier",
+      "name": "Simon Zoetebier",
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/be-quick/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janbolhuis",
+      "name": "Jan Bolhuis",
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/be-quick/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-roboosterhuis",
+      "name": "Rob Oosterhuis",
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/be-quick/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fremensinga",
+      "name": "Fré Mensinga",
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/be-quick/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-dickroelfsema",
+      "name": "Dick Roelfsema",
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/be-quick/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-abhansems",
+      "name": "Ab Hansems",
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/be-quick/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-marinustenthije",
+      "name": "Marinus ten Thije",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerritnijsink",
+      "name": "Gerrit Nijsink",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-henklensink",
+      "name": "Henk Lensink",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-bennievanstuivenberg",
+      "name": "Bennie van Stuivenberg",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [
+        "Bennie Stuivenberg"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-koenweijdijk",
+      "name": "Koen Weijdijk",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietengelen",
+      "name": "Piet Engelen",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-hermanterhorst",
+      "name": "Herman ter Horst",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [
+        "Herman Terhorst"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-rolfweisfeld",
+      "name": "Rolf Weisfeld",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-thiemebijl",
+      "name": "Thieme Bijl",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [
+        "Tiemen Bijl"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-williekornet",
+      "name": "Willie Kornet",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-egberttermors",
+      "name": "Egbert ter Mors",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fritshilgerink",
+      "name": "Frits Hilgerink",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-bennievanraalte",
+      "name": "Bennie van Raalte",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimrijkeboer",
+      "name": "Wim Rijkeboer",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-johanlangkamp",
+      "name": "Johan Langkamp",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-mladenroganovic",
+      "name": "Mladen Roganovic",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerardveldhuis",
+      "name": "Gerard Veldhuis",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-henkdeheus",
+      "name": "Henk de Heus",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-hansroordink",
+      "name": "Hans Roordink",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-henkleusink",
+      "name": "Henk Leusink",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [
+        "Henk Leussink"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-nedbulatovic",
+      "name": "Ned Bulatović",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [
+        "Ned Bulatovic"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerardwusteveld",
+      "name": "Gerard Wusteveld",
+      "clubs": [
+        "Enschedese Boys"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-dariusdhlomo",
+      "name": "Darius Dhlomo",
+      "clubs": [
+        "Enschedese Boys",
+        "Heracles Almelo",
+        "Vitesse",
+        "Tubantia"
+      ],
+      "firstTeamClubs": [
+        "Enschedese Boys",
+        "Heracles Almelo",
+        "Vitesse",
+        "Tubantia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/enschedese-boys/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-joplum",
+      "name": "Jo Plum",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fransguns",
+      "name": "Frans Guns",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-zefbrull",
+      "name": "Zef Brüll",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-louisdullens",
+      "name": "Louis Dullens",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerardgruisen",
+      "name": "Gerard Gruisen",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietquix",
+      "name": "Piet Quix",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janwolfs",
+      "name": "Jan Wolfs",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-harrybrull",
+      "name": "Harry Brüll",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-nicomares",
+      "name": "Nico Mares",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietvogels",
+      "name": "Piet Vogels",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-srancebinac",
+      "name": "Srđan Čebinac",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-joepbeckers",
+      "name": "Joep Beckers",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pierrekusters",
+      "name": "Pierre Kusters",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-willydullens",
+      "name": "Willy Dullens",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jopeersman",
+      "name": "Jo Peersman",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leowesolek",
+      "name": "Leo Wesolek",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-tieswilms",
+      "name": "Ties Wilms",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerardbuhler",
+      "name": "Gerard Bühler",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-advanderweij",
+      "name": "Ad van der Weij",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-ivanpopovic",
+      "name": "Ivan Popović",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jogeyselaars",
+      "name": "Jo Geyselaars",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pauleype",
+      "name": "Paul Eype",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-marivandongen",
+      "name": "Mari van Dongen",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-willyreitgal",
+      "name": "Willy Reitgaßl",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-theohansen",
+      "name": "Theo Hansen",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-franskorver",
+      "name": "Frans Körver",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leonsegers",
+      "name": "Leon Segers",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leocrutzen",
+      "name": "Leo Crutzen",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/opstelere.php?match=14-02-1965-eredivisie-sittardia-dos"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jannotermans",
+      "name": "Jan Notermans",
+      "clubs": [
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Sittardia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/opstelere.php?match=14-02-1965-eredivisie-sittardia-dos"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-michelesser",
+      "name": "Michel Esser",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-toonederveen",
+      "name": "Toon Ederveen",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-bobjongen",
+      "name": "Bob Jongen",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-josjongen",
+      "name": "Jos Jongen",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-richardkikken",
+      "name": "Richard Kikken",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wielwefels",
+      "name": "Wiel Wefels",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-paulnelissen",
+      "name": "Paul Nelissen",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-ernstpauwels",
+      "name": "Ernst Pauwels",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-hensfischer",
+      "name": "Hens Fischer",
+      "clubs": [
+        "Roda Sport",
+        "Roda JC"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport",
+        "Roda JC"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/roda-sport/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietcreusen",
+      "name": "Piet Creusen",
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/roda-sport/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-mathieuspanjer",
+      "name": "Mathieu Spanjer",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-chrisbroeders",
+      "name": "Chris Broeders",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pierrehofman",
+      "name": "Pierre Hofman",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-paulewe",
+      "name": "Paul Ewe",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-joophellemons",
+      "name": "Joop Hellemons",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janhoogen",
+      "name": "Jan Hoogen",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-peterstephan",
+      "name": "Peter Stephan",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leobeerendonk",
+      "name": "Leo Beerendonk",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-hendrikmoonen",
+      "name": "Hendrik Moonen",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimgiepmans",
+      "name": "Wim Giepmans",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-franskerens",
+      "name": "Frans Kerens",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-harmposthuma",
+      "name": "Harm Posthuma",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gielstevelmans",
+      "name": "Giel Stevelmans",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fransstalman",
+      "name": "Frans Stalman",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jacqueswings",
+      "name": "Jacques Wings",
+      "clubs": [
+        "Limburgia"
+      ],
+      "firstTeamClubs": [
+        "Limburgia"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/limburgia/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-hermandamen",
+      "name": "Herman Damen",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-tinivanosch",
+      "name": "Tini van Osch",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fransengel",
+      "name": "Frans Engel",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fritsschuurkes",
+      "name": "Frits Schuurkes",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-ruuddechene",
+      "name": "Ruud de Chêne",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-bartjanssen",
+      "name": "Bart Janssen",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-johnnyvandervelde",
+      "name": "Johnny van der Velde",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-dirklammers",
+      "name": "Dirk Lammers",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietdankers",
+      "name": "Piet Dankers",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerritwilborts",
+      "name": "Gerrit Wilborts",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-theodewilde",
+      "name": "Theo de Wilde",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietebbing",
+      "name": "Piet Ebbing",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-abkentie",
+      "name": "Ab Kentie",
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fritslouer",
+      "name": "Frits Louer",
+      "clubs": [
+        "NOAD",
+        "Willem II"
+      ],
+      "firstTeamClubs": [
+        "NOAD",
+        "Willem II"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/noad/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leosnijders",
+      "name": "Leo Snijders",
+      "clubs": [
+        "LONGA"
+      ],
+      "firstTeamClubs": [
+        "LONGA"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://floddergatsblog.wordpress.com/2018/08/17/de-minuut-stilte-voor-leo-snijders/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvandiessen",
+      "name": "Wim van Diessen",
+      "clubs": [
+        "LONGA"
+      ],
+      "firstTeamClubs": [],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/longa/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-carelakemann",
+      "name": "Carel Akemann",
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jokonings",
+      "name": "Jo Konings",
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fransburg",
+      "name": "Frans Burg",
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-enricovanrooy",
+      "name": "Enrico van Rooy",
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jacquesvanstippent",
+      "name": "Jacques van Stippent",
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janvandinther",
+      "name": "Jan van Dinther",
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fransbecks",
+      "name": "Frans Becks",
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gaborkeresztes",
+      "name": "Gábor Keresztes",
+      "clubs": [
+        "Wilhelmina",
+        "Willem II"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina",
+        "Willem II"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.rkvvwilhelmina.nl/oud-speler-gabor-keresztes-overleden/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-maxvanbeurden",
+      "name": "Max van Beurden",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimheijmans",
+      "name": "Wim Heijmans",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-neeskerssens",
+      "name": "Nees Kerssens",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-pietvanoverbeek",
+      "name": "Piet van Overbeek",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvanhintum",
+      "name": "Wim van Hintum",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-marivanbergen",
+      "name": "Mari van Bergen",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-daannetten",
+      "name": "Daan Netten",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-henkquaadvliet",
+      "name": "Henk Quaadvliet",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimnijholt",
+      "name": "Wim Nijholt",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-bartvanengelen",
+      "name": "Bart van Engelen",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-mariusvandendungen",
+      "name": "Marius van den Dungen",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-dickvanoord",
+      "name": "Dick van Oord",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-drevugts",
+      "name": "Dré Vugts",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-joepvandeburgt",
+      "name": "Joep van de Burgt",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-thijsburgerhof",
+      "name": "Thijs Burgerhof",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-tooncoort",
+      "name": "Toon Coort",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-dorusbertens",
+      "name": "Dorus Bertens",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-dresaris",
+      "name": "Dré Saris",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-josberkelmans",
+      "name": "Jos Berkelmans",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-corneliusjohnson",
+      "name": "Cornelius Johnson",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-reneletterboom",
+      "name": "René Letterboom",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-tonwestbroek",
+      "name": "Ton Westbroek",
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-tinyvanderputten",
+      "name": "Tiny van der Putten",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/helmondia55/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-henkdaelmans",
+      "name": "Henk Daelmans",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/helmondia55/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-georgevoorjans",
+      "name": "George Voorjans",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/helmondia55/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-lambertkreekels",
+      "name": "Lambert Kreekels",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/helmondia55/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerryvanberlo",
+      "name": "Gerry van Berlo",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/helmondia55/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-andreroosenburg",
+      "name": "André Roosenburg",
+      "clubs": [
+        "Helmondia '55",
+        "ADO Den Haag",
+        "Fiorentina"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55",
+        "ADO Den Haag",
+        "Fiorentina"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/helmondia55/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvandeberk",
+      "name": "Wim van de Berk",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://kreekels.jouwweb.nl/helmondia-55-1e-elftal-1962-1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-corclynck",
+      "name": "Cor Clynck",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://kreekels.jouwweb.nl/helmondia-55-1e-elftal-1962-1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvanduijnhoven",
+      "name": "Wim van Duijnhoven",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://kreekels.jouwweb.nl/helmondia-55-1e-elftal-1962-1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-adfrie",
+      "name": "Ad Frie",
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://kreekels.jouwweb.nl/helmondia-55-1e-elftal-1962-1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-jandejong",
+      "name": "Jan de Jong",
+      "aliases": [],
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerardbouwer",
+      "name": "Gerard Bouwer",
+      "aliases": [],
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-adbakker",
+      "name": "Ad Bakker",
+      "aliases": [],
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-peterdrijver",
+      "name": "Peter Drijver",
+      "aliases": [],
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janvanderdussen",
+      "name": "Jan van der Dussen",
+      "aliases": [],
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-hansdevos",
+      "name": "Hans de Vos",
+      "aliases": [],
+      "clubs": [
+        "DFC"
+      ],
+      "firstTeamClubs": [
+        "DFC"
+      ],
+      "sources": [
+        "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvandalsum",
+      "name": "Wim van Dalsum",
+      "aliases": [
+        "Wim van Dalsem"
+      ],
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "sources": [
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/",
+        "https://www.weltfussball.de/teams/te213/alle-spieler/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janosbedl",
+      "name": "János Bédl",
+      "aliases": [],
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "sources": [
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-johandewolf",
+      "name": "Johan de Wolf",
+      "aliases": [],
+      "clubs": [
+        "Be Quick 1887"
+      ],
+      "firstTeamClubs": [
+        "Be Quick 1887"
+      ],
+      "sources": [
+        "https://www.bequick1887.nl/1/1547/in-memoriam-jan-johann-caspar-doorn/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janmeijer",
+      "name": "Jan Meijer",
+      "aliases": [],
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=76&persid=26086"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-fransderooij",
+      "name": "Frans de Rooij",
+      "aliases": [],
+      "clubs": [
+        "NOAD"
+      ],
+      "firstTeamClubs": [
+        "NOAD"
+      ],
+      "sources": [
+        "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janremmers",
+      "name": "Jan Remmers",
+      "aliases": [],
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "sources": [
+        "https://www.omroepbrabant.nl/nieuws/1306847/voormalig-fc-den-bosch-trainer-jan-remmers-overleden",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-keeskrijghsenior",
+      "name": "Kees Krijgh senior",
+      "aliases": [
+        "Kees Krijgh sr."
+      ],
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "sources": [
+        "https://www.bossche-encyclopedie.nl/Personen/krijgh%2C%20kees.htm",
+        "https://en.wikipedia.org/wiki/Kees_Krijgh_Sr."
+      ],
+      "verifiedSeparateIdentity": true,
+      "identityKey": "FM-HIST-NL-R2-keeskrijghsenior"
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvandergaag",
+      "name": "Wim van der Gaag",
+      "aliases": [],
+      "clubs": [
+        "BVV"
+      ],
+      "firstTeamClubs": [
+        "BVV"
+      ],
+      "sources": [
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957",
+        "https://en.wikipedia.org/wiki/Wim_van_der_Gaag"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-leovanderlinden",
+      "name": "Leo van der Linden",
+      "aliases": [
+        "Leo van de Linden"
+      ],
+      "clubs": [
+        "Helmondia '55",
+        "Sittardia"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55",
+        "Sittardia"
+      ],
+      "sources": [
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+        "https://historiebetaaldvoetbal.nl/helmondia55/",
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerardvandekerkhof",
+      "name": "Gerard van de Kerkhof",
+      "aliases": [
+        "Gerard van der Kerkhof"
+      ],
+      "clubs": [
+        "Helmondia '55"
+      ],
+      "firstTeamClubs": [
+        "Helmondia '55"
+      ],
+      "sources": [
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+        "https://www.voetbalarchieven.nl/competitie/tweede-divisie-a-1964-1965/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-janboor",
+      "name": "Jan Boor",
+      "aliases": [],
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-wimvandenheuvel",
+      "name": "Wim van den Heuvel",
+      "aliases": [],
+      "clubs": [
+        "Wilhelmina"
+      ],
+      "firstTeamClubs": [
+        "Wilhelmina"
+      ],
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/wilhelmina/"
+      ]
+    },
+    {
+      "id": "FM-HIST-NL-R2-gerardrumpen",
+      "name": "Gerard Rumpen",
+      "aliases": [],
+      "clubs": [
+        "Roda Sport"
+      ],
+      "firstTeamClubs": [
+        "Roda Sport"
+      ],
+      "sources": [
+        "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
       ]
     }
   ],

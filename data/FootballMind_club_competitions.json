@@ -246,7 +246,20 @@
     "svv schiedam": "SVV",
     "scheveningen holland sport": "SHS",
     "scheveningen-holland sport": "SHS",
-    "gvav rapiditas": "GVAV"
+    "gvav rapiditas": "GVAV",
+    "dfc dordrecht": "DFC",
+    "hfc edo": "EDO",
+    "h.f.c. edo": "EDO",
+    "be quick groningen": "Be Quick 1887",
+    "enschedesche boys": "Enschedese Boys",
+    "rksv sittardia": "Sittardia",
+    "sv limburgia": "Limburgia",
+    "tsv noad": "NOAD",
+    "noad tilburg": "NOAD",
+    "tsv longa": "LONGA",
+    "rkvv wilhelmina": "Wilhelmina",
+    "helmondia ’55": "Helmondia '55",
+    "helmondia'55": "Helmondia '55"
   },
   "clubCompetitions": {
     "Ajax": [
@@ -717,6 +730,53 @@
     "Holland Sport": [
       "Eredivisie",
       "Eerste Divisie"
+    ],
+    "DFC": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "EDO": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Be Quick 1887": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Enschedese Boys": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Sittardia": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "Roda Sport": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Limburgia": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "NOAD": [
+      "Eredivisie",
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "LONGA": [
+      "Tweede Divisie"
+    ],
+    "Wilhelmina": [
+      "Tweede Divisie"
+    ],
+    "BVV": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "Helmondia '55": [
+      "Eerste Divisie",
+      "Tweede Divisie"
     ]
   },
   "playerAwards": {

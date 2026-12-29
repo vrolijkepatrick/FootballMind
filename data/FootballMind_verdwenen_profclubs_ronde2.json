@@ -1,0 +1,2359 @@
+{
+  "date": "2026-12-29",
+  "baseCommit": "6a9f00b6cf0a4bd653ba513dbe1c77d95c7f7e72",
+  "status": "Deelronde 2; alle twaalf clubs behandeld, niet alle seizoenen volledig.",
+  "summary": {
+    "oldCount": 97717,
+    "newCount": 97905,
+    "baseAudit": [
+      155,
+      0
+    ],
+    "audit": [
+      155,
+      0
+    ],
+    "oldAmb": 81,
+    "newAmb": 81,
+    "touched": 199,
+    "tests": 214,
+    "passed": 214,
+    "aliasTests": 11,
+    "aliasPassed": 11,
+    "stat": {
+      "DFC": {
+        "checked": 27,
+        "new": 24,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 2
+      },
+      "EDO": {
+        "checked": 13,
+        "new": 12,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 1
+      },
+      "Be Quick 1887": {
+        "checked": 11,
+        "new": 9,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 2
+      },
+      "Enschedese Boys": {
+        "checked": 25,
+        "new": 23,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 1
+      },
+      "Sittardia": {
+        "checked": 31,
+        "new": 29,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 0
+      },
+      "Roda Sport": {
+        "checked": 12,
+        "new": 11,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 1
+      },
+      "Limburgia": {
+        "checked": 19,
+        "new": 15,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 2
+      },
+      "NOAD": {
+        "checked": 18,
+        "new": 16,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 0
+      },
+      "LONGA": {
+        "checked": 3,
+        "new": 2,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 0
+      },
+      "Wilhelmina": {
+        "checked": 17,
+        "new": 10,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 5
+      },
+      "BVV": {
+        "checked": 26,
+        "new": 25,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 0
+      },
+      "Helmondia '55": {
+        "checked": 14,
+        "new": 12,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 1
+      }
+    },
+    "pending": [
+      {
+        "club": "EDO",
+        "name": "Teun van den Berg",
+        "reason": "variant Teun van der Berg"
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Bas Paauwe",
+        "reason": "rol speler/trainer"
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Klep Kuipers",
+        "reason": "volledige naam"
+      },
+      {
+        "club": "Enschedese Boys",
+        "name": "Gerard Klein Poelhuis",
+        "reason": "variant Gerrit"
+      },
+      {
+        "club": "Roda Sport",
+        "name": "Piet de Bie",
+        "reason": "variant Peter Debie"
+      },
+      {
+        "club": "Limburgia",
+        "name": "Lajos Mokosenyi",
+        "reason": "naamvariant"
+      },
+      {
+        "club": "Limburgia",
+        "name": "Gène Gerards",
+        "reason": "initiaal onduidelijk"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Nico Goudemans",
+        "reason": "variant Gloudemans"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Rob Meezen",
+        "reason": "variant Max"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Wil Giesberts",
+        "reason": "variant Giesbers"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Bertie Harmse",
+        "reason": "variant Bert"
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Wim van Esch",
+        "reason": "variant Jan"
+      },
+      {
+        "club": "Helmondia '55",
+        "name": "Anton Honings",
+        "reason": "variant Antoon"
+      },
+      {
+        "club": "DFC",
+        "name": "Henk de Visser",
+        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "reason": "identiteit/naam vereist aanvullende controle",
+        "candidates": [
+          {
+            "id": "FM-HIST-NL-henkdevisser-shs",
+            "name": "Henk de Visser",
+            "clubs": [
+              "SHS"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Jan Brand",
+        "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+        "reason": "identiteit/naam vereist aanvullende controle",
+        "candidates": []
+      }
+    ],
+    "fails": [],
+    "aliasFails": []
+  },
+  "sourceGroups": [
+    {
+      "club": "DFC",
+      "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+      "evidence": "squad",
+      "names": [
+        "Chris Feijt",
+        "Jan de Jong",
+        "Leo de Visser",
+        "Henk de Blok",
+        "Ab van 't Hoff",
+        "Piet Punt",
+        "Jacques Valk",
+        "Gerard Bouwer",
+        "Ad Bakker",
+        "Peter Drijver",
+        "Cees van den Bosch",
+        "Piet Vrauwdeunt",
+        "Henk de Visser",
+        "Cock Luyten",
+        "Jan van Sluysdam",
+        "Chris Bouman",
+        "Wim de Kreek",
+        "Jan van der Dussen",
+        "Rinus Bennaars",
+        "Freek Bellaard",
+        "Hein van Gastel",
+        "Jan Brand",
+        "Jan Klijnjan",
+        "John ten Oever",
+        "Nico van Sliedregt",
+        "Hans de Vos",
+        "Jovan Sovric"
+      ]
+    },
+    {
+      "club": "DFC",
+      "source": "https://historiebetaaldvoetbal.nl/dfc/",
+      "evidence": "senior",
+      "names": [
+        "Jan Klijnjan"
+      ]
+    },
+    {
+      "club": "EDO",
+      "source": "https://historiebetaaldvoetbal.nl/edo/",
+      "evidence": "senior",
+      "names": [
+        "Theo Nijssen",
+        "Ferry Hasert",
+        "Reint Laan",
+        "Ferry Kock",
+        "Theo Blüm",
+        "Frits van der Putten",
+        "Rob Bosdijk",
+        "Wim van Polanen",
+        "Ton Breeuwer",
+        "Ton Amama",
+        "Leo van der Lubbe",
+        "Leo Kops"
+      ]
+    },
+    {
+      "club": "Be Quick 1887",
+      "source": "https://historiebetaaldvoetbal.nl/be-quick/",
+      "evidence": "senior",
+      "names": [
+        "Simon Zoetebier",
+        "Jan Bolhuis",
+        "Rob Oosterhuis",
+        "Fré Mensinga",
+        "Wim van Dalsem",
+        "Dick Roelfsema",
+        "Johan de Wolf",
+        "Ab Hansems"
+      ]
+    },
+    {
+      "club": "Enschedese Boys",
+      "source": "https://historiebetaaldvoetbal.nl/enschedese-boys/",
+      "evidence": "senior",
+      "names": [
+        "Marinus ten Thije",
+        "Gerrit Nijsink",
+        "Henk Lensink",
+        "Bennie van Stuivenberg",
+        "Koen Weijdijk",
+        "Piet Engelen",
+        "Herman ter Horst",
+        "Rolf Weisfeld",
+        "Thieme Bijl",
+        "Willie Kornet",
+        "Egbert ter Mors",
+        "Abe Lenstra",
+        "Frits Hilgerink",
+        "Bennie van Raalte",
+        "Wim Rijkeboer",
+        "Johan Langkamp",
+        "Mladen Roganovic",
+        "Gerard Veldhuis",
+        "Henk de Heus",
+        "Hans Roordink",
+        "Henk Leusink",
+        "Ned Bulatović",
+        "Gerard Wusteveld",
+        "Darius Dhlomo"
+      ]
+    },
+    {
+      "club": "Sittardia",
+      "source": "https://www.voetbalstats.nl/listcluberetot.php?clubid=97",
+      "evidence": "senior",
+      "names": [
+        "Jo Plum",
+        "Frans Guns",
+        "Zef Brüll",
+        "Louis Dullens",
+        "Gerard Gruisen",
+        "Piet Quix",
+        "Jan Wolfs",
+        "Harry Brüll",
+        "Nico Mares",
+        "Piet Vogels",
+        "Srđan Čebinac",
+        "Joep Beckers",
+        "Pierre Kusters",
+        "Willy Dullens"
+      ]
+    },
+    {
+      "club": "Sittardia",
+      "source": "https://www.voetbalstats.nl/allespereclub.php?clubid=97",
+      "evidence": "senior",
+      "names": [
+        "Jo Peersman",
+        "Leo Wesolek",
+        "Ties Wilms",
+        "Johan Adang",
+        "Gerard Bühler",
+        "Ad van der Weij",
+        "Leo van der Linden",
+        "Ivan Popović",
+        "Jo Geyselaars",
+        "Paul Eype",
+        "Mari van Dongen",
+        "Willy Reitgaßl",
+        "Theo Hansen",
+        "Frans Körver",
+        "Leon Segers"
+      ]
+    },
+    {
+      "club": "Sittardia",
+      "source": "https://www.voetbalstats.nl/opstelere.php?match=14-02-1965-eredivisie-sittardia-dos",
+      "evidence": "senior",
+      "names": [
+        "Leo Crutzen",
+        "Jan Notermans"
+      ]
+    },
+    {
+      "club": "Roda Sport",
+      "source": "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm",
+      "evidence": "senior",
+      "names": [
+        "Michel Esser",
+        "Toon Ederveen",
+        "Bob Jongen",
+        "Jos Jongen",
+        "Richard Kikken",
+        "Wiel Wefels",
+        "Paul Nelissen",
+        "Ernst Pauwels"
+      ]
+    },
+    {
+      "club": "Roda Sport",
+      "source": "https://historiebetaaldvoetbal.nl/roda-sport/",
+      "evidence": "senior",
+      "names": [
+        "Hens Fischer",
+        "Piet Creusen"
+      ]
+    },
+    {
+      "club": "Limburgia",
+      "source": "https://historiebetaaldvoetbal.nl/limburgia/",
+      "evidence": "senior",
+      "names": [
+        "Mathieu Spanjer",
+        "Chris Broeders",
+        "Pierre Hofman",
+        "Paul Ewe",
+        "Joop Hellemons",
+        "Jan Hoogen",
+        "Peter Stephan",
+        "Leo Beerendonk",
+        "Heinz Vroomen",
+        "Hendrik Moonen",
+        "Wim Giepmans",
+        "Sjra Jacobs",
+        "Frans Kerens",
+        "Harm Posthuma",
+        "Giel Stevelmans",
+        "Frans Stalman",
+        "Jacques Wings"
+      ]
+    },
+    {
+      "club": "NOAD",
+      "source": "https://www.voetbalstats.nl/allespereclub.php?clubid=76",
+      "evidence": "senior",
+      "names": [
+        "Herman Damen",
+        "Tini van Osch",
+        "Frans Engel",
+        "Frits Schuurkes",
+        "Ruud de Chêne",
+        "Bart Janssen"
+      ]
+    },
+    {
+      "club": "NOAD",
+      "source": "https://www.voetbalstats.nl/listcluberetot.php?clubid=76",
+      "evidence": "senior",
+      "names": [
+        "Johnny van der Velde",
+        "Dirk Lammers",
+        "Piet Dankers",
+        "Frans de Rooij",
+        "Gerrit Wilborts",
+        "Theo de Wilde",
+        "Piet Ebbing",
+        "Ab Kentie",
+        "Jan Meijer"
+      ]
+    },
+    {
+      "club": "NOAD",
+      "source": "https://historiebetaaldvoetbal.nl/noad/",
+      "evidence": "senior",
+      "names": [
+        "Frits Louer",
+        "Jo Walhout"
+      ]
+    },
+    {
+      "club": "NOAD",
+      "source": "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+      "evidence": "squad",
+      "names": [
+        "Hein van Gastel"
+      ]
+    },
+    {
+      "club": "LONGA",
+      "source": "https://floddergatsblog.wordpress.com/2018/08/17/de-minuut-stilte-voor-leo-snijders/",
+      "evidence": "senior",
+      "names": [
+        "Leo Snijders"
+      ]
+    },
+    {
+      "club": "LONGA",
+      "source": "https://wiki.dnlweijers.nl/content/wikipedia_nl_all_maxi_2026-01/Ad_Smolders",
+      "evidence": "senior",
+      "names": [
+        "Ad Smolders"
+      ]
+    },
+    {
+      "club": "LONGA",
+      "source": "https://historiebetaaldvoetbal.nl/longa/",
+      "evidence": "squad",
+      "names": [
+        "Wim van Diessen"
+      ]
+    },
+    {
+      "club": "Wilhelmina",
+      "source": "https://historiebetaaldvoetbal.nl/wilhelmina/",
+      "evidence": "senior",
+      "names": [
+        "Carel Akemann",
+        "Jo Konings",
+        "Frans Burg",
+        "Enrico van Rooy",
+        "Jan Burg",
+        "Jacques van Stippent",
+        "Jan van Dinther",
+        "Cor Stolzenbach",
+        "Frans Becks",
+        "Wim van den Heuvel",
+        "Jan Boor"
+      ]
+    },
+    {
+      "club": "Wilhelmina",
+      "source": "https://www.rkvvwilhelmina.nl/oud-speler-gabor-keresztes-overleden/",
+      "evidence": "senior",
+      "names": [
+        "Gábor Keresztes"
+      ]
+    },
+    {
+      "club": "BVV",
+      "source": "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956",
+      "evidence": "senior",
+      "names": [
+        "Max van Beurden",
+        "Wim Heijmans",
+        "Nees Kerssens",
+        "Piet van Overbeek",
+        "Wim van Hintum",
+        "Mari van Bergen",
+        "Daan Netten",
+        "Henk Quaadvliet",
+        "Wim Nijholt",
+        "Bart van Engelen",
+        "Marius van den Dungen",
+        "Dick van Oord",
+        "Dré Vugts",
+        "Joep van de Burgt",
+        "Thijs Burgerhof",
+        "Toon Coort",
+        "Dorus Bertens",
+        "Dré Saris",
+        "Jan Remmers"
+      ]
+    },
+    {
+      "club": "BVV",
+      "source": "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957",
+      "evidence": "senior",
+      "names": [
+        "Jos Berkelmans",
+        "Jan van Roessel",
+        "Cornelius Johnson",
+        "Wim van der Gaag",
+        "René Letterboom",
+        "Ton Westbroek"
+      ]
+    },
+    {
+      "club": "Helmondia '55",
+      "source": "https://historiebetaaldvoetbal.nl/helmondia55/",
+      "evidence": "senior",
+      "names": [
+        "Tiny van der Putten",
+        "Henk Daelmans",
+        "George Voorjans",
+        "Lambert Kreekels",
+        "Gerry van Berlo",
+        "Jan Renders",
+        "André Roosenburg"
+      ]
+    },
+    {
+      "club": "Helmondia '55",
+      "source": "https://kreekels.jouwweb.nl/helmondia-55-1e-elftal-1962-1967",
+      "evidence": "senior",
+      "names": [
+        "Wim van de Berk",
+        "Cor Clynck",
+        "Wim van Duijnhoven",
+        "Ad Frie"
+      ]
+    }
+  ],
+  "additionalCareerClubs": {
+    "Jan Klijnjan": [
+      "Sparta Rotterdam",
+      "FC Sochaux"
+    ],
+    "Darius Dhlomo": [
+      "Heracles Almelo",
+      "Vitesse",
+      "Tubantia"
+    ],
+    "Hens Fischer": [
+      "Roda JC"
+    ],
+    "Frits Louer": [
+      "Willem II"
+    ],
+    "Jo Walhout": [
+      "Feyenoord",
+      "Willem II"
+    ],
+    "Gábor Keresztes": [
+      "Willem II"
+    ],
+    "Cor Stolzenbach": [
+      "Willem II"
+    ],
+    "André Roosenburg": [
+      "ADO Den Haag",
+      "Fiorentina"
+    ]
+  },
+  "clubCompetitions": {
+    "DFC": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "EDO": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Be Quick 1887": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Enschedese Boys": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Sittardia": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "Roda Sport": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Limburgia": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "NOAD": [
+      "Eredivisie",
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "LONGA": [
+      "Tweede Divisie"
+    ],
+    "Wilhelmina": [
+      "Tweede Divisie"
+    ],
+    "BVV": [
+      "Eredivisie",
+      "Eerste Divisie"
+    ],
+    "Helmondia '55": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ]
+  },
+  "tests": [
+    {
+      "name": "Chris Feijt",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Leo de Visser",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Henk de Blok",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Ab van 't Hoff",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Piet Punt",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Jacques Valk",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Cees van den Bosch",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Piet Vrauwdeunt",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Cock Luyten",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Jan van Sluysdam",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Chris Bouman",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Wim de Kreek",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Rinus Bennaars",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Freek Bellaard",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Hein van Gastel",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Hein van Gastel",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Jan Klijnjan",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Jan Klijnjan",
+      "club": "Sparta Rotterdam",
+      "ok": true
+    },
+    {
+      "name": "Jan Klijnjan",
+      "club": "FC Sochaux",
+      "ok": true
+    },
+    {
+      "name": "John ten Oever",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Nico van Sliedregt",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Jovan Sovric",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Theo Nijssen",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Ferry Hasert",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Reint Laan",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Ferry Kock",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Theo Blüm",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Frits van der Putten",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Rob Bosdijk",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Wim van Polanen",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Ton Breeuwer",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Ton Amama",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Leo van der Lubbe",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Leo Kops",
+      "club": "EDO",
+      "ok": true
+    },
+    {
+      "name": "Simon Zoetebier",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Jan Bolhuis",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Rob Oosterhuis",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Fré Mensinga",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Dick Roelfsema",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Ab Hansems",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Marinus ten Thije",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Gerrit Nijsink",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Henk Lensink",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Bennie van Stuivenberg",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Koen Weijdijk",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Piet Engelen",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Herman ter Horst",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Rolf Weisfeld",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Thieme Bijl",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Willie Kornet",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Egbert ter Mors",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Abe Lenstra",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Frits Hilgerink",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Bennie van Raalte",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Wim Rijkeboer",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Johan Langkamp",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Mladen Roganovic",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Gerard Veldhuis",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Henk de Heus",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Hans Roordink",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Henk Leusink",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Ned Bulatović",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Gerard Wusteveld",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Darius Dhlomo",
+      "club": "Enschedese Boys",
+      "ok": true
+    },
+    {
+      "name": "Darius Dhlomo",
+      "club": "Heracles Almelo",
+      "ok": true
+    },
+    {
+      "name": "Darius Dhlomo",
+      "club": "Vitesse",
+      "ok": true
+    },
+    {
+      "name": "Darius Dhlomo",
+      "club": "Tubantia",
+      "ok": true
+    },
+    {
+      "name": "Jo Plum",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Frans Guns",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Zef Brüll",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Louis Dullens",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Gerard Gruisen",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Piet Quix",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Jan Wolfs",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Harry Brüll",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Nico Mares",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Piet Vogels",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Srđan Čebinac",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Joep Beckers",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Pierre Kusters",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Willy Dullens",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Jo Peersman",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Leo Wesolek",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Ties Wilms",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Johan Adang",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Gerard Bühler",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Ad van der Weij",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Ivan Popović",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Jo Geyselaars",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Paul Eype",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Mari van Dongen",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Willy Reitgaßl",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Theo Hansen",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Frans Körver",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Leon Segers",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Leo Crutzen",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Jan Notermans",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Michel Esser",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Toon Ederveen",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Bob Jongen",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Jos Jongen",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Richard Kikken",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Wiel Wefels",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Paul Nelissen",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Ernst Pauwels",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Hens Fischer",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Hens Fischer",
+      "club": "Roda JC",
+      "ok": true
+    },
+    {
+      "name": "Piet Creusen",
+      "club": "Roda Sport",
+      "ok": true
+    },
+    {
+      "name": "Mathieu Spanjer",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Chris Broeders",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Pierre Hofman",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Paul Ewe",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Joop Hellemons",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Jan Hoogen",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Peter Stephan",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Leo Beerendonk",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Heinz Vroomen",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Hendrik Moonen",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Wim Giepmans",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Sjra Jacobs",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Frans Kerens",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Harm Posthuma",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Giel Stevelmans",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Frans Stalman",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Jacques Wings",
+      "club": "Limburgia",
+      "ok": true
+    },
+    {
+      "name": "Herman Damen",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Tini van Osch",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Frans Engel",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Frits Schuurkes",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Ruud de Chêne",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Bart Janssen",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Johnny van der Velde",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Dirk Lammers",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Piet Dankers",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Gerrit Wilborts",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Theo de Wilde",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Piet Ebbing",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Ab Kentie",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Frits Louer",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Frits Louer",
+      "club": "Willem II",
+      "ok": true
+    },
+    {
+      "name": "Jo Walhout",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Jo Walhout",
+      "club": "Feyenoord",
+      "ok": true
+    },
+    {
+      "name": "Jo Walhout",
+      "club": "Willem II",
+      "ok": true
+    },
+    {
+      "name": "Leo Snijders",
+      "club": "LONGA",
+      "ok": true
+    },
+    {
+      "name": "Ad Smolders",
+      "club": "LONGA",
+      "ok": true
+    },
+    {
+      "name": "Wim van Diessen",
+      "club": "LONGA",
+      "ok": true
+    },
+    {
+      "name": "Carel Akemann",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Jo Konings",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Frans Burg",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Enrico van Rooy",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Jan Burg",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Jacques van Stippent",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Jan van Dinther",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Cor Stolzenbach",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Cor Stolzenbach",
+      "club": "Willem II",
+      "ok": true
+    },
+    {
+      "name": "Frans Becks",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Gábor Keresztes",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Gábor Keresztes",
+      "club": "Willem II",
+      "ok": true
+    },
+    {
+      "name": "Max van Beurden",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Wim Heijmans",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Nees Kerssens",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Piet van Overbeek",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Wim van Hintum",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Mari van Bergen",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Daan Netten",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Henk Quaadvliet",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Wim Nijholt",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Bart van Engelen",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Marius van den Dungen",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Dick van Oord",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Dré Vugts",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Joep van de Burgt",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Thijs Burgerhof",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Toon Coort",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Dorus Bertens",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Dré Saris",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Jos Berkelmans",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Jan van Roessel",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Cornelius Johnson",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "René Letterboom",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Ton Westbroek",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Tiny van der Putten",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Henk Daelmans",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "George Voorjans",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Lambert Kreekels",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Gerry van Berlo",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Jan Renders",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "André Roosenburg",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "André Roosenburg",
+      "club": "ADO Den Haag",
+      "ok": true
+    },
+    {
+      "name": "André Roosenburg",
+      "club": "Fiorentina",
+      "ok": true
+    },
+    {
+      "name": "Wim van de Berk",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Cor Clynck",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Wim van Duijnhoven",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Ad Frie",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Jan de Jong",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Gerard Bouwer",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Ad Bakker",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Peter Drijver",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Jan van der Dussen",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Hans de Vos",
+      "club": "DFC",
+      "ok": true
+    },
+    {
+      "name": "Wim van Dalsum",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "János Bédl",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Johan de Wolf",
+      "club": "Be Quick 1887",
+      "ok": true
+    },
+    {
+      "name": "Jan Meijer",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Frans de Rooij",
+      "club": "NOAD",
+      "ok": true
+    },
+    {
+      "name": "Jan Remmers",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Kees Krijgh senior",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Wim van der Gaag",
+      "club": "BVV",
+      "ok": true
+    },
+    {
+      "name": "Leo van der Linden",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Leo van der Linden",
+      "club": "Sittardia",
+      "ok": true
+    },
+    {
+      "name": "Gerard van de Kerkhof",
+      "club": "Helmondia '55",
+      "ok": true
+    },
+    {
+      "name": "Jan Boor",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Wim van den Heuvel",
+      "club": "Wilhelmina",
+      "ok": true
+    },
+    {
+      "name": "Gerard Rumpen",
+      "club": "Roda Sport",
+      "ok": true
+    }
+  ],
+  "aliasTests": [
+    {
+      "name": "Theo Blüm",
+      "alias": "Theo Blum",
+      "ok": true
+    },
+    {
+      "name": "Ton Breeuwer",
+      "alias": "Tonnie Breeuwer",
+      "ok": true
+    },
+    {
+      "name": "Bennie van Stuivenberg",
+      "alias": "Bennie Stuivenberg",
+      "ok": true
+    },
+    {
+      "name": "Herman ter Horst",
+      "alias": "Herman Terhorst",
+      "ok": true
+    },
+    {
+      "name": "Thieme Bijl",
+      "alias": "Tiemen Bijl",
+      "ok": true
+    },
+    {
+      "name": "Henk Leusink",
+      "alias": "Henk Leussink",
+      "ok": true
+    },
+    {
+      "name": "Ned Bulatović",
+      "alias": "Ned Bulatovic",
+      "ok": true
+    },
+    {
+      "name": "Wim van Dalsum",
+      "alias": "Wim van Dalsem",
+      "ok": true
+    },
+    {
+      "name": "Kees Krijgh senior",
+      "alias": "Kees Krijgh sr.",
+      "ok": true
+    },
+    {
+      "name": "Leo van der Linden",
+      "alias": "Leo van de Linden",
+      "ok": true
+    },
+    {
+      "name": "Gerard van de Kerkhof",
+      "alias": "Gerard van der Kerkhof",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "Selectie 1966/67 DFC bewijst selectie, niet individuele wedstrijden; daarom uitsluitend carrièreclubs behalve waar seniorbron beschikbaar.",
+    "Historische elftalfoto's gelden als eerste-elftalbewijs, niet als bewijs van individuele wedstrijden.",
+    "Clubcompetities volgens bestaande spelregel, niet per speler per seizoen.",
+    "Niet alle jaargangen en carrières zijn onderzocht. Kandidaten met naam/identiteitsproblemen uitgesteld."
+  ],
+  "followUp": {
+    "resolved": [
+      {
+        "club": "DFC",
+        "name": "Jan de Jong",
+        "resolvedAs": "Jan de Jong",
+        "id": "FM-HIST-NL-R2-jandejong",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Gerard Bouwer",
+        "resolvedAs": "Gerard Bouwer",
+        "id": "FM-HIST-NL-R2-gerardbouwer",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Ad Bakker",
+        "resolvedAs": "Ad Bakker",
+        "id": "FM-HIST-NL-R2-adbakker",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Peter Drijver",
+        "resolvedAs": "Peter Drijver",
+        "id": "FM-HIST-NL-R2-peterdrijver",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Jan van der Dussen",
+        "resolvedAs": "Jan van der Dussen",
+        "id": "FM-HIST-NL-R2-janvanderdussen",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ]
+      },
+      {
+        "club": "DFC",
+        "name": "Hans de Vos",
+        "resolvedAs": "Hans de Vos",
+        "id": "FM-HIST-NL-R2-hansdevos",
+        "sources": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/"
+        ]
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Wim van Dalsem",
+        "resolvedAs": "Wim van Dalsum",
+        "id": "FM-HIST-NL-R2-wimvandalsum",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/",
+          "https://www.weltfussball.de/teams/te213/alle-spieler/"
+        ]
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "János Bédl",
+        "resolvedAs": "János Bédl",
+        "id": "FM-HIST-NL-R2-janosbedl",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/"
+        ]
+      },
+      {
+        "club": "Be Quick 1887",
+        "name": "Johan de Wolf",
+        "resolvedAs": "Johan de Wolf",
+        "id": "FM-HIST-NL-R2-johandewolf",
+        "sources": [
+          "https://www.bequick1887.nl/1/1547/in-memoriam-jan-johann-caspar-doorn/"
+        ]
+      },
+      {
+        "club": "NOAD",
+        "name": "Jan Meijer",
+        "resolvedAs": "Jan Meijer",
+        "id": "FM-HIST-NL-R2-janmeijer",
+        "sources": [
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=76&persid=26086"
+        ]
+      },
+      {
+        "club": "NOAD",
+        "name": "Frans de Rooij",
+        "resolvedAs": "Frans de Rooij",
+        "id": "FM-HIST-NL-R2-fransderooij",
+        "sources": [
+          "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+        ]
+      },
+      {
+        "club": "BVV",
+        "name": "Jan Remmers",
+        "resolvedAs": "Jan Remmers",
+        "id": "FM-HIST-NL-R2-janremmers",
+        "sources": [
+          "https://www.omroepbrabant.nl/nieuws/1306847/voormalig-fc-den-bosch-trainer-jan-remmers-overleden",
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+        ]
+      },
+      {
+        "club": "BVV",
+        "name": "Kees Krijgh sr.",
+        "resolvedAs": "Kees Krijgh senior",
+        "id": "FM-HIST-NL-R2-keeskrijghsenior",
+        "sources": [
+          "https://www.bossche-encyclopedie.nl/Personen/krijgh%2C%20kees.htm",
+          "https://en.wikipedia.org/wiki/Kees_Krijgh_Sr."
+        ]
+      },
+      {
+        "club": "BVV",
+        "name": "Wim van der Gaag",
+        "resolvedAs": "Wim van der Gaag",
+        "id": "FM-HIST-NL-R2-wimvandergaag",
+        "sources": [
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957",
+          "https://en.wikipedia.org/wiki/Wim_van_der_Gaag"
+        ]
+      },
+      {
+        "club": "Helmondia '55",
+        "name": "Leo van de Linden",
+        "resolvedAs": "Leo van der Linden",
+        "id": "FM-HIST-NL-R2-leovanderlinden",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://historiebetaaldvoetbal.nl/helmondia55/",
+          "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+        ]
+      },
+      {
+        "club": "Sittardia",
+        "name": "Leo van der Linden",
+        "resolvedAs": "Leo van der Linden",
+        "id": "FM-HIST-NL-R2-leovanderlinden",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://historiebetaaldvoetbal.nl/helmondia55/",
+          "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+        ]
+      },
+      {
+        "club": "Helmondia '55",
+        "name": "Gerard van der Kerkhof",
+        "resolvedAs": "Gerard van de Kerkhof",
+        "id": "FM-HIST-NL-R2-gerardvandekerkhof",
+        "sources": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-a-1964-1965/"
+        ]
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Jan Boor",
+        "resolvedAs": "Jan Boor",
+        "id": "FM-HIST-NL-R2-janboor",
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ]
+      },
+      {
+        "club": "Wilhelmina",
+        "name": "Wim van den Heuvel",
+        "resolvedAs": "Wim van den Heuvel",
+        "id": "FM-HIST-NL-R2-wimvandenheuvel",
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ]
+      },
+      {
+        "club": "Roda Sport",
+        "name": "Gerard Rumpen",
+        "resolvedAs": "Gerard Rumpen",
+        "id": "FM-HIST-NL-R2-gerardrumpen",
+        "sources": [
+          "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+        ]
+      }
+    ],
+    "players": [
+      {
+        "n": "Jan de Jong",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-jandejong"
+      },
+      {
+        "n": "Gerard Bouwer",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-gerardbouwer"
+      },
+      {
+        "n": "Ad Bakker",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-adbakker"
+      },
+      {
+        "n": "Peter Drijver",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-peterdrijver"
+      },
+      {
+        "n": "Jan van der Dussen",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1967"
+        ],
+        "squad": true,
+        "id": "FM-HIST-NL-R2-janvanderdussen"
+      },
+      {
+        "n": "Hans de Vos",
+        "clubs": [
+          "DFC"
+        ],
+        "s": [
+          "https://www.transfermarkt.nl/dfc-dordrecht/startseite/verein/28663/saison_id/1966",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1962-1963/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/"
+        ],
+        "id": "FM-HIST-NL-R2-hansdevos"
+      },
+      {
+        "n": "Wim van Dalsum",
+        "alias": [
+          "Wim van Dalsem"
+        ],
+        "original": "Wim van Dalsem",
+        "clubs": [
+          "Be Quick 1887"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/",
+          "https://www.weltfussball.de/teams/te213/alle-spieler/"
+        ],
+        "id": "FM-HIST-NL-R2-wimvandalsum"
+      },
+      {
+        "n": "János Bédl",
+        "clubs": [
+          "Be Quick 1887"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1958-1959/"
+        ],
+        "id": "FM-HIST-NL-R2-janosbedl"
+      },
+      {
+        "n": "Johan de Wolf",
+        "clubs": [
+          "Be Quick 1887"
+        ],
+        "s": [
+          "https://www.bequick1887.nl/1/1547/in-memoriam-jan-johann-caspar-doorn/"
+        ],
+        "id": "FM-HIST-NL-R2-johandewolf"
+      },
+      {
+        "n": "Jan Meijer",
+        "clubs": [
+          "NOAD"
+        ],
+        "s": [
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=76&persid=26086"
+        ],
+        "id": "FM-HIST-NL-R2-janmeijer"
+      },
+      {
+        "n": "Frans de Rooij",
+        "clubs": [
+          "NOAD"
+        ],
+        "s": [
+          "https://www.voetbalstats.nl/listcluberetot.php?clubid=76"
+        ],
+        "id": "FM-HIST-NL-R2-fransderooij"
+      },
+      {
+        "n": "Jan Remmers",
+        "clubs": [
+          "BVV"
+        ],
+        "s": [
+          "https://www.omroepbrabant.nl/nieuws/1306847/voormalig-fc-den-bosch-trainer-jan-remmers-overleden",
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1956"
+        ],
+        "id": "FM-HIST-NL-R2-janremmers"
+      },
+      {
+        "n": "Kees Krijgh senior",
+        "original": "Kees Krijgh sr.",
+        "alias": [
+          "Kees Krijgh sr."
+        ],
+        "clubs": [
+          "BVV"
+        ],
+        "s": [
+          "https://www.bossche-encyclopedie.nl/Personen/krijgh%2C%20kees.htm",
+          "https://en.wikipedia.org/wiki/Kees_Krijgh_Sr."
+        ],
+        "separate": true,
+        "id": "FM-HIST-NL-R2-keeskrijghsenior"
+      },
+      {
+        "n": "Wim van der Gaag",
+        "clubs": [
+          "BVV"
+        ],
+        "s": [
+          "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1957",
+          "https://en.wikipedia.org/wiki/Wim_van_der_Gaag"
+        ],
+        "id": "FM-HIST-NL-R2-wimvandergaag"
+      },
+      {
+        "n": "Leo van der Linden",
+        "originals": [
+          [
+            "Helmondia '55",
+            "Leo van de Linden"
+          ],
+          [
+            "Sittardia",
+            "Leo van der Linden"
+          ]
+        ],
+        "alias": [
+          "Leo van de Linden"
+        ],
+        "clubs": [
+          "Helmondia '55",
+          "Sittardia"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://historiebetaaldvoetbal.nl/helmondia55/",
+          "https://www.voetbalstats.nl/allespereclub.php?clubid=97"
+        ],
+        "id": "FM-HIST-NL-R2-leovanderlinden"
+      },
+      {
+        "n": "Gerard van de Kerkhof",
+        "original": "Gerard van der Kerkhof",
+        "alias": [
+          "Gerard van der Kerkhof"
+        ],
+        "clubs": [
+          "Helmondia '55"
+        ],
+        "s": [
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-b-1964-1965/",
+          "https://www.voetbalarchieven.nl/competitie/tweede-divisie-a-1964-1965/"
+        ],
+        "id": "FM-HIST-NL-R2-gerardvandekerkhof"
+      },
+      {
+        "n": "Jan Boor",
+        "clubs": [
+          "Wilhelmina"
+        ],
+        "s": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "id": "FM-HIST-NL-R2-janboor"
+      },
+      {
+        "n": "Wim van den Heuvel",
+        "clubs": [
+          "Wilhelmina"
+        ],
+        "s": [
+          "https://historiebetaaldvoetbal.nl/wilhelmina/"
+        ],
+        "id": "FM-HIST-NL-R2-wimvandenheuvel"
+      },
+      {
+        "n": "Gerard Rumpen",
+        "clubs": [
+          "Roda Sport"
+        ],
+        "s": [
+          "https://www.johnnellen.nl/rjcds/1956-1957/clubs%20info%201956-57.htm"
+        ],
+        "id": "FM-HIST-NL-R2-gerardrumpen"
+      }
+    ],
+    "tests": [
+      {
+        "name": "Jan de Jong",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Gerard Bouwer",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Ad Bakker",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Peter Drijver",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Jan van der Dussen",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Hans de Vos",
+        "club": "DFC",
+        "ok": true
+      },
+      {
+        "name": "Wim van Dalsum",
+        "club": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "János Bédl",
+        "club": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "Johan de Wolf",
+        "club": "Be Quick 1887",
+        "ok": true
+      },
+      {
+        "name": "Jan Meijer",
+        "club": "NOAD",
+        "ok": true
+      },
+      {
+        "name": "Frans de Rooij",
+        "club": "NOAD",
+        "ok": true
+      },
+      {
+        "name": "Jan Remmers",
+        "club": "BVV",
+        "ok": true
+      },
+      {
+        "name": "Kees Krijgh senior",
+        "club": "BVV",
+        "ok": true
+      },
+      {
+        "name": "Wim van der Gaag",
+        "club": "BVV",
+        "ok": true
+      },
+      {
+        "name": "Leo van der Linden",
+        "club": "Helmondia '55",
+        "ok": true
+      },
+      {
+        "name": "Leo van der Linden",
+        "club": "Sittardia",
+        "ok": true
+      },
+      {
+        "name": "Gerard van de Kerkhof",
+        "club": "Helmondia '55",
+        "ok": true
+      },
+      {
+        "name": "Jan Boor",
+        "club": "Wilhelmina",
+        "ok": true
+      },
+      {
+        "name": "Wim van den Heuvel",
+        "club": "Wilhelmina",
+        "ok": true
+      },
+      {
+        "name": "Gerard Rumpen",
+        "club": "Roda Sport",
+        "ok": true
+      }
+    ],
+    "aliasTests": [
+      {
+        "name": "Wim van Dalsum",
+        "alias": "Wim van Dalsem",
+        "ok": true
+      },
+      {
+        "name": "Kees Krijgh senior",
+        "alias": "Kees Krijgh sr.",
+        "ok": true
+      },
+      {
+        "name": "Leo van der Linden",
+        "alias": "Leo van de Linden",
+        "ok": true
+      },
+      {
+        "name": "Gerard van de Kerkhof",
+        "alias": "Gerard van der Kerkhof",
+        "ok": true
+      }
+    ]
+  }
+}

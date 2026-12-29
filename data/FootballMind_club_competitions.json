@@ -259,7 +259,24 @@
     "tsv longa": "LONGA",
     "rkvv wilhelmina": "Wilhelmina",
     "helmondia ’55": "Helmondia '55",
-    "helmondia'55": "Helmondia '55"
+    "helmondia'55": "Helmondia '55",
+    "alkmaar ’54": "Alkmaar '54",
+    "alkmaar'54": "Alkmaar '54",
+    "alkmaar ’ 54": "Alkmaar '54",
+    "rkvv baronie": "Baronie",
+    "de baronie": "Baronie",
+    "rkvv brabantia": "Brabantia",
+    "hvv ’t gooi": "'t Gooi",
+    "’t gooi": "'t Gooi",
+    "hvv 't gooi": "'t Gooi",
+    "hermes/dvs": "Hermes DVS",
+    "racing club heemstede": "RCH",
+    "ona gouda": "ONA",
+    "vv oosterparkers": "Oosterparkers",
+    "vv leeuwarden": "Leeuwarden",
+    "vv oldenzaal": "Oldenzaal",
+    "sc emma": "Emma",
+    "kooger football club": "KFC"
   },
   "clubCompetitions": {
     "Ajax": [
@@ -775,6 +792,75 @@
       "Eerste Divisie"
     ],
     "Helmondia '55": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "BVC Amsterdam": [
+      "Eredivisie"
+    ],
+    "Alkmaar '54": [
+      "Eredivisie",
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Baronie": [
+      "Tweede Divisie"
+    ],
+    "DOSKO": [
+      "Tweede Divisie"
+    ],
+    "DHC": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "EBOH": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Emma": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "'t Gooi": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "SC Gooiland": [
+      "Tweede Divisie"
+    ],
+    "Hermes DVS": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "FC Hilversum": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "SC Amersfoort": [
+      "Eerste Divisie"
+    ],
+    "KFC": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Leeuwarden": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Oldenzaal": [
+      "Tweede Divisie"
+    ],
+    "ONA": [
+      "Tweede Divisie"
+    ],
+    "Oosterparkers": [
+      "Tweede Divisie"
+    ],
+    "RCH": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "HVV Helmond": [
       "Eerste Divisie",
       "Tweede Divisie"
     ]
@@ -1506,7 +1592,7 @@
         ]
       },
       {
-        "id": "FM-EREDIVISIE-TOP-piet-kruiver",
+        "id": "FM-PSV-HIST-pietkruiver",
         "name": "Piet Kruiver",
         "seasons": [
           {

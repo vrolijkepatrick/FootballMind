@@ -1,0 +1,3848 @@
+{
+  "date": "2026-12-29",
+  "baseCommit": "025f57ccb4479ab8d639787b60f9a7c8ec606d63",
+  "status": "Ronde 3, gedeeltelijke historische uitbreiding; geen volledige seizoensinventaris",
+  "summary": {
+    "oldCount": 97919,
+    "newCount": 98112,
+    "added": 193,
+    "append": 189,
+    "updated": 17,
+    "stat": {
+      "BVC Amsterdam": {
+        "checked": 19,
+        "new": 18,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 6
+      },
+      "Alkmaar '54": {
+        "checked": 35,
+        "new": 30,
+        "links": 4,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 2
+      },
+      "Baronie": {
+        "checked": 20,
+        "new": 17,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 2,
+        "aliases": 0
+      },
+      "DOSKO": {
+        "checked": 9,
+        "new": 7,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "Brabantia": {
+        "checked": 5,
+        "new": 4,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "DHC": {
+        "checked": 12,
+        "new": 9,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 2,
+        "aliases": 0
+      },
+      "EBOH": {
+        "checked": 14,
+        "new": 12,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 2,
+        "aliases": 1
+      },
+      "Emma": {
+        "checked": 12,
+        "new": 10,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 1,
+        "aliases": 0
+      },
+      "'t Gooi": {
+        "checked": 15,
+        "new": 12,
+        "links": 3,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "SC Gooiland": {
+        "checked": 20,
+        "new": 14,
+        "links": 4,
+        "senior": 0,
+        "already": 0,
+        "held": 2,
+        "aliases": 0
+      },
+      "HVV Helmond": {
+        "checked": 2,
+        "new": 2,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "Hermes DVS": {
+        "checked": 9,
+        "new": 7,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "FC Hilversum": {
+        "checked": 15,
+        "new": 10,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 3,
+        "aliases": 0
+      },
+      "SC Amersfoort": {
+        "checked": 3,
+        "new": 3,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "KFC": {
+        "checked": 2,
+        "new": 0,
+        "links": 2,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "Leeuwarden": {
+        "checked": 6,
+        "new": 3,
+        "links": 3,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "Oldenzaal": {
+        "checked": 18,
+        "new": 15,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 3,
+        "aliases": 0
+      },
+      "ONA": {
+        "checked": 11,
+        "new": 9,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 2,
+        "aliases": 0
+      },
+      "Oosterparkers": {
+        "checked": 3,
+        "new": 3,
+        "links": 0,
+        "senior": 0,
+        "already": 0,
+        "held": 0,
+        "aliases": 0
+      },
+      "RCH": {
+        "checked": 14,
+        "new": 9,
+        "links": 1,
+        "senior": 0,
+        "already": 0,
+        "held": 4,
+        "aliases": 1
+      }
+    },
+    "extraLinks": 50,
+    "pending": 21,
+    "baseAudit": [
+      155,
+      0
+    ],
+    "audit": [
+      155,
+      0
+    ],
+    "oldAmb": 81,
+    "newAmb": 81,
+    "tests": 278,
+    "testsPassed": 278,
+    "distinctClueTests": 274,
+    "aliasTests": 10,
+    "aliasPassed": 10,
+    "followUpResolved": 13,
+    "existingDuplicatesMerged": 1,
+    "excluded": 1
+  },
+  "sourceGroups": [
+    {
+      "club": "BVC Amsterdam",
+      "source": "https://www.voetbalstats.nl/listclubere.php?clubid=2619",
+      "evidence": "match",
+      "names": [
+        "Ferry Mesman",
+        "Josje Vonhoff",
+        "Joop de Kubber",
+        "Hans Boskamp",
+        "Han Tolmeyer",
+        "Loek Feijen",
+        "Jan van Houten",
+        "Cees Kick",
+        "Ad Visser",
+        "Ben Weenink",
+        "Leen Corbran",
+        "Dick Schenkel",
+        "Bram Wiertz",
+        "Klaas Smit",
+        "Henny van der Vliet"
+      ]
+    },
+    {
+      "club": "BVC Amsterdam",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/",
+      "evidence": "match",
+      "names": [
+        "Cor Brom",
+        "Tonnie Gallis"
+      ]
+    },
+    {
+      "club": "BVC Amsterdam",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/",
+      "evidence": "photo",
+      "names": [
+        "Herman van Raalte",
+        "Henk van der Sluis"
+      ]
+    },
+    {
+      "club": "Alkmaar '54",
+      "source": "https://www.voetbalstats.nl/listclubere.php?clubid=2606",
+      "evidence": "match",
+      "names": [
+        "Henk Peggeman",
+        "Jaap Houtkoper",
+        "Nico Wagemaker",
+        "Hein Pitters",
+        "Henk Tijm",
+        "Wim Visser",
+        "Tibor Lőrincz",
+        "Siem Tijm",
+        "Johan Engelsma",
+        "Nico Kesselaar",
+        "Piet Buis",
+        "Jan Kooge",
+        "Jan Visser",
+        "John Fernhout",
+        "Jan Smidt"
+      ]
+    },
+    {
+      "club": "Alkmaar '54",
+      "source": "https://historiebetaaldvoetbal.nl/alkmaar/",
+      "evidence": "photo",
+      "names": [
+        "Barend van Vliet",
+        "Klaas Smit",
+        "Dirk Kuijper",
+        "Henk van der Sluis",
+        "Franz Fuchs",
+        "Rudie Michel",
+        "Jaap Ramakers",
+        "Gerard Snabilie",
+        "Ben Kabel",
+        "Evert Smit",
+        "Piet Kaas",
+        "Cor Blauw",
+        "Piet Schuijt",
+        "Henk Koelemije",
+        "Henk Kramer"
+      ]
+    },
+    {
+      "club": "Alkmaar '54",
+      "source": "https://www.voetbalstats.nl/opstelere.php?match=28-05-1961-eredivisie-alkmaar-54-ado",
+      "evidence": "match",
+      "names": [
+        "Carol Schuurman"
+      ]
+    },
+    {
+      "club": "Alkmaar '54",
+      "source": "https://www.voetbalstats.nl/listcluberetot.php?clubid=2606",
+      "evidence": "match",
+      "names": [
+        "Arie Koopman",
+        "Hennie van de Zon",
+        "Bertus van Hilten"
+      ]
+    },
+    {
+      "club": "Alkmaar '54",
+      "source": "https://www.voetbalstats.nl/opstelere.php?match=26-03-1961-eredivisie-alkmaar-54-psv",
+      "evidence": "match",
+      "names": [
+        "Willy de Hond"
+      ]
+    },
+    {
+      "club": "Baronie",
+      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
+      "evidence": "match",
+      "names": [
+        "Koos Sins"
+      ]
+    },
+    {
+      "club": "Baronie",
+      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
+      "evidence": "photo",
+      "names": [
+        "Pietje Kas",
+        "Jos Kuystermans",
+        "Toon van de Corput",
+        "Piet van Raak",
+        "Hans Gielissen",
+        "Frans Roelandt",
+        "Toon Graumans",
+        "Ad van Ierssel",
+        "Ad Vermolen",
+        "Matty Brouwers",
+        "Ad Meulemans",
+        "Henk van Ierssel",
+        "Cees Schoenmakers",
+        "Hans de Jongh",
+        "Cees van Ierssel",
+        "Piet van de Broek",
+        "Joop van Knijff",
+        "Jan Segers",
+        "Ad Kop"
+      ]
+    },
+    {
+      "club": "DOSKO",
+      "source": "https://historiebetaaldvoetbal.nl/dosko/",
+      "evidence": "match",
+      "names": [
+        "Cor Passier",
+        "Piet Nijssen",
+        "Ad Proost",
+        "Jan van de Watering",
+        "Rinus Bennaars",
+        "Wim Bennaars",
+        "Piet Vonk",
+        "Jack Schuurbiers"
+      ]
+    },
+    {
+      "club": "DOSKO",
+      "source": "https://historiebetaaldvoetbal.nl/dosko/",
+      "evidence": "career",
+      "names": [
+        "Cor Machielsen"
+      ]
+    },
+    {
+      "club": "Brabantia",
+      "source": "https://www.eindhoveninbeeld.com/photodetail.php?id=46643",
+      "evidence": "photo",
+      "names": [
+        "Hein Mollen",
+        "Nico van Elderen",
+        "Albert van Elderen",
+        "Tiny van Osch",
+        "Jan Derison"
+      ]
+    },
+    {
+      "club": "DHC",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/",
+      "evidence": "photo",
+      "names": [
+        "Cees Glaudemans",
+        "Jan van der Velden",
+        "Piet Boekee",
+        "Gerrit Lupker",
+        "Joop Fluit",
+        "Dirk Bavelaar",
+        "Leendert Huber",
+        "Karel Jansen",
+        "Nelis Kalden",
+        "Daan den Bleijker",
+        "Piet van Miert"
+      ]
+    },
+    {
+      "club": "DHC",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/",
+      "evidence": "match",
+      "names": [
+        "Piet Lagarde"
+      ]
+    },
+    {
+      "club": "EBOH",
+      "source": "https://historiebetaaldvoetbal.nl/eboh/",
+      "evidence": "match",
+      "names": [
+        "Bas Hijbeek",
+        "Wim Broere",
+        "Jan Bens",
+        "Arie Hegemans"
+      ]
+    },
+    {
+      "club": "EBOH",
+      "source": "https://historiebetaaldvoetbal.nl/eboh/",
+      "evidence": "photo",
+      "names": [
+        "Jan Schoon",
+        "Ries Fok",
+        "Hennie Roelevink",
+        "Wietze Smid",
+        "Joop Schnebelie",
+        "Dik van Gilst",
+        "Kees de Jager",
+        "Hans de Vos",
+        "Wim van den Heuvel",
+        "Herman van Kooten"
+      ]
+    },
+    {
+      "club": "Emma",
+      "source": "https://historiebetaaldvoetbal.nl/emma/",
+      "evidence": "match",
+      "names": [
+        "Piet Riet",
+        "Wim van der Starre",
+        "Wim van der Gijp",
+        "Freek van der Gijp",
+        "Cor van der Gijp"
+      ]
+    },
+    {
+      "club": "Emma",
+      "source": "https://historiebetaaldvoetbal.nl/emma/",
+      "evidence": "photo",
+      "names": [
+        "Bram van der Hoeven",
+        "Wim van den Bergh",
+        "Izaak Glimmerveen",
+        "Leo Veldhuis",
+        "Jur van der Gijp",
+        "Janus van der Gijp",
+        "Steef Roubos"
+      ]
+    },
+    {
+      "club": "'t Gooi",
+      "source": "https://historiebetaaldvoetbal.nl/t-gooi/",
+      "evidence": "photo",
+      "names": [
+        "Piet Wolf",
+        "Wim Cozijn",
+        "Teus van Rheenen",
+        "Gert Bals",
+        "Luc Flad",
+        "Gerard Tenninglo",
+        "Cees van Wilpen",
+        "Henk de Zoete",
+        "Joop Klinkenberg",
+        "Theo Buenen",
+        "Barend van Gardingen",
+        "Henk Waterman"
+      ]
+    },
+    {
+      "club": "'t Gooi",
+      "source": "https://historiebetaaldvoetbal.nl/t-gooi/",
+      "evidence": "match",
+      "names": [
+        "Piet Burgers",
+        "Rinus Schaap"
+      ]
+    },
+    {
+      "club": "'t Gooi",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+      "evidence": "career",
+      "names": [
+        "Evert Pluim"
+      ]
+    },
+    {
+      "club": "SC Gooiland",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+      "evidence": "match",
+      "names": [
+        "Theo Hoogeveen",
+        "Mihailo Samardzic",
+        "Gerard Hogenbirk",
+        "Marcel van der Lugt",
+        "Michael Struik",
+        "Huub Lenz"
+      ]
+    },
+    {
+      "club": "SC Gooiland",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+      "evidence": "photo",
+      "names": [
+        "Johan Schouten",
+        "Karel Sulzle",
+        "Piet Bogaard",
+        "Joop Hollak",
+        "Willem Riechelman",
+        "Paul Kramer",
+        "Johan Coster",
+        "Eddie Westbroek",
+        "Arie de Waard",
+        "Jaap Hagoort",
+        "Bas Brouwer"
+      ]
+    },
+    {
+      "club": "SC Gooiland",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+      "evidence": "career",
+      "names": [
+        "Erwin Sparendam",
+        "Koos van Tamelen",
+        "Wim Adelaar"
+      ]
+    },
+    {
+      "club": "HVV Helmond",
+      "source": "https://historiebetaaldvoetbal.nl/helmond/",
+      "evidence": "match",
+      "names": [
+        "Frans Overzier"
+      ]
+    },
+    {
+      "club": "HVV Helmond",
+      "source": "https://www.voetbalarchieven.nl/category/competitie/1e-klasse/",
+      "evidence": "match",
+      "names": [
+        "Theo Spierings"
+      ]
+    },
+    {
+      "club": "Hermes DVS",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/",
+      "evidence": "career",
+      "names": [
+        "Cees van Kooten",
+        "Sije Visser",
+        "Dick van Nierop",
+        "Ger Bakkes",
+        "Ties van Duppen",
+        "Ton Ruts",
+        "Gerard Flaes"
+      ]
+    },
+    {
+      "club": "Hermes DVS",
+      "source": "https://www.voetbalarchieven.nl/category/competitie/1e-klasse/",
+      "evidence": "match",
+      "names": [
+        "Cock van der Tuyn",
+        "Frans Mijnsbergen"
+      ]
+    },
+    {
+      "club": "FC Hilversum",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+      "evidence": "match",
+      "names": [
+        "Hans Akkerman",
+        "Evert Pluim",
+        "Peter Wiskie",
+        "Eddy Quinet",
+        "Hans van Eikeren",
+        "Leen Vermeulen",
+        "Kees Oudendijk",
+        "Joop de Haan",
+        "Cor van Maren"
+      ]
+    },
+    {
+      "club": "FC Hilversum",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+      "evidence": "career",
+      "names": [
+        "Gerard Hogenbirk",
+        "Gerard de Jongh",
+        "Frans van Wegen",
+        "Jozef Siahaya",
+        "Hannie Coster",
+        "Chris Levering"
+      ]
+    },
+    {
+      "club": "SC Amersfoort",
+      "source": "https://www.destadamersfoort.nl/sport/voetbal/815352/-video-voorvertoning-documentaire-over-profclub-sc-amersfoort-a",
+      "evidence": "career",
+      "names": [
+        "Ton van Loon",
+        "Fillie Kraak"
+      ]
+    },
+    {
+      "club": "SC Amersfoort",
+      "source": "https://www.yumpu.com/nl/document/view/20183991/zondag-3-juni-rondom-voetbal",
+      "evidence": "career",
+      "names": [
+        "Matthias Maiwald"
+      ]
+    },
+    {
+      "club": "KFC",
+      "source": "https://historiebetaaldvoetbal.nl/kfc/",
+      "evidence": "match",
+      "names": [
+        "Piet Kruiver"
+      ]
+    },
+    {
+      "club": "KFC",
+      "source": "https://historiebetaaldvoetbal.nl/kfc/",
+      "evidence": "career",
+      "names": [
+        "Dick Schouten"
+      ]
+    },
+    {
+      "club": "Leeuwarden",
+      "source": "https://historiebetaaldvoetbal.nl/leeuwarden/",
+      "evidence": "match",
+      "names": [
+        "André Hofman",
+        "Gerrit Tardy",
+        "Jan Hoekema",
+        "Jaap van Oosten",
+        "Pier Alma"
+      ]
+    },
+    {
+      "club": "Leeuwarden",
+      "source": "https://historiebetaaldvoetbal.nl/leeuwarden/",
+      "evidence": "photo",
+      "names": [
+        "André Roosenburg"
+      ]
+    },
+    {
+      "club": "Oldenzaal",
+      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+      "evidence": "match",
+      "names": [
+        "Gerard Velthuis",
+        "Gerrit Kuiper",
+        "Tonnie Pierik",
+        "Gerrit Bovink"
+      ]
+    },
+    {
+      "club": "Oldenzaal",
+      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+      "evidence": "photo",
+      "names": [
+        "Jo Kaptein",
+        "Toon Valks",
+        "Peter Hoomans",
+        "Gerrit de Leeuw",
+        "Hennie Koopman",
+        "Jan Velthuis",
+        "Eddy Vermeer",
+        "Gerrit Bolink",
+        "Nico van Triest",
+        "Herman Schouwink",
+        "Henk Rensen",
+        "Evert Vermeer",
+        "Gerrit Jellema",
+        "Johan Beuvink"
+      ]
+    },
+    {
+      "club": "ONA",
+      "source": "https://historiebetaaldvoetbal.nl/ona/",
+      "evidence": "photo",
+      "names": [
+        "Arie Hersche",
+        "Bram Vat",
+        "Adrie Evengroen",
+        "Arie IJsselstein",
+        "Cees van den Berg",
+        "Gerrit Oudshoorn",
+        "Joop Christ",
+        "Jan Kortlever",
+        "Adrie van den Berg",
+        "Gerard Lingen",
+        "Nico Koster"
+      ]
+    },
+    {
+      "club": "Oosterparkers",
+      "source": "https://historiebetaaldvoetbal.nl/oosterparkers/",
+      "evidence": "match",
+      "names": [
+        "Klaas Snip",
+        "Henk Duitsch",
+        "Chris Metus"
+      ]
+    },
+    {
+      "club": "RCH",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "evidence": "match",
+      "names": [
+        "Johan Neeskens",
+        "Louis Biesbrouck"
+      ]
+    },
+    {
+      "club": "RCH",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "evidence": "photo",
+      "names": [
+        "Dicky Meijer",
+        "Jan Honout",
+        "Jan Doeselaar",
+        "John Engelsma",
+        "Aad Eeuwes",
+        "Ab Koning",
+        "Jan Dahrs",
+        "Bap van der Voort",
+        "Ulrich Maslo",
+        "Henk Wullems",
+        "Laslo Nanai"
+      ]
+    },
+    {
+      "club": "RCH",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "evidence": "match",
+      "names": [
+        "Loek Biesbrouck junior"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "club": "Baronie",
+      "name": "Hans de Jongh",
+      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "Baronie",
+      "name": "Jan Segers",
+      "source": "https://historiebetaaldvoetbal.nl/de-baronie/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": [
+        {
+          "id": "FM-PSV-HIST-hanssegers",
+          "name": "Hans Segers",
+          "clubs": [
+            "PSV"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "DHC",
+      "name": "Jan van der Velden",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "DHC",
+      "name": "Gerrit Lupker",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "EBOH",
+      "name": "Hans de Vos",
+      "source": "https://historiebetaaldvoetbal.nl/eboh/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": [
+        {
+          "id": "FM-HIST-NL-R2-hansdevos",
+          "name": "Hans de Vos",
+          "clubs": [
+            "DFC"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "EBOH",
+      "name": "Wim van den Heuvel",
+      "source": "https://historiebetaaldvoetbal.nl/eboh/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": [
+        {
+          "id": "FM-HIST-NL-R2-wimvandenheuvel",
+          "name": "Wim van den Heuvel",
+          "clubs": [
+            "Wilhelmina"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "Emma",
+      "name": "Bram van der Hoeven",
+      "source": "https://historiebetaaldvoetbal.nl/emma/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": [
+        {
+          "id": "FM-HIST-NL-bramvanderhoeven",
+          "name": "Bram van der Hoeven",
+          "clubs": [
+            "GVAV"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "SC Gooiland",
+      "name": "Johan Schouten",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "SC Gooiland",
+      "name": "Paul Kramer",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "FC Hilversum",
+      "name": "Joop de Haan",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "FC Hilversum",
+      "name": "Cor van Maren",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": [
+        {
+          "id": "LEGEND-COR-VAN-MAREN",
+          "name": "Cor van Maren",
+          "clubs": [
+            "ADO Den Haag"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "FC Hilversum",
+      "name": "Gerard de Jongh",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "Oldenzaal",
+      "name": "Jo Kaptein",
+      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "Oldenzaal",
+      "name": "Eddy Vermeer",
+      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "Oldenzaal",
+      "name": "Evert Vermeer",
+      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "ONA",
+      "name": "Cees van den Berg",
+      "source": "https://historiebetaaldvoetbal.nl/ona/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": [
+        {
+          "id": "LEGEND-CEES-VAN-DEN-BERG",
+          "name": "Cees van den Berg",
+          "clubs": [
+            "FC Utrecht",
+            "FC Wageningen"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "ONA",
+      "name": "Nico Koster",
+      "source": "https://historiebetaaldvoetbal.nl/ona/",
+      "reason": "mogelijke bestaande speler of naamvariant",
+      "candidates": [
+        {
+          "id": "TM704077",
+          "name": "Nick Koster",
+          "clubs": [
+            "AFC Amsterdam",
+            "Aalsmeer",
+            "FC Aalsmeer"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "RCH",
+      "name": "John Engelsma",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "RCH",
+      "name": "Ab Koning",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "reason": "mogelijke bestaande speler of naamvariant",
+      "candidates": [
+        {
+          "id": "FM-SC-koninbob001",
+          "name": "Bob Koning",
+          "clubs": [
+            "Telstar"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "RCH",
+      "name": "Laslo Nanai",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    },
+    {
+      "club": "RCH",
+      "name": "Loek Biesbrouck junior",
+      "source": "https://historiebetaaldvoetbal.nl/rch/",
+      "reason": "identiteits- of spellingcontrole nodig",
+      "candidates": []
+    }
+  ],
+  "extraLinks": [
+    {
+      "name": "Ben Weenink",
+      "club": "Brabantia",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Ferry Mesman",
+      "club": "Blauw-Wit",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Bram Wiertz",
+      "club": "DWS",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Joop de Kubber",
+      "club": "Girondins de Bordeaux",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Hans Boskamp",
+      "club": "Ajax",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Hans Boskamp",
+      "club": "DWS/Amsterdam",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Loek Feijen",
+      "club": "Limburgia",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Han Tolmeyer",
+      "club": "Blauw-Wit",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Cees Kick",
+      "club": "De Volewijckers",
+      "source": "https://historiebetaaldvoetbal.nl/amsterdam-bvc/"
+    },
+    {
+      "name": "Klaas Smit",
+      "club": "DWS",
+      "source": "https://historiebetaaldvoetbal.nl/alkmaar/"
+    },
+    {
+      "name": "Klaas Smit",
+      "club": "FC Volendam",
+      "source": "https://historiebetaaldvoetbal.nl/alkmaar/"
+    },
+    {
+      "name": "Rinus Bennaars",
+      "club": "NOAD",
+      "source": "https://historiebetaaldvoetbal.nl/dosko/"
+    },
+    {
+      "name": "Piet van Miert",
+      "club": "Sparta Rotterdam",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/"
+    },
+    {
+      "name": "Piet Lagarde",
+      "club": "Emma",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/"
+    },
+    {
+      "name": "Piet Lagarde",
+      "club": "SC Enschede",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/"
+    },
+    {
+      "name": "Piet Lagarde",
+      "club": "FC Twente",
+      "source": "https://historiebetaaldvoetbal.nl/dhc/"
+    },
+    {
+      "name": "Jan Bens",
+      "club": "Feyenoord",
+      "source": "https://historiebetaaldvoetbal.nl/eboh/"
+    },
+    {
+      "name": "Wim van der Gijp",
+      "club": "Sparta Rotterdam",
+      "source": "https://historiebetaaldvoetbal.nl/emma/"
+    },
+    {
+      "name": "Evert Pluim",
+      "club": "HVC",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/"
+    },
+    {
+      "name": "Jozef Siahaya",
+      "club": "Elinkwijk",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/"
+    },
+    {
+      "name": "Hans Akkerman",
+      "club": "HVC",
+      "source": "https://historiebetaaldvoetbal.nl/fc-hilversum/"
+    },
+    {
+      "name": "Mihailo Samardzic",
+      "club": "Blauw-Wit",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+    },
+    {
+      "name": "Theo Hoogeveen",
+      "club": "'t Gooi",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+    },
+    {
+      "name": "Theo Hoogeveen",
+      "club": "DOS",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "Lille",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "Telstar",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "PEC Zwolle",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "Dick van Nierop",
+      "club": "Excelsior",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "Ger Bakkes",
+      "club": "SVV",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "Ties van Duppen",
+      "club": "SVV",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "Ton Ruts",
+      "club": "DFC",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "Gerard Flaes",
+      "club": "DFC",
+      "source": "https://historiebetaaldvoetbal.nl/hermes-dvs/"
+    },
+    {
+      "name": "André Hofman",
+      "club": "RFC Roermond",
+      "source": "https://historiebetaaldvoetbal.nl/leeuwarden/"
+    },
+    {
+      "name": "André Hofman",
+      "club": "Fortuna '54",
+      "source": "https://historiebetaaldvoetbal.nl/leeuwarden/"
+    },
+    {
+      "name": "André Hofman",
+      "club": "Helmondia '55",
+      "source": "https://historiebetaaldvoetbal.nl/leeuwarden/"
+    },
+    {
+      "name": "André Hofman",
+      "club": "SC Enschede",
+      "source": "https://historiebetaaldvoetbal.nl/leeuwarden/"
+    },
+    {
+      "name": "Gerard Velthuis",
+      "club": "Elinkwijk",
+      "source": "https://historiebetaaldvoetbal.nl/oldenzaal/"
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "Tubantia",
+      "source": "https://historiebetaaldvoetbal.nl/oosterparkers/"
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "SC Veendam",
+      "source": "https://historiebetaaldvoetbal.nl/oosterparkers/"
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "Zwartemeer",
+      "source": "https://historiebetaaldvoetbal.nl/oosterparkers/"
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "Be Quick 1887",
+      "source": "https://historiebetaaldvoetbal.nl/oosterparkers/"
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "GRC Groningen",
+      "source": "https://historiebetaaldvoetbal.nl/oosterparkers/"
+    },
+    {
+      "name": "Ad Visser",
+      "club": "DWS/Amsterdam",
+      "source": "https://www.statscrew.com/worldfootball/stats/p-vissead0001"
+    },
+    {
+      "name": "Wim Visser",
+      "club": "GVAV",
+      "source": "https://www.voetbalstats.nl/spelerere.php?persid=26478"
+    },
+    {
+      "name": "Wim Visser",
+      "club": "FC Groningen",
+      "source": "https://www.voetbalstats.nl/spelerere.php?persid=26478"
+    },
+    {
+      "name": "Jan Visser",
+      "club": "AZ",
+      "source": "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc"
+    },
+    {
+      "name": "Karel Sulzle",
+      "club": "Velox",
+      "source": "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "FC Zaanstreek",
+      "source": "https://kfc1910.voetbalassist.nl/1/118/schijnwerpers-op-dick-schouten/"
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "LR Vicenza",
+      "source": "https://historiebetaaldvoetbal.nl/kfc/"
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "DWS",
+      "source": "https://historiebetaaldvoetbal.nl/kfc/"
+    }
+  ],
+  "competitions": {
+    "BVC Amsterdam": [
+      "Eredivisie"
+    ],
+    "Alkmaar '54": [
+      "Eredivisie",
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Baronie": [
+      "Tweede Divisie"
+    ],
+    "DOSKO": [
+      "Tweede Divisie"
+    ],
+    "DHC": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "EBOH": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Emma": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "'t Gooi": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "SC Gooiland": [
+      "Tweede Divisie"
+    ],
+    "Hermes DVS": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "FC Hilversum": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "SC Amersfoort": [
+      "Eerste Divisie"
+    ],
+    "KFC": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Leeuwarden": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "Oldenzaal": [
+      "Tweede Divisie"
+    ],
+    "ONA": [
+      "Tweede Divisie"
+    ],
+    "Oosterparkers": [
+      "Tweede Divisie"
+    ],
+    "RCH": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ],
+    "HVV Helmond": [
+      "Eerste Divisie",
+      "Tweede Divisie"
+    ]
+  },
+  "clubAliases": {
+    "alkmaar ’54": "Alkmaar '54",
+    "alkmaar'54": "Alkmaar '54",
+    "alkmaar ’ 54": "Alkmaar '54",
+    "rkvv baronie": "Baronie",
+    "de baronie": "Baronie",
+    "rkvv brabantia": "Brabantia",
+    "hvv ’t gooi": "'t Gooi",
+    "’t gooi": "'t Gooi",
+    "hvv 't gooi": "'t Gooi",
+    "hermes/dvs": "Hermes DVS",
+    "racing club heemstede": "RCH",
+    "ona gouda": "ONA",
+    "vv oosterparkers": "Oosterparkers",
+    "vv leeuwarden": "Leeuwarden",
+    "vv oldenzaal": "Oldenzaal",
+    "sc emma": "Emma",
+    "kooger football club": "KFC"
+  },
+  "tests": [
+    {
+      "name": "Ferry Mesman",
+      "club": "BVC Amsterdam",
+      "secondClue": "Blauw-Wit",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Ferry Mesman",
+      "club": "Blauw-Wit",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Josje Vonhoff",
+      "club": "BVC Amsterdam",
+      "secondClue": "DWS",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Josje Vonhoff",
+      "club": "DWS",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Joop de Kubber",
+      "club": "BVC Amsterdam",
+      "secondClue": "Girondins de Bordeaux",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Joop de Kubber",
+      "club": "Girondins de Bordeaux",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hans Boskamp",
+      "club": "BVC Amsterdam",
+      "secondClue": "Ajax",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Hans Boskamp",
+      "club": "Ajax",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Hans Boskamp",
+      "club": "DWS/Amsterdam",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Han Tolmeyer",
+      "club": "BVC Amsterdam",
+      "secondClue": "Blauw-Wit",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Han Tolmeyer",
+      "club": "Blauw-Wit",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Loek Feijen",
+      "club": "BVC Amsterdam",
+      "secondClue": "Limburgia",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Loek Feijen",
+      "club": "Limburgia",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cees Kick",
+      "club": "BVC Amsterdam",
+      "secondClue": "De Volewijckers",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cees Kick",
+      "club": "De Volewijckers",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ben Weenink",
+      "club": "BVC Amsterdam",
+      "secondClue": "Brabantia",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Ben Weenink",
+      "club": "Brabantia",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Leen Corbran",
+      "club": "BVC Amsterdam",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Dick Schenkel",
+      "club": "BVC Amsterdam",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Bram Wiertz",
+      "club": "BVC Amsterdam",
+      "secondClue": "DWS",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Bram Wiertz",
+      "club": "DWS",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Smit",
+      "club": "BVC Amsterdam",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Klaas Smit",
+      "club": "Alkmaar '54",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Smit",
+      "club": "DWS",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Smit",
+      "club": "FC Volendam",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Henny van der Vliet",
+      "club": "BVC Amsterdam",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cor Brom",
+      "club": "BVC Amsterdam",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Tonnie Gallis",
+      "club": "BVC Amsterdam",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Herman van Raalte",
+      "club": "BVC Amsterdam",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk van der Sluis",
+      "club": "BVC Amsterdam",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk van der Sluis",
+      "club": "Alkmaar '54",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk Peggeman",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jaap Houtkoper",
+      "club": "Alkmaar '54",
+      "secondClue": "HFC Haarlem",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Nico Wagemaker",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Hein Pitters",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Henk Tijm",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Tibor Lőrincz",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Siem Tijm",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Johan Engelsma",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Nico Kesselaar",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Buis",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Kooge",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "John Fernhout",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Barend van Vliet",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Dirk Kuijper",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Franz Fuchs",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Rudie Michel",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jaap Ramakers",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerard Snabilie",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ben Kabel",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Evert Smit",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Kaas",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cor Blauw",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Schuijt",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk Koelemije",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk Kramer",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hennie van de Zon",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Bertus van Hilten",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Willy de Hond",
+      "club": "Alkmaar '54",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Koos Sins",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Pietje Kas",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jos Kuystermans",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Toon van de Corput",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet van Raak",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hans Gielissen",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Toon Graumans",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ad van Ierssel",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ad Vermolen",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Matty Brouwers",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ad Meulemans",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk van Ierssel",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cees Schoenmakers",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet van de Broek",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Joop van Knijff",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ad Kop",
+      "club": "Baronie",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cor Passier",
+      "club": "DOSKO",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Nijssen",
+      "club": "DOSKO",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Ad Proost",
+      "club": "DOSKO",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jan van de Watering",
+      "club": "DOSKO",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Rinus Bennaars",
+      "club": "DOSKO",
+      "secondClue": "DFC",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Rinus Bennaars",
+      "club": "NOAD",
+      "secondClue": "DFC",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Wim Bennaars",
+      "club": "DOSKO",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Vonk",
+      "club": "DOSKO",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jack Schuurbiers",
+      "club": "DOSKO",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cor Machielsen",
+      "club": "DOSKO",
+      "secondClue": "Blauw-Wit",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cor Machielsen",
+      "club": "Blauw-Wit",
+      "secondClue": "DOSKO",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hein Mollen",
+      "club": "Brabantia",
+      "secondClue": "Brabantia",
+      "distinctClues": false,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Nico van Elderen",
+      "club": "Brabantia",
+      "secondClue": "Willem II",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Albert van Elderen",
+      "club": "Brabantia",
+      "secondClue": "Brabantia",
+      "distinctClues": false,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Tiny van Osch",
+      "club": "Brabantia",
+      "secondClue": "Brabantia",
+      "distinctClues": false,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan Derison",
+      "club": "Brabantia",
+      "secondClue": "Brabantia",
+      "distinctClues": false,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cees Glaudemans",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Boekee",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Joop Fluit",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Dirk Bavelaar",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Leendert Huber",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Nelis Kalden",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Daan den Bleijker",
+      "club": "DHC",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet van Miert",
+      "club": "DHC",
+      "secondClue": "Sparta Rotterdam",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet van Miert",
+      "club": "Sparta Rotterdam",
+      "secondClue": "DHC",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Lagarde",
+      "club": "DHC",
+      "secondClue": "Emma",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Lagarde",
+      "club": "Emma",
+      "secondClue": "DHC",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Lagarde",
+      "club": "SC Enschede",
+      "secondClue": "DHC",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Lagarde",
+      "club": "FC Twente",
+      "secondClue": "DHC",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Bas Hijbeek",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Wim Broere",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Bens",
+      "club": "EBOH",
+      "secondClue": "Feyenoord",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Bens",
+      "club": "Feyenoord",
+      "secondClue": "EBOH",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Arie Hegemans",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Schoon",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hennie Roelevink",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Wietze Smid",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Joop Schnebelie",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Dik van Gilst",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Kees de Jager",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Herman van Kooten",
+      "club": "EBOH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Riet",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Wim van der Starre",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Wim van der Gijp",
+      "club": "Emma",
+      "secondClue": "Sparta Rotterdam",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Wim van der Gijp",
+      "club": "Sparta Rotterdam",
+      "secondClue": "Emma",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Freek van der Gijp",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cor van der Gijp",
+      "club": "Emma",
+      "secondClue": "Feyenoord",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Wim van den Bergh",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Izaak Glimmerveen",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Leo Veldhuis",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jur van der Gijp",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Janus van der Gijp",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Steef Roubos",
+      "club": "Emma",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Wolf",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Wim Cozijn",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Teus van Rheenen",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gert Bals",
+      "club": "'t Gooi",
+      "secondClue": "Ajax",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Luc Flad",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerard Tenninglo",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cees van Wilpen",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk de Zoete",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Joop Klinkenberg",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Theo Buenen",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Barend van Gardingen",
+      "club": "'t Gooi",
+      "secondClue": "Blauw-Wit",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk Waterman",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Piet Burgers",
+      "club": "'t Gooi",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Rinus Schaap",
+      "club": "'t Gooi",
+      "secondClue": "SC Enschede",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Evert Pluim",
+      "club": "'t Gooi",
+      "secondClue": "FC Hilversum",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Evert Pluim",
+      "club": "FC Hilversum",
+      "secondClue": "'t Gooi",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Evert Pluim",
+      "club": "HVC",
+      "secondClue": "'t Gooi",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Theo Hoogeveen",
+      "club": "SC Gooiland",
+      "secondClue": "'t Gooi",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Theo Hoogeveen",
+      "club": "'t Gooi",
+      "secondClue": "SC Gooiland",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Theo Hoogeveen",
+      "club": "DOS",
+      "secondClue": "SC Gooiland",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Mihailo Samardzic",
+      "club": "SC Gooiland",
+      "secondClue": "Blauw-Wit",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Mihailo Samardzic",
+      "club": "Blauw-Wit",
+      "secondClue": "SC Gooiland",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerard Hogenbirk",
+      "club": "SC Gooiland",
+      "secondClue": "FC Hilversum",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Gerard Hogenbirk",
+      "club": "FC Hilversum",
+      "secondClue": "SC Gooiland",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Marcel van der Lugt",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Michael Struik",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Huub Lenz",
+      "club": "SC Gooiland",
+      "secondClue": "DWS",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Bogaard",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Joop Hollak",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Willem Riechelman",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Johan Coster",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Eddie Westbroek",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Arie de Waard",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jaap Hagoort",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Bas Brouwer",
+      "club": "SC Gooiland",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Erwin Sparendam",
+      "club": "SC Gooiland",
+      "secondClue": "Elinkwijk",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Koos van Tamelen",
+      "club": "SC Gooiland",
+      "secondClue": "FC Utrecht",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Wim Adelaar",
+      "club": "SC Gooiland",
+      "secondClue": "Velox",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Frans Overzier",
+      "club": "HVV Helmond",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Theo Spierings",
+      "club": "HVV Helmond",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "Hermes DVS",
+      "secondClue": "Go Ahead Eagles",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "Go Ahead Eagles",
+      "secondClue": "Hermes DVS",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "Lille",
+      "secondClue": "Go Ahead Eagles",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "Telstar",
+      "secondClue": "Go Ahead Eagles",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cees van Kooten",
+      "club": "PEC Zwolle",
+      "secondClue": "Go Ahead Eagles",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Sije Visser",
+      "club": "Hermes DVS",
+      "secondClue": "NEC",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Sije Visser",
+      "club": "NEC",
+      "secondClue": "Hermes DVS",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Dick van Nierop",
+      "club": "Hermes DVS",
+      "secondClue": "Excelsior",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Dick van Nierop",
+      "club": "Excelsior",
+      "secondClue": "Hermes DVS",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ger Bakkes",
+      "club": "Hermes DVS",
+      "secondClue": "SVV",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ger Bakkes",
+      "club": "SVV",
+      "secondClue": "Hermes DVS",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ties van Duppen",
+      "club": "Hermes DVS",
+      "secondClue": "SVV",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ties van Duppen",
+      "club": "SVV",
+      "secondClue": "Hermes DVS",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ton Ruts",
+      "club": "Hermes DVS",
+      "secondClue": "DFC",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ton Ruts",
+      "club": "DFC",
+      "secondClue": "Hermes DVS",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerard Flaes",
+      "club": "Hermes DVS",
+      "secondClue": "DFC",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerard Flaes",
+      "club": "DFC",
+      "secondClue": "Hermes DVS",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Cock van der Tuyn",
+      "club": "Hermes DVS",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Frans Mijnsbergen",
+      "club": "Hermes DVS",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Hans Akkerman",
+      "club": "FC Hilversum",
+      "secondClue": "HVC",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Hans Akkerman",
+      "club": "HVC",
+      "secondClue": "FC Hilversum",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Peter Wiskie",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Eddy Quinet",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Hans van Eikeren",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Leen Vermeulen",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Kees Oudendijk",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Frans van Wegen",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jozef Siahaya",
+      "club": "FC Hilversum",
+      "secondClue": "Elinkwijk",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jozef Siahaya",
+      "club": "Elinkwijk",
+      "secondClue": "FC Hilversum",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hannie Coster",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Chris Levering",
+      "club": "FC Hilversum",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ton van Loon",
+      "club": "SC Amersfoort",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Fillie Kraak",
+      "club": "SC Amersfoort",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Matthias Maiwald",
+      "club": "SC Amersfoort",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "André Hofman",
+      "club": "Leeuwarden",
+      "secondClue": "RFC Roermond",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "André Hofman",
+      "club": "RFC Roermond",
+      "secondClue": "Leeuwarden",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "André Hofman",
+      "club": "Fortuna '54",
+      "secondClue": "Leeuwarden",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "André Hofman",
+      "club": "Helmondia '55",
+      "secondClue": "Leeuwarden",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "André Hofman",
+      "club": "SC Enschede",
+      "secondClue": "Leeuwarden",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerrit Tardy",
+      "club": "Leeuwarden",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Hoekema",
+      "club": "Leeuwarden",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Jaap van Oosten",
+      "club": "Leeuwarden",
+      "secondClue": "GVAV",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Pier Alma",
+      "club": "Leeuwarden",
+      "secondClue": "GVAV",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "André Roosenburg",
+      "club": "Leeuwarden",
+      "secondClue": "Helmondia '55",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerard Velthuis",
+      "club": "Oldenzaal",
+      "secondClue": "Elinkwijk",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Gerard Velthuis",
+      "club": "Elinkwijk",
+      "secondClue": "Oldenzaal",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerrit Kuiper",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Tonnie Pierik",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Gerrit Bovink",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Toon Valks",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Peter Hoomans",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerrit de Leeuw",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Hennie Koopman",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan Velthuis",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerrit Bolink",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Nico van Triest",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Herman Schouwink",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk Rensen",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerrit Jellema",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Johan Beuvink",
+      "club": "Oldenzaal",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Arie Hersche",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Bram Vat",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Adrie Evengroen",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Arie IJsselstein",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerrit Oudshoorn",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Joop Christ",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan Kortlever",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Adrie van den Berg",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Gerard Lingen",
+      "club": "ONA",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "Oosterparkers",
+      "secondClue": "Tubantia",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "Tubantia",
+      "secondClue": "Oosterparkers",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "SC Veendam",
+      "secondClue": "Oosterparkers",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "Zwartemeer",
+      "secondClue": "Oosterparkers",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "Be Quick 1887",
+      "secondClue": "Oosterparkers",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Klaas Snip",
+      "club": "GRC Groningen",
+      "secondClue": "Oosterparkers",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk Duitsch",
+      "club": "Oosterparkers",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Chris Metus",
+      "club": "Oosterparkers",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Johan Neeskens",
+      "club": "RCH",
+      "secondClue": "Ajax",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Louis Biesbrouck",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": true,
+      "ok": true
+    },
+    {
+      "name": "Dicky Meijer",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan Honout",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan Doeselaar",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Aad Eeuwes",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan Dahrs",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Bap van der Voort",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Ulrich Maslo",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Henk Wullems",
+      "club": "RCH",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "senior": false,
+      "ok": true
+    },
+    {
+      "name": "Jan van Houten",
+      "club": "BVC Amsterdam",
+      "senior": true,
+      "id": "VS25938",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Ad Visser",
+      "club": "BVC Amsterdam",
+      "senior": true,
+      "id": "VS25946",
+      "secondClue": "DWS",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Ad Visser",
+      "club": "DWS/Amsterdam",
+      "senior": true,
+      "id": "VS25946",
+      "secondClue": "BVC Amsterdam",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Wim Visser",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "VS26478",
+      "secondClue": "GVAV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Wim Visser",
+      "club": "GVAV",
+      "senior": true,
+      "id": "VS26478",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Wim Visser",
+      "club": "FC Groningen",
+      "senior": true,
+      "id": "VS26478",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Visser",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "VS26477",
+      "secondClue": "AZ",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Visser",
+      "club": "AZ",
+      "senior": true,
+      "id": "VS26477",
+      "secondClue": "Alkmaar '54",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Jan Smidt",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "VS26475",
+      "secondClue": "Eredivisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Arie Koopman",
+      "club": "Alkmaar '54",
+      "senior": true,
+      "id": "FM-HIST-NL-ariekoopman",
+      "secondClue": "HFC Haarlem",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Frans Roelandt",
+      "club": "Baronie",
+      "senior": true,
+      "id": "FM-HIST-NL-R3-fransroelandt",
+      "secondClue": "Tweede Divisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Kees van Ierssel",
+      "club": "Baronie",
+      "senior": true,
+      "id": "LEGEND-KEES-VAN-IERSSEL",
+      "secondClue": "FC Twente",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Karel Jansen",
+      "club": "DHC",
+      "senior": true,
+      "id": "LEGEND-KAREL-JANSEN",
+      "secondClue": "ADO Den Haag",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Ries Fok senior",
+      "club": "EBOH",
+      "senior": false,
+      "id": "FM-HIST-NL-R3-riesfok-senior",
+      "secondClue": "Eerste Divisie",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Karel Sulzle",
+      "club": "SC Gooiland",
+      "senior": false,
+      "id": "FM-HIST-NL-R3-karelsulzle",
+      "secondClue": "Velox",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Karel Sulzle",
+      "club": "Velox",
+      "senior": false,
+      "id": "FM-HIST-NL-R3-karelsulzle",
+      "secondClue": "SC Gooiland",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "KFC",
+      "senior": true,
+      "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+      "secondClue": "AZ",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "FC Zaanstreek",
+      "senior": true,
+      "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+      "secondClue": "AZ",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Dick Schouten",
+      "club": "AZ",
+      "senior": true,
+      "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+      "secondClue": "KFC",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "KFC",
+      "senior": true,
+      "id": "FM-PSV-HIST-pietkruiver",
+      "secondClue": "PSV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "LR Vicenza",
+      "senior": true,
+      "id": "FM-PSV-HIST-pietkruiver",
+      "secondClue": "PSV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Piet Kruiver",
+      "club": "DWS",
+      "senior": true,
+      "id": "FM-PSV-HIST-pietkruiver",
+      "secondClue": "PSV",
+      "distinctClues": true,
+      "ok": true
+    },
+    {
+      "name": "Nico van Elderen",
+      "club": "Brabantia",
+      "senior": true,
+      "id": "FM-NL-HIST-05fa26e8d65284e7",
+      "secondClue": "Willem II",
+      "distinctClues": true,
+      "ok": true
+    }
+  ],
+  "aliasTests": [
+    {
+      "name": "Josje Vonhoff",
+      "alias": "Jos Vonhof",
+      "ok": true
+    },
+    {
+      "name": "Josje Vonhoff",
+      "alias": "Jos Vonhoff",
+      "ok": true
+    },
+    {
+      "name": "Han Tolmeyer",
+      "alias": "Han Tolmeijer",
+      "ok": true
+    },
+    {
+      "name": "Han Tolmeyer",
+      "alias": "Hannie Tolmeijer",
+      "ok": true
+    },
+    {
+      "name": "Cees Kick",
+      "alias": "Kees Kick",
+      "ok": true
+    },
+    {
+      "name": "Klaas Smit",
+      "alias": "Klaas 'Kip' Smit",
+      "ok": true
+    },
+    {
+      "name": "Henk Peggeman",
+      "alias": "Henk 'Bas' Peggeman",
+      "ok": true
+    },
+    {
+      "name": "Henk Peggeman",
+      "alias": "Bas Peggeman",
+      "ok": true
+    },
+    {
+      "name": "Louis Biesbrouck",
+      "alias": "Loek Biesbrouck",
+      "ok": true
+    },
+    {
+      "name": "Ries Fok senior",
+      "alias": "Ries Fok sr.",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "De lijst bevat alleen in geraadpleegde bronnen genoemde spelers. Seizoensoverzichten zijn onvolledig; clubperioden niet voor iedere club exact vastgesteld.",
+    "match = individuele wedstrijd of expliciete wedstrijdgegevens; photo = elftalfoto, career = loopbaan of selectie. Foto/loopbaangegevens niet automatisch als individueel senioroptreden gemarkeerd.",
+    "Clubcompetities volgens bestaande FootballMind-clubregel; Brabantia niet gekoppeld aan latere divisies. HVV Helmond en KFC aangevuld met historische divisies.",
+    "Tests met één beschikbare clue gebruiken dezelfde club aan beide zijden; dat is geen volledige twee-clubcombinatie.",
+    "Oude drie identiteitsvragen zijn ongewijzigd. Dubbele Piet Kruiver gecorrigeerd op basis van clubhistorie; oude bron-ID behouden.",
+    "Geen code of vormgeving aangepast; live publicatie afzonderlijk controleren."
+  ],
+  "sourceCorrections": [
+    {
+      "name": "Carol Schuurman",
+      "excludedClub": "Alkmaar '54",
+      "reason": "ADO-speler, tegenstander van Alkmaar",
+      "sources": [
+        "https://www.adostats.nl/wedstrijd-details/001369/1956-11-25-alkmaar-54-a-d-o-",
+        "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=2606&persid=457"
+      ]
+    }
+  ],
+  "competitionSources": {
+    "HVV Helmond": [
+      "https://www.volendamvoetbalhistorie.nl/statistieken-per-tegenstander/hvv-helmond/",
+      "https://historiebetaaldvoetbal.nl/helmond/"
+    ],
+    "KFC": [
+      "https://historiebetaaldvoetbal.nl/kfc/"
+    ]
+  },
+  "followUp": {
+    "resolved": [
+      {
+        "club": "BVC Amsterdam",
+        "name": "Jan van Houten",
+        "id": "VS25938",
+        "clubs": [
+          "BVC Amsterdam"
+        ],
+        "sources": [
+          "https://www.voetbalstats.nl/spelerrefere.php?refpersid=25009&spelerpersid=25938"
+        ]
+      },
+      {
+        "club": "BVC Amsterdam",
+        "name": "Ad Visser",
+        "id": "VS25946",
+        "clubs": [
+          "BVC Amsterdam",
+          "DWS/Amsterdam"
+        ],
+        "sources": [
+          "https://www.statscrew.com/worldfootball/stats/p-vissead0001",
+          "https://www.voetbalstats.nl/spelerere.php?persid=25946"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Wim Visser",
+        "id": "VS26478",
+        "clubs": [
+          "Alkmaar '54",
+          "GVAV",
+          "FC Groningen"
+        ],
+        "sources": [
+          "https://www.voetbalstats.nl/spelerere.php?persid=26478"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Jan Visser",
+        "id": "VS26477",
+        "clubs": [
+          "Alkmaar '54",
+          "AZ"
+        ],
+        "sources": [
+          "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc",
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=160&persid=26477"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Jan Smidt",
+        "id": "VS26475",
+        "clubs": [
+          "Alkmaar '54"
+        ],
+        "sources": [
+          "https://www.voetbalstats.nl/spelercluberetegen.php?clubid=43&persid=26475",
+          "https://www.vanalkmaardevictorie.nl/az-game/01-05-1960-alkmaar-shs"
+        ]
+      },
+      {
+        "club": "Alkmaar '54",
+        "name": "Arie Koopman",
+        "id": "FM-HIST-NL-ariekoopman",
+        "clubs": [
+          "Alkmaar '54"
+        ],
+        "existing": true,
+        "sources": [
+          "https://flessenpostuitegmond.nl/voetbalplaatjes-verzamelen/",
+          "https://www.vanalkmaardevictorie.nl/az-game/14-08-1960-alkmaar-zfc"
+        ]
+      },
+      {
+        "club": "Baronie",
+        "name": "Frans Roelandt",
+        "id": "FM-HIST-NL-R3-fransroelandt",
+        "clubs": [
+          "Baronie"
+        ],
+        "sources": [
+          "https://vvbaronie.nl/im-frans-roelandt/"
+        ]
+      },
+      {
+        "club": "Baronie",
+        "name": "Kees van Ierssel",
+        "pendingName": "Cees van Ierssel",
+        "id": "LEGEND-KEES-VAN-IERSSEL",
+        "clubs": [
+          "Baronie"
+        ],
+        "existing": true,
+        "sources": [
+          "https://www.twenteinsite.nl/fc-twente-nieuws/het-fc-twente-alfabet-f-tm-k"
+        ],
+        "note": "Kees bevestigd bij Baronie; Cees niet als alias toegevoegd."
+      },
+      {
+        "club": "DHC",
+        "name": "Karel Jansen",
+        "id": "LEGEND-KAREL-JANSEN",
+        "clubs": [
+          "DHC"
+        ],
+        "existing": true,
+        "sources": [
+          "https://www.vi.nl/nieuws/karel-jansen-rode-rakker-en-godfather",
+          "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/overig/2161-nieuwe-prijzen-tijdens-internationaal-jeugdtoernooi"
+        ]
+      },
+      {
+        "club": "EBOH",
+        "name": "Ries Fok senior",
+        "pendingName": "Ries Fok",
+        "id": "FM-HIST-NL-R3-riesfok-senior",
+        "clubs": [
+          "EBOH"
+        ],
+        "aliases": [
+          "Ries Fok sr."
+        ],
+        "separate": true,
+        "sources": [
+          "https://eboh.nl/tien-jubilarissen-in-het-zonnetje/",
+          "https://historiebetaaldvoetbal.nl/eboh/"
+        ],
+        "note": "Oudere speler; zoon geboren in 1969. Eerste elftal op historische foto; geen individuele wedstrijdstatistiek.",
+        "senior": []
+      },
+      {
+        "club": "SC Gooiland",
+        "name": "Karel Sulzle",
+        "id": "FM-HIST-NL-R3-karelsulzle",
+        "clubs": [
+          "SC Gooiland",
+          "Velox"
+        ],
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/sc-gooiland/"
+        ],
+        "senior": [],
+        "note": "Fotobijschrift noemt ex-Velox; andere spelling niet als alias toegevoegd."
+      },
+      {
+        "club": "KFC",
+        "name": "Dick Schouten",
+        "id": "FM-NL-HIST-b0b3c65fd1ac9ed4",
+        "clubs": [
+          "KFC",
+          "FC Zaanstreek",
+          "AZ"
+        ],
+        "existing": true,
+        "sources": [
+          "https://kfc1910.voetbalassist.nl/1/118/schijnwerpers-op-dick-schouten/",
+          "https://www.azmuseum.nl/?p=3349"
+        ]
+      },
+      {
+        "club": "KFC",
+        "name": "Piet Kruiver",
+        "id": "FM-PSV-HIST-pietkruiver",
+        "clubs": [
+          "KFC",
+          "LR Vicenza",
+          "DWS"
+        ],
+        "existing": true,
+        "sources": [
+          "https://historiebetaaldvoetbal.nl/kfc/",
+          "https://www.nporadio5.nl/nieuws/adres-onbekend/adbf0a8e-9672-4ae9-b8d2-498edc64ad1a/nabestaanden-van-piet-kruiver"
+        ]
+      }
+    ],
+    "mergedDuplicate": {
+      "name": "Piet Kruiver",
+      "canonicalId": "FM-PSV-HIST-pietkruiver",
+      "previousId": "FM-EREDIVISIE-TOP-piet-kruiver",
+      "sources": [
+        "https://historiebetaaldvoetbal.nl/kfc/",
+        "https://www.nporadio5.nl/nieuws/adres-onbekend/adbf0a8e-9672-4ae9-b8d2-498edc64ad1a/nabestaanden-van-piet-kruiver"
+      ]
+    },
+    "notes": [
+      "Cees van Ierssel: Kees is bevestigd bij Baronie; exacte roepnaam Cees onbewezen.",
+      "Ries Fok senior onderscheiden van zoon; historische foto, geen individuele wedstrijdstatistiek."
+    ]
+  }
+}

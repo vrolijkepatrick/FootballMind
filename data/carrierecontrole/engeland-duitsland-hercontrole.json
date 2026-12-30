@@ -1,0 +1,3209 @@
+[
+  {
+    "id": "FM-legend-92669",
+    "name": "Eric Maxim Choupo-Moting",
+    "club": "Bayern München",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-HEIKO-WESTERMANN",
+    "name": "Heiko Westermann",
+    "club": "Hamburger SV",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-IVICA-OLIC",
+    "name": "Ivica Olić",
+    "club": "Hamburger SV",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-MARCUS-BERG",
+    "name": "Marcus Berg",
+    "club": "Hamburger SV",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-MEDHI-BENATIA",
+    "name": "Medhi Benatia",
+    "club": "Bayern München",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-RENE-ADLER",
+    "name": "René Adler",
+    "club": "Hamburger SV",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-SEBASTIAN-KEHL",
+    "name": "Sebastian Kehl",
+    "club": "Borussia Dortmund",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-SON-HEUNG-MIN",
+    "name": "Son Heung-min",
+    "club": "Bayer Leverkusen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-SVEN-BENDER",
+    "name": "Sven Bender",
+    "club": "Borussia Dortmund",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "LEGEND-SVEN-BENDER",
+    "name": "Sven Bender",
+    "club": "Bayer Leverkusen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM101449",
+    "name": "Karl-Heinz Lappe",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM106265",
+    "name": "Simon Handle",
+    "club": "FC Viktoria Köln",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM1077",
+    "name": "Michael Thurk",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM114441",
+    "name": "Johannes Reichert",
+    "club": "SSV Ulm 1846",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM115210",
+    "name": "Lucas Röser",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM116272",
+    "name": "Benedikt Röcker",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM117469",
+    "name": "Pawel Olkowski",
+    "club": "1.FC Köln",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM119037",
+    "name": "Philipp Hofmann",
+    "club": "Karlsruher SC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM119037",
+    "name": "Philipp Hofmann",
+    "club": "Eintracht Braunschweig",
+    "status": "held; no independent ID+DOB match",
+    "newClub": true
+  },
+  {
+    "id": "TM120189",
+    "name": "Nikola Dovedan",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM120301",
+    "name": "Maximilian Thiel",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM122827",
+    "name": "Philip Türpitz",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM122827",
+    "name": "Philip Türpitz",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM123683",
+    "name": "Jóan Símun Edmundsson",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM124338",
+    "name": "Robert Herrmann",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM124402",
+    "name": "Erich Berko",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM136641",
+    "name": "Dimitrios Diamantakos",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM146096",
+    "name": "Federico Palacios",
+    "club": "Jahn Regensburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": true
+  },
+  {
+    "id": "TM146096",
+    "name": "Federico Palacios",
+    "club": "MSV Duisburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM1467",
+    "name": "Gaetano Manno",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM148824",
+    "name": "Soma Novothny",
+    "club": "VfL Bochum",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM149265",
+    "name": "Paterson Chato",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM151111",
+    "name": "Benjamin Girth",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM1519",
+    "name": "Angelos Charisteas",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM152317",
+    "name": "Manuel Prietl",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM152457",
+    "name": "Sebastian Mai",
+    "club": "MSV Duisburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM153198",
+    "name": "Damian Roßbach",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM153910",
+    "name": "Yannik Jaeschke",
+    "club": "TSV Havelse",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM154110",
+    "name": "Michel Niemeyer",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM154853",
+    "name": "Marcel Bär",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM154980",
+    "name": "Moritz Fritz",
+    "club": "Viktoria Köln",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM158312",
+    "name": "Pascal Sohm",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM158312",
+    "name": "Pascal Sohm",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM158312",
+    "name": "Pascal Sohm",
+    "club": "Waldhof Mannheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": true
+  },
+  {
+    "id": "TM158360",
+    "name": "Nico Neidhart",
+    "club": "FC Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM158805",
+    "name": "Yannick Deichmann",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM160740",
+    "name": "Ben Halloran",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM16143",
+    "name": "Seyi Olajengbesi",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM164767",
+    "name": "Felix Lohkemper",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM164767",
+    "name": "Felix Lohkemper",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM167042",
+    "name": "Cenk Şahin",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM17443",
+    "name": "Dominik Schmidt",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM174856",
+    "name": "Thorsten Röcher",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM17733",
+    "name": "Daniel Gordon",
+    "club": "Karlsruher SC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM17902",
+    "name": "Halil Savran",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM17902",
+    "name": "Halil Savran",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM18684",
+    "name": "Marc Schnatterer",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM189142",
+    "name": "Bashkim Ajdini",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM193025",
+    "name": "Moritz Heyer",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM19340",
+    "name": "Bastian Schulz",
+    "club": "RB Leipzig",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM195049",
+    "name": "Michael Eberwein",
+    "club": "Fortuna Köln",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM195049",
+    "name": "Michael Eberwein",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM195720",
+    "name": "Daniel Steininger",
+    "club": "Greuther Fürth",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM196139",
+    "name": "Robert Glatzel",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM196146",
+    "name": "Kasim Rabihic",
+    "club": "1.FC Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM196843",
+    "name": "Merveille Biankadi",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM202604",
+    "name": "Sven Köhler",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM20444",
+    "name": "Tobias Weis",
+    "club": "TSG Hoffenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM2050",
+    "name": "Nelson Valdez",
+    "club": "Bor. Dortmund",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM206906",
+    "name": "Dominik Baumgartner",
+    "club": "VfL Bochum",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM216804",
+    "name": "Joakim Nilsson",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM223572",
+    "name": "Kai Pröger",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM228953",
+    "name": "Richard Neudecker",
+    "club": "1.FC Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM229991",
+    "name": "Luca Schnellbacher",
+    "club": "SV Elversberg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM231378",
+    "name": "Timo Letschert",
+    "club": "Hamburger SV",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM231590",
+    "name": "Braydon Manu",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM23566",
+    "name": "Marco Hartmann",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM244997",
+    "name": "Arne Sicker",
+    "club": "MSV Duisburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM250945",
+    "name": "Heinz Mörschel",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM254944",
+    "name": "Tunay Deniz",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM254955",
+    "name": "Kwadwo Duah",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM258108",
+    "name": "Philipp Maier",
+    "club": "SSV Ulm 1846",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM259849",
+    "name": "Aleksandr Zhirov",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM260546",
+    "name": "Robert Zietarski",
+    "club": "VfB Oldenburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM26171",
+    "name": "Mike Wunderlich",
+    "club": "Viktoria Köln",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM267035",
+    "name": "Jannes Vollert",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM26825",
+    "name": "Edson Buddle",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM269171",
+    "name": "Gökhan Gül",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM27033",
+    "name": "Zlatko Janjic",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM271743",
+    "name": "Henk Veerman",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM272706",
+    "name": "James Lawrence",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM273054",
+    "name": "Vincent Vermeij",
+    "club": "MSV Duisburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM273551",
+    "name": "Hilal El-Helwe",
+    "club": "SV Meppen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM274681",
+    "name": "Nico Hug",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM279064",
+    "name": "Nils Seufert",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM279064",
+    "name": "Nils Seufert",
+    "club": "Greuther Fürth",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM284058",
+    "name": "Kai Brünker",
+    "club": "1.FC Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM288340",
+    "name": "Phillip Tietz",
+    "club": "Union Berlin",
+    "status": "held; no independent ID+DOB match",
+    "newClub": true
+  },
+  {
+    "id": "TM288340",
+    "name": "Phillip Tietz",
+    "club": "Darmstadt 98",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM294534",
+    "name": "Janni Serra",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM294534",
+    "name": "Janni Serra",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM294701",
+    "name": "Kianz Froese",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM297583",
+    "name": "Woo-yeong Jeong",
+    "club": "Bayern München",
+    "status": "held; no independent ID+DOB match",
+    "newClub": true
+  },
+  {
+    "id": "TM300334",
+    "name": "Aygün Yildirim",
+    "club": "SC Verl",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM300334",
+    "name": "Aygün Yildirim",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM307052",
+    "name": "Masaya Okugawa",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM307052",
+    "name": "Masaya Okugawa",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM307509",
+    "name": "Christoph Kobald",
+    "club": "Karlsruher SC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM312378",
+    "name": "Phil Halbauer",
+    "club": "Energie Cottbus",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM31705",
+    "name": "Nils-Ole Book",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM317740",
+    "name": "Florian Krüger",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM317740",
+    "name": "Florian Krüger",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM322081",
+    "name": "Robin Scheu",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM324851",
+    "name": "Christoph Daferner",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM324851",
+    "name": "Christoph Daferner",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM32950",
+    "name": "Amaury Bischoff",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM331515",
+    "name": "Jannik Mause",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM332624",
+    "name": "Kai Klefisch",
+    "club": "SC Paderborn",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM333516",
+    "name": "Sebastian Vasiliadis",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM33416",
+    "name": "Marcus Piossek",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM334999",
+    "name": "Finn Becker",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM335998",
+    "name": "Dominik Becker",
+    "club": "Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM336",
+    "name": "Pál Dárdai",
+    "club": "Hertha BSC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM336974",
+    "name": "Makana Baku",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM33837",
+    "name": "Daniel Frahn",
+    "club": "RB Leipzig",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM338879",
+    "name": "Kevin Lankford",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM339057",
+    "name": "Luca Marseiler",
+    "club": "Viktoria Köln",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM342702",
+    "name": "Michel Vlap",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM35494",
+    "name": "Michael Görlitz",
+    "club": "FSV Frankfurt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM356325",
+    "name": "Leon Schneider",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM360113",
+    "name": "Mats Facklam",
+    "club": "VfB Lübeck",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM3679",
+    "name": "Robert Paul",
+    "club": "Babelsberg 03",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM369888",
+    "name": "Jannis Heuer",
+    "club": "SC Paderborn",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM369895",
+    "name": "Osman Atilgan",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM377387",
+    "name": "Sergio Córdova",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM378424",
+    "name": "Sebastian Klaas",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM38040",
+    "name": "Josip Landeka",
+    "club": "Chemnitzer FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM3816",
+    "name": "Sofian Chahed",
+    "club": "Hannover 96",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM383362",
+    "name": "Enzo Leopold",
+    "club": "Hannover 96",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM38378",
+    "name": "David Blacha",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM38378",
+    "name": "David Blacha",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM38765",
+    "name": "Anton Fink",
+    "club": "Chemnitzer FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM38765",
+    "name": "Anton Fink",
+    "club": "Karlsruher SC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM388409",
+    "name": "Philipp Sander",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM388409",
+    "name": "Philipp Sander",
+    "club": "SC Verl",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM392133",
+    "name": "Tom Gaal",
+    "club": "SSV Ulm 1846",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM392139",
+    "name": "Sebastian Müller",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM392139",
+    "name": "Sebastian Müller",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM39240",
+    "name": "Dennis Daube",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM39396",
+    "name": "Christian Beck",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM39921",
+    "name": "Nicolas Farina",
+    "club": "Energie Cottbus",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM403899",
+    "name": "Eric Hottmann",
+    "club": "SSV Jahn Regensburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM411134",
+    "name": "Malik Batmaz",
+    "club": "Preußen Münster",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM412935",
+    "name": "Immanuel Pherai",
+    "club": "Bor. Dortmund",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM41541",
+    "name": "Danny Blum",
+    "club": "Karlsruher SC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM422052",
+    "name": "Tom Baumgart",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM42230",
+    "name": "Daniel Keita-Ruel",
+    "club": "Greuther Fürth",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM42230",
+    "name": "Daniel Keita-Ruel",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM425283",
+    "name": "Lars Lokotsch",
+    "club": "FSV Zwickau",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM425283",
+    "name": "Lars Lokotsch",
+    "club": "SC Verl",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM4315",
+    "name": "John Heitinga",
+    "club": "Hertha BSC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM433388",
+    "name": "Matej Maglica",
+    "club": "VfB Stuttgart",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM440386",
+    "name": "Maximilian Rohr",
+    "club": "Carl Zeiss Jena",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM44299",
+    "name": "Marvin Knoll",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM446625",
+    "name": "Alexander Nollenberger",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM447797",
+    "name": "Marvin Senger",
+    "club": "MSV Duisburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM448027",
+    "name": "Florian Kleinhansl",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM451380",
+    "name": "Berkan Taz",
+    "club": "SC Verl",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM451403",
+    "name": "Laurenz Dehl",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM453121",
+    "name": "Koen Kostons",
+    "club": "SC Paderborn",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM456535",
+    "name": "Agustín Rogel",
+    "club": "Hertha BSC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM45677",
+    "name": "Julian Börner",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM45734",
+    "name": "Nico Granatowski",
+    "club": "SV Meppen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM45734",
+    "name": "Nico Granatowski",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM45734",
+    "name": "Nico Granatowski",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM467426",
+    "name": "Dennis Borkowski",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM470038",
+    "name": "Ransford Königsdörffer",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM471055",
+    "name": "Marvin Pieringer",
+    "club": "SC Paderborn",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM47710",
+    "name": "Jaroslaw Lindner",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM477109",
+    "name": "Bryan Lasme",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM47942",
+    "name": "Patrick Mayer",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM485546",
+    "name": "Matt Penney",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM489363",
+    "name": "Tarik Gözüsirin",
+    "club": "VfB Lübeck",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM49681",
+    "name": "Aykut Öztürk",
+    "club": "Rot-Weiß Erfurt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM49821",
+    "name": "Aziz Bouhaddouz",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM49821",
+    "name": "Aziz Bouhaddouz",
+    "club": "MSV Duisburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM504147",
+    "name": "George Bello",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM505983",
+    "name": "Lucas Falcão",
+    "club": "Viktoria Berlin",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM50600",
+    "name": "Marc Lorenz",
+    "club": "Karlsruher SC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM51791",
+    "name": "Fabian Bäcker",
+    "club": "Borussia Mönchengladbach",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM519872",
+    "name": "Livan Burcu",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM521928",
+    "name": "Luca Sirch",
+    "club": "1.FC Kaiserslautern",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM521933",
+    "name": "Julian Kügel",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM524290",
+    "name": "Fisnik Asllani",
+    "club": "SV Elversberg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM53521",
+    "name": "Pascal Testroet",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM53681",
+    "name": "Marc Rzatkowski",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM54238",
+    "name": "Steffen Puttkammer",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM54238",
+    "name": "Steffen Puttkammer",
+    "club": "SV Meppen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM557205",
+    "name": "Simon Stehle",
+    "club": "Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM5586",
+    "name": "Anthar Yahia",
+    "club": "VfL Bochum",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM56502",
+    "name": "Smail Morabit",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM56554",
+    "name": "Davy Frick",
+    "club": "FSV Zwickau",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM569033",
+    "name": "Armindo Sieb",
+    "club": "Greuther Fürth",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM56969",
+    "name": "Marcel Gaus",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM56969",
+    "name": "Marcel Gaus",
+    "club": "Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM57598",
+    "name": "Klaus Gjasula",
+    "club": "1. FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": true
+  },
+  {
+    "id": "TM580612",
+    "name": "Benjamin Kanuric",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM583767",
+    "name": "Semir Telalovic",
+    "club": "SSV Ulm 1846",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM59176",
+    "name": "Nils Miatke",
+    "club": "FSV Zwickau",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM594724",
+    "name": "Sean Seitz",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM598575",
+    "name": "Joshua Schwirten",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM602796",
+    "name": "Filip Bilbija",
+    "club": "Hamburger SV",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM602796",
+    "name": "Filip Bilbija",
+    "club": "SC Paderborn",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM605242",
+    "name": "Monju Momuluh",
+    "club": "Hannover 96",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM608832",
+    "name": "Merlin Röhl",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM6522",
+    "name": "Dominic Peitz",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM6522",
+    "name": "Dominic Peitz",
+    "club": "Karlsruher SC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM67407",
+    "name": "Andrew Wooten",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM675921",
+    "name": "Noel Eichinger",
+    "club": "FSV Zwickau",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM68574",
+    "name": "Chong Tese",
+    "club": "VfL Bochum",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM69392",
+    "name": "Adriano Grimaldi",
+    "club": "Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM694132",
+    "name": "Mattes Hansen",
+    "club": "SC Paderborn",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM696142",
+    "name": "David Kubatta",
+    "club": "Viktoria Köln",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM697144",
+    "name": "Burak İnce",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM719927",
+    "name": "Javier Hernández",
+    "club": "Bayer Leverkusen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM72094",
+    "name": "Christopher Buchtmann",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM729097",
+    "name": "Philipp Müller",
+    "club": "Greuther Fürth",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM75295",
+    "name": "John Verhoek",
+    "club": "FC St. Pauli",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM75295",
+    "name": "John Verhoek",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM75295",
+    "name": "John Verhoek",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM76143",
+    "name": "Sören Bertram",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM76630",
+    "name": "Dennis Chessa",
+    "club": "SSV Ulm 1846",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM777",
+    "name": "Stefan Leitl",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM77815",
+    "name": "Yannis Becker",
+    "club": "Viktoria Berlin",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM78339",
+    "name": "Rafal Gikiewicz",
+    "club": "SC Freiburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM78339",
+    "name": "Rafal Gikiewicz",
+    "club": "Union Berlin",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM78339",
+    "name": "Rafal Gikiewicz",
+    "club": "FC Augsburg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM79822",
+    "name": "Alexander Riemann",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM80007",
+    "name": "Clemens Fandrich",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM80059",
+    "name": "Serdar Dursun",
+    "club": "Darmstadt 98",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM809498",
+    "name": "Luca Kerber",
+    "club": "Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM81694",
+    "name": "Konstantin Kerschbaumer",
+    "club": "Heidenheim",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM83415",
+    "name": "Christian Bickel",
+    "club": "Hansa Rostock",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM83707",
+    "name": "Manfred Starke",
+    "club": "FSV Zwickau",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM84456",
+    "name": "Maurice Trapp",
+    "club": "Chemnitzer FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM84456",
+    "name": "Maurice Trapp",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM85000",
+    "name": "Cebio Soukou",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM85298",
+    "name": "Alexander Mühling",
+    "club": "Holstein Kiel",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM86030",
+    "name": "Kacper Przybylko",
+    "club": "Greuther Fürth",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM86156",
+    "name": "Rico Benatelli",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM8639",
+    "name": "Sören Brandy",
+    "club": "Union Berlin",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM91280",
+    "name": "Boné Uaferro",
+    "club": "Saarbrücken",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM93586",
+    "name": "Julius Biada",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM93637",
+    "name": "Mario Engels",
+    "club": "SV Sandhausen",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM93649",
+    "name": "Jannis Nikolaou",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM93806",
+    "name": "Björn Jopek",
+    "club": "Hallescher FC",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM93837",
+    "name": "Tom Weilandt",
+    "club": "VfL Bochum",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM94637",
+    "name": "Pascal Breier",
+    "club": "VfB Lübeck",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM950091",
+    "name": "Stefanos Tzimas",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM97241",
+    "name": "Victor Pálsson",
+    "club": "Darmstadt 98",
+    "status": "held; no independent ID+DOB match",
+    "newClub": false
+  },
+  {
+    "id": "TM102226",
+    "name": "Thorgan Hazard",
+    "club": "Hannover 96",
+    "status": "rejected: confirmed other club, opponent is not career club",
+    "newClub": true,
+    "source": "https://datencenter.dfb.de/datencenter/bundesliga/2018-2019/12-spieltag/borussia-moenchengladbach-hannover-96-2261281"
+  },
+  {
+    "id": "TM103064",
+    "name": "Terrence Boyd",
+    "club": "1. FC Kaiserslautern",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM103064",
+    "name": "Terrence Boyd",
+    "club": "Hallescher FC",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM103064",
+    "name": "Terrence Boyd",
+    "club": "SV Waldhof Mannheim",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM108198",
+    "name": "Sebastian Ernst",
+    "club": "Greuther Fürth",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM110852",
+    "name": "Waldemar Sobota",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM110885",
+    "name": "Florian Ballas",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM112617",
+    "name": "Philip Heise",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM112617",
+    "name": "Philip Heise",
+    "club": "Preußen Münster",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM112617",
+    "name": "Philip Heise",
+    "club": "Heidenheim",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM112935",
+    "name": "Mark Uth",
+    "club": "RB Leipzig",
+    "status": "rejected: confirmed other club, opponent is not career club",
+    "newClub": true,
+    "source": "https://datencenter.dfb.de/en/data-center/bundesliga/2017-2018/31-matchday/rb-leipzig-1899-hoffenheim-2249047"
+  },
+  {
+    "id": "TM116088",
+    "name": "Marius Bülter",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM117432",
+    "name": "Kevin Behrens",
+    "club": "SV Sandhausen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM118397",
+    "name": "Alessandro Schöpf",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM119120",
+    "name": "Robert Leipertz",
+    "club": "Heidenheim",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM119581",
+    "name": "Marvin Wanitzek",
+    "club": "Karlsruher SC",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 9795
+  },
+  {
+    "id": "TM120205",
+    "name": "Michael Gregoritsch",
+    "club": "VfL Bochum",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM12142",
+    "name": "Michel Bastos",
+    "club": "Schalke 04",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 5620
+  },
+  {
+    "id": "TM122676",
+    "name": "Robert Zulj",
+    "club": "Union Berlin",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM124517",
+    "name": "Sebastian Kerk",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM125103",
+    "name": "Marvin Ducksch",
+    "club": "Holstein Kiel",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM125103",
+    "name": "Marvin Ducksch",
+    "club": "Hannover 96",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM125614",
+    "name": "Sargis Adamyan",
+    "club": "Jahn Regensburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM129688",
+    "name": "Ryo Miyaichi",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM131561",
+    "name": "Thomas Pledl",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM136181",
+    "name": "Havard Nielsen",
+    "club": "Hannover 96",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 9852
+  },
+  {
+    "id": "TM1381",
+    "name": "Maik Franz",
+    "club": "Eintracht Frankfurt",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 4534
+  },
+  {
+    "id": "TM147038",
+    "name": "Cédric Brunner",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM147043",
+    "name": "Michael Frey",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM147359",
+    "name": "Jeremy Dudziak",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM151636",
+    "name": "Marlon Ritter",
+    "club": "1.FC Kaiserslautern",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM153555",
+    "name": "Sebastian Griesbeck",
+    "club": "Heidenheim",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM153628",
+    "name": "Lukas Fröde",
+    "club": "MSV Duisburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM153664",
+    "name": "Khaled Narey",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM154396",
+    "name": "Danilo Soares",
+    "club": "Union Berlin",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM1565",
+    "name": "Alexander Meier",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM1568",
+    "name": "Stefan Reisinger",
+    "club": "SC Freiburg",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 4530
+  },
+  {
+    "id": "TM157927",
+    "name": "Sebastian Stolze",
+    "club": "SSV Jahn Regensburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM159088",
+    "name": "Robert Andrich",
+    "club": "Heidenheim",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM161072",
+    "name": "Baris Atik",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM161072",
+    "name": "Baris Atik",
+    "club": "1.FC Magdeburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM161204",
+    "name": "Julian Green",
+    "club": "VfB Stuttgart",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM16311",
+    "name": "Rouwen Hennings",
+    "club": "Karlsruher SC",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM16520",
+    "name": "Marco Russ",
+    "club": "VfL Wolfsburg",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 5143
+  },
+  {
+    "id": "TM170527",
+    "name": "Timo Werner",
+    "club": "FC Augsburg",
+    "status": "rejected: confirmed other club, opponent is not career club",
+    "newClub": true,
+    "source": "https://www.national-football-teams.com/player/67490/Timo_Werner.html"
+  },
+  {
+    "id": "TM170527",
+    "name": "Timo Werner",
+    "club": "Borussia Mönchengladbach",
+    "status": "rejected: confirmed other club, opponent is not career club",
+    "newClub": true,
+    "source": "https://www.national-football-teams.com/player/67490/Timo_Werner.html"
+  },
+  {
+    "id": "TM171167",
+    "name": "Jairo Samperio",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM173491",
+    "name": "Joel Pohjanpalo",
+    "club": "Hertha BSC",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM173491",
+    "name": "Joel Pohjanpalo",
+    "club": "F. Düsseldorf",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM173491",
+    "name": "Joel Pohjanpalo",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM175709",
+    "name": "Stefan Thesker",
+    "club": "Holstein Kiel",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM179635",
+    "name": "Philipp Förster",
+    "club": "SV Sandhausen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM179635",
+    "name": "Philipp Förster",
+    "club": "Darmstadt 98",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM183780",
+    "name": "Paul Seguin",
+    "club": "Schalke 04",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM185699",
+    "name": "Tim Leibold",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM186988",
+    "name": "Sven Michel",
+    "club": "Energie Cottbus",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM187105",
+    "name": "Mike van der Hoorn",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM18833",
+    "name": "Tim Hoogland",
+    "club": "1.FSV Mainz 05",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM189073",
+    "name": "Marcel Hartel",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM189073",
+    "name": "Marcel Hartel",
+    "club": "Union Berlin",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM192266",
+    "name": "Tolcay Cigerci",
+    "club": "Viktoria Berlin",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM192266",
+    "name": "Tolcay Cigerci",
+    "club": "Energie Cottbus",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 10103
+  },
+  {
+    "id": "TM195782",
+    "name": "Felix Platte",
+    "club": "SC Paderborn",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM196815",
+    "name": "Joshua Mees",
+    "club": "Preußen Münster",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 9795
+  },
+  {
+    "id": "TM196834",
+    "name": "David Kinsombi",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM205544",
+    "name": "Niklas Hauptmann",
+    "club": "Dynamo Dresden",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 9798
+  },
+  {
+    "id": "TM205760",
+    "name": "Alexander Jeremejeff",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM207597",
+    "name": "Cedric Teuchert",
+    "club": "Hannover 96",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM209686",
+    "name": "Ahmet Arslan",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM21060",
+    "name": "Martin Latka",
+    "club": "F. Düsseldorf",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM227078",
+    "name": "Lukas Boeder",
+    "club": "Saarbrücken",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM227102",
+    "name": "Fabian Reese",
+    "club": "Holstein Kiel",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM227102",
+    "name": "Fabian Reese",
+    "club": "Hertha BSC",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM232320",
+    "name": "Atakan Karazor",
+    "club": "Holstein Kiel",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM236986",
+    "name": "Thore Jacobsen",
+    "club": "SV Elversberg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM237666",
+    "name": "Silvan Hefti",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM241307",
+    "name": "Finn Porath",
+    "club": "Bayern München",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM244940",
+    "name": "Salih Özcan",
+    "club": "Holstein Kiel",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM247555",
+    "name": "Edimilson Fernandes",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM25368",
+    "name": "Njazi Kuqi",
+    "club": "TuS Koblenz",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM26878",
+    "name": "Tobias Werner",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM270171",
+    "name": "Vitaly Janelt",
+    "club": "VfL Bochum",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM275249",
+    "name": "Niklas Schmidt",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM275423",
+    "name": "Christian Gebauer",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM280589",
+    "name": "Robin Ziegele",
+    "club": "SSV Jahn Regensburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM28396",
+    "name": "Edin Džeko",
+    "club": "VfL Wolfsburg",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 3913
+  },
+  {
+    "id": "TM284010",
+    "name": "Robin Hack",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM284010",
+    "name": "Robin Hack",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM284177",
+    "name": "Tim Handwerker",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM284737",
+    "name": "Törles Knöll",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM285951",
+    "name": "Nathan de Medina",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM2874",
+    "name": "Mladen Petric",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM296429",
+    "name": "Manuel Wintzheimer",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM309393",
+    "name": "Lennart Czyborra",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM31159",
+    "name": "Martin Harnik",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM31169",
+    "name": "Bernd Nehrig",
+    "club": "Greuther Fürth",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 5448
+  },
+  {
+    "id": "TM31169",
+    "name": "Bernd Nehrig",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM314245",
+    "name": "Emmanuel Iyoha",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM314245",
+    "name": "Emmanuel Iyoha",
+    "club": "Holstein Kiel",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM317739",
+    "name": "David Kopacz",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM325443",
+    "name": "Viktor Gyökeres",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM32622",
+    "name": "Patrick Ebert",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM32845",
+    "name": "Moritz Stoppelkamp",
+    "club": "MSV Duisburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM334186",
+    "name": "Fabian Kunze",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM334221",
+    "name": "Amos Pieper",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM33535",
+    "name": "Valdet Rama",
+    "club": "SV Meppen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM336331",
+    "name": "Franck Evina",
+    "club": "SV Sandhausen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM337036",
+    "name": "Florent Muslija",
+    "club": "SC Paderborn",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM337036",
+    "name": "Florent Muslija",
+    "club": "Karlsruher SC",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM33729",
+    "name": "Stefano Celozzi",
+    "club": "VfL Bochum",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM340700",
+    "name": "Ivan Prtajin",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM344063",
+    "name": "Aaron Opoku",
+    "club": "Hansa Rostock",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM34572",
+    "name": "Mario Mandžukić",
+    "club": "VfL Wolfsburg",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 4830
+  },
+  {
+    "id": "TM35207",
+    "name": "Marco Reus",
+    "club": "Borussia Mönchengladbach",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 4529
+  },
+  {
+    "id": "TM356640",
+    "name": "Paul Will",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM358504",
+    "name": "Ritsu Doan",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM358870",
+    "name": "Dennis Jastrzembski",
+    "club": "Waldhof Mannheim",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM36207",
+    "name": "Fin Bartels",
+    "club": "Holstein Kiel",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM362184",
+    "name": "David Otto",
+    "club": "SV Sandhausen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM36255",
+    "name": "Mirko Boland",
+    "club": "VfB Lübeck",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM36284",
+    "name": "Simon Terodde",
+    "club": "VfL Bochum",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM36284",
+    "name": "Simon Terodde",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM368860",
+    "name": "Torben Müsel",
+    "club": "Rot-Weiss Essen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM378883",
+    "name": "Lino Tempelmann",
+    "club": "Eintracht Braunschweig",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM379979",
+    "name": "Adrian Fein",
+    "club": "Greuther Fürth",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 8205
+  },
+  {
+    "id": "TM379979",
+    "name": "Adrian Fein",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM38253",
+    "name": "Robert Lewandowski",
+    "club": "1.FSV Mainz 05",
+    "status": "rejected: confirmed other club, opponent is not career club",
+    "newClub": true,
+    "source": "https://fcbayern.com/en/teams/first-team/former-players/robert-lewandowski"
+  },
+  {
+    "id": "TM38415",
+    "name": "Johannes Flum",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM39102",
+    "name": "Sidney Sam",
+    "club": "1. FC Kaiserslautern",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM39102",
+    "name": "Sidney Sam",
+    "club": "VfL Bochum",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM39247",
+    "name": "Tunay Torun",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM393512",
+    "name": "Felix Agu",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM40205",
+    "name": "Demba Ba",
+    "club": "TSG Hoffenheim",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 4217
+  },
+  {
+    "id": "TM405674",
+    "name": "Antonis Aidonis",
+    "club": "VfB Stuttgart",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 7377
+  },
+  {
+    "id": "TM42086",
+    "name": "Timo Perthel",
+    "club": "MSV Duisburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM422380",
+    "name": "Bernard Tekpetey",
+    "club": "SC Paderborn",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM448092",
+    "name": "Lukas Krüger",
+    "club": "SV Meppen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM453870",
+    "name": "Benedict Hollerbach",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM45662",
+    "name": "Alexander Esswein",
+    "club": "VfL Wolfsburg",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 4401
+  },
+  {
+    "id": "TM45758",
+    "name": "Michael Schulze",
+    "club": "Energie Cottbus",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM46179",
+    "name": "Mathias Fetsch",
+    "club": "Hallescher FC",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM46716",
+    "name": "Idir Ouali",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM46897",
+    "name": "Mirkan Aydin",
+    "club": "VfL Bochum",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 4561
+  },
+  {
+    "id": "TM483974",
+    "name": "Leon Dajaku",
+    "club": "VfB Stuttgart",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 7407
+  },
+  {
+    "id": "TM51069",
+    "name": "Stefan Kutschke",
+    "club": "Dynamo Dresden",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 9798
+  },
+  {
+    "id": "TM51069",
+    "name": "Stefan Kutschke",
+    "club": "FC Ingolstadt",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM51176",
+    "name": "Marcel Risse",
+    "club": "Viktoria Köln",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM52117",
+    "name": "Marvin Pourié",
+    "club": "Karlsruher SC",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM52117",
+    "name": "Marvin Pourié",
+    "club": "1. FC Kaiserslautern",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM52117",
+    "name": "Marvin Pourié",
+    "club": "SV Meppen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM52530",
+    "name": "Sven Schipplock",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM52791",
+    "name": "Michael Gardawski",
+    "club": "MSV Duisburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM533295",
+    "name": "Patrick Wimmer",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM53400",
+    "name": "Dominick Drexler",
+    "club": "Jahn Regensburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM53602",
+    "name": "Marvin Bakalorz",
+    "club": "MSV Duisburg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM57091",
+    "name": "Hanno Behrens",
+    "club": "Darmstadt 98",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM57842",
+    "name": "Christopher Schindler",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM58205",
+    "name": "André Schürrle",
+    "club": "Bayer Leverkusen",
+    "status": "independently verified",
+    "newClub": true,
+    "matchId": 5145
+  },
+  {
+    "id": "TM59054",
+    "name": "Lukas Hinterseer",
+    "club": "VfL Bochum",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM59054",
+    "name": "Lukas Hinterseer",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM60394",
+    "name": "Philipp Klement",
+    "club": "SC Paderborn",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM60394",
+    "name": "Philipp Klement",
+    "club": "1. FC Kaiserslautern",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM60957",
+    "name": "Sebastian Polter",
+    "club": "VfL Wolfsburg",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 5277
+  },
+  {
+    "id": "TM61336",
+    "name": "Brian Hämäläinen",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM6287",
+    "name": "Marco Caligiuri",
+    "club": "Greuther Fürth",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM64248",
+    "name": "Florian Trinks",
+    "club": "Greuther Fürth",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 5652
+  },
+  {
+    "id": "TM6710",
+    "name": "Per Mertesacker",
+    "club": "Werder Bremen",
+    "status": "independently verified",
+    "newClub": false,
+    "matchId": 3648
+  },
+  {
+    "id": "TM67869",
+    "name": "Marco Terrazzino",
+    "club": "SV Darmstadt 98",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM67869",
+    "name": "Marco Terrazzino",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM68410",
+    "name": "Stefanos Kapino",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM71085",
+    "name": "Jules Reimerink",
+    "club": "Energie Cottbus",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM717329",
+    "name": "Nicolò Tresoldi",
+    "club": "Hannover 96",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM74856",
+    "name": "Reinhold Yabo",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM74856",
+    "name": "Reinhold Yabo",
+    "club": "Karlsruher SC",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM78147",
+    "name": "Fabian Klos",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM78818",
+    "name": "Dario Dumic",
+    "club": "Darmstadt 98",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM78818",
+    "name": "Dario Dumic",
+    "club": "SV Sandhausen",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM78950",
+    "name": "Sonny Kittel",
+    "club": "Hamburger SV",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM79501",
+    "name": "Daniel Ginczek",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM79501",
+    "name": "Daniel Ginczek",
+    "club": "F. Düsseldorf",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM79967",
+    "name": "Simon Zoller",
+    "club": "1. FC Kaiserslautern",
+    "status": "held; no independent positive match for this club",
+    "newClub": true
+  },
+  {
+    "id": "TM79967",
+    "name": "Simon Zoller",
+    "club": "VfL Osnabrück",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM82112",
+    "name": "Julian Riedel",
+    "club": "Hansa Rostock",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM83700",
+    "name": "Panagiotis Vlachodimos",
+    "club": "Dynamo Dresden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM85611",
+    "name": "Mathis Bolly",
+    "club": "F. Düsseldorf",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM85660",
+    "name": "Brian Behrendt",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM87162",
+    "name": "Simon Makienok",
+    "club": "FC St. Pauli",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM87444",
+    "name": "Arvydas Novikovas",
+    "club": "Erzgebirge Aue",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM89650",
+    "name": "Johannes Geis",
+    "club": "1.FC Nuremberg",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM93926",
+    "name": "Johannes Wurtz",
+    "club": "VfL Bochum",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM93926",
+    "name": "Johannes Wurtz",
+    "club": "Wehen Wiesbaden",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM94030",
+    "name": "Denis Thomalla",
+    "club": "RB Leipzig",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM94771",
+    "name": "Andreas Voglsammer",
+    "club": "Arm. Bielefeld",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  },
+  {
+    "id": "TM94771",
+    "name": "Andreas Voglsammer",
+    "club": "Hannover 96",
+    "status": "held; no independent positive match for this club",
+    "newClub": false
+  }
+]

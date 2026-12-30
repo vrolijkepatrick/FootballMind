@@ -40560,7 +40560,7 @@
         "source": "https://github.com/dcaribou/transfermarkt-datasets",
         "snapshot": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/transfermarkt-datasets.zip"
       },
-      "githubUpdate": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-bulk3-20261230",
+      "githubUpdate": "https://github.com/vrolijkepatrick/FootballMind/pull/30",
       "technical": {
         "rebuild": "geslaagd",
         "generatedDatabaseBytes": 58679109,
@@ -40766,6 +40766,12 @@
       "number": 29,
       "url": "https://github.com/vrolijkepatrick/FootballMind/pull/29",
       "mergedCommit": "97513de74a9ea6d4418baaff49d58fbb5e934ea8"
+    },
+    {
+      "number": 30,
+      "url": "https://github.com/vrolijkepatrick/FootballMind/pull/30",
+      "baseCommit": "97513de74a9ea6d4418baaff49d58fbb5e934ea8",
+      "status": "vastgelegd in PR; samenvoegstatus te verifiëren via PR"
     }
   ]
 }

@@ -26157,7 +26157,21 @@
       "removedPlayers": 0,
       "removedClubLinks": 0,
       "sourceNameKeysNotUniquePersons": 19474,
-      "after": 98130
+      "after": 98130,
+      "openReviewCounts": {
+        "bulkUnresolvedSourceRows": 67296,
+        "wikiReviewOnlyStatements": 8854,
+        "germanHeldProposals": 425,
+        "germanRejectedProposals": 5,
+        "countNote": "Separate source rows, not deduplicated unique persons; do not sum as unique players."
+      },
+      "firstTeamEvidenceCounts": {
+        "11footyVerifiedSeasonClubRows": 21837,
+        "historicalVerifiedScorerSeasonClubGroups": 5647,
+        "faCupVerifiedIndividualAppearanceRows": 11557,
+        "additionalFirstTeamFields": 3449,
+        "countNote": "Different evidence units and overlapping sources; no aggregate unique match count claimed. Each added field confirms at least one first-team appearance."
+      }
     },
     "englandTechnical": {
       "rebuild": "geslaagd",
@@ -26368,7 +26382,30 @@
         "gitBundleVerified": true
       },
       "publicationScope": "Actieve correctielaag en auditbestanden. Herbouwd afgeleid bestand lokaal 59.763.625 bytes; upload van het grote afgeleide JSON-bestand via GitHub-connector overschrijdt 64 MiB gRPC-limiet bij base64. Game laadt actuele bronbestanden en bouwt zelf; geen spelcode aangepast.",
-      "liveVerification": "nog te verifiëren na samenvoeging"
+      "liveVerification": {
+        "status": "verified: published input source files and shared engine",
+        "date": "2026-12-30",
+        "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+        "httpStatus": 200,
+        "sourceBlobHashesMatchMain": {
+          "FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+          "FootballMind_legends.json": "8b2d23b2eea4fee4abf7908a2cab4ace4159ccd5",
+          "FootballMind_career_corrections.json": "b663f23bc7e1d6b3a034f3d3d68fc65283cb3c3e",
+          "FootballMind_club_competitions.json": "312357250c512b127d9852ed2e7fe29749f58377",
+          "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99"
+        },
+        "liveScriptReadsFreshSources": true,
+        "actualLiveInputsEngineResult": {
+          "players": 98130,
+          "passed": 155,
+          "failed": 0,
+          "newPlayerNames": [
+            "Adriano Moke",
+            "Scott Barrow"
+          ]
+        },
+        "note": "Live HTML/script and all four actual public source files downloaded; byte-identical to main and tested with the downloaded game database engine. No full manual browser gameplay session. Generated static database JSON remains at earlier revision; the live code explicitly does not use it as authoritative."
+      }
     }
   },
   "report": "data/FootballMind_carriereclubs_engeland.json",
@@ -47012,7 +47049,21 @@
         "removedPlayers": 0,
         "removedClubLinks": 0,
         "sourceNameKeysNotUniquePersons": 19474,
-        "after": 98130
+        "after": 98130,
+        "openReviewCounts": {
+          "bulkUnresolvedSourceRows": 67296,
+          "wikiReviewOnlyStatements": 8854,
+          "germanHeldProposals": 425,
+          "germanRejectedProposals": 5,
+          "countNote": "Separate source rows, not deduplicated unique persons; do not sum as unique players."
+        },
+        "firstTeamEvidenceCounts": {
+          "11footyVerifiedSeasonClubRows": 21837,
+          "historicalVerifiedScorerSeasonClubGroups": 5647,
+          "faCupVerifiedIndividualAppearanceRows": 11557,
+          "additionalFirstTeamFields": 3449,
+          "countNote": "Different evidence units and overlapping sources; no aggregate unique match count claimed. Each added field confirms at least one first-team appearance."
+        }
       },
       "technical": {
         "rebuild": "geslaagd",
@@ -47223,9 +47274,32 @@
           "gitBundleVerified": true
         },
         "publicationScope": "Actieve correctielaag en auditbestanden. Herbouwd afgeleid bestand lokaal 59.763.625 bytes; upload van het grote afgeleide JSON-bestand via GitHub-connector overschrijdt 64 MiB gRPC-limiet bij base64. Game laadt actuele bronbestanden en bouwt zelf; geen spelcode aangepast.",
-        "liveVerification": "nog te verifiëren na samenvoeging"
+        "liveVerification": {
+          "status": "verified: published input source files and shared engine",
+          "date": "2026-12-30",
+          "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+          "httpStatus": 200,
+          "sourceBlobHashesMatchMain": {
+            "FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+            "FootballMind_legends.json": "8b2d23b2eea4fee4abf7908a2cab4ace4159ccd5",
+            "FootballMind_career_corrections.json": "b663f23bc7e1d6b3a034f3d3d68fc65283cb3c3e",
+            "FootballMind_club_competitions.json": "312357250c512b127d9852ed2e7fe29749f58377",
+            "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99"
+          },
+          "liveScriptReadsFreshSources": true,
+          "actualLiveInputsEngineResult": {
+            "players": 98130,
+            "passed": 155,
+            "failed": 0,
+            "newPlayerNames": [
+              "Adriano Moke",
+              "Scott Barrow"
+            ]
+          },
+          "note": "Live HTML/script and all four actual public source files downloaded; byte-identical to main and tested with the downloaded game database engine. No full manual browser gameplay session. Generated static database JSON remains at earlier revision; the live code explicitly does not use it as authoritative."
+        }
       },
-      "githubUpdate": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-engeland-2026-12-30"
+      "githubUpdate": "https://github.com/vrolijkepatrick/FootballMind/pull/32"
     }
   ],
   "githubUpdates": [
@@ -47257,7 +47331,38 @@
       "branch": "carrierecontrole-engeland-2026-12-30",
       "url": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-engeland-2026-12-30",
       "baseCommit": "0c7d34dbabf8e6a865d2c01d9001249fce6ca2bf",
-      "status": "publication pending"
+      "status": "merged and independently verified on main",
+      "pullRequest": "https://github.com/vrolijkepatrick/FootballMind/pull/32",
+      "pullRequestNumber": 32,
+      "branchCommit": "4913c68df5f6c0ec7e72ea11b98a6a7038f3d37b",
+      "mergeCommit": "b4e27ab7e392cc11a7368817517c9a67b1f36832",
+      "mergeCommitURL": "https://github.com/vrolijkepatrick/FootballMind/commit/b4e27ab7e392cc11a7368817517c9a67b1f36832",
+      "mainVerified": true,
+      "correctionsBlob": "b663f23bc7e1d6b3a034f3d3d68fc65283cb3c3e",
+      "liveVerification": {
+        "status": "verified: published input source files and shared engine",
+        "date": "2026-12-30",
+        "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+        "httpStatus": 200,
+        "sourceBlobHashesMatchMain": {
+          "FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+          "FootballMind_legends.json": "8b2d23b2eea4fee4abf7908a2cab4ace4159ccd5",
+          "FootballMind_career_corrections.json": "b663f23bc7e1d6b3a034f3d3d68fc65283cb3c3e",
+          "FootballMind_club_competitions.json": "312357250c512b127d9852ed2e7fe29749f58377",
+          "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99"
+        },
+        "liveScriptReadsFreshSources": true,
+        "actualLiveInputsEngineResult": {
+          "players": 98130,
+          "passed": 155,
+          "failed": 0,
+          "newPlayerNames": [
+            "Adriano Moke",
+            "Scott Barrow"
+          ]
+        },
+        "note": "Live HTML/script and all four actual public source files downloaded; byte-identical to main and tested with the downloaded game database engine. No full manual browser gameplay session. Generated static database JSON remains at earlier revision; the live code explicitly does not use it as authoritative."
+      }
     }
   ]
 }

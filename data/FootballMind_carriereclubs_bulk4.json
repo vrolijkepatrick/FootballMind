@@ -1,0 +1,827 @@
+{
+  "date": "2026-12-30",
+  "baseCommit": "0dfb16078de359ad59d1a8adfc425a462f52af19",
+  "sources": {
+    "snapshot": "https://github.com/Denisbrezu/DM-Project/blob/ee37657c061a8f6f0564667ac6de1b8a00f05568/Football_Players_Data.csv",
+    "sourceDate": "2025-05-28 volgens bronhouder",
+    "csvSHA256": "37fdfa5921a73344e09f1bf298b22bba5e21b6756a8a365fa2ed9aa755ef5269",
+    "corroboratingTransfermarkt": "https://github.com/dcaribou/transfermarkt-datasets",
+    "transfermarktProfileSHA256": "d22e407981d5b51a79bf8ff59835729f3526f7dc3495a6d8ed2f852ed2e86403",
+    "transfermarktTransferSHA256": "90326983daf7e6ac7aabdfe62b90936d9bf1dd2171e53dec75c3751eb1620a83",
+    "individual": "https://www.anderlecht-online.be/en/playershistory/2024-2025"
+  },
+  "summary": {
+    "sourceRows": 34175,
+    "eligibleRows": 29979,
+    "positiveRows": 29979,
+    "matchedPlayers": 6915,
+    "changedPlayers": 4555,
+    "newClubLinks": 2,
+    "seniorEvidenceAdded": 4773,
+    "fullyCheckedCareers": 0,
+    "reviewRows": 22579,
+    "stats": {
+      "Spanish Segunda División": {
+        "rows": 670,
+        "positive": 670,
+        "newLinks": 0,
+        "newSenior": 205,
+        "review": 390,
+        "matchedPlayers": 269,
+        "changedPlayers": 200
+      },
+      "Serie B": {
+        "rows": 626,
+        "positive": 626,
+        "newLinks": 0,
+        "newSenior": 327,
+        "review": 242,
+        "matchedPlayers": 361,
+        "changedPlayers": 312
+      },
+      "Ligue 2": {
+        "rows": 528,
+        "positive": 528,
+        "newLinks": 0,
+        "newSenior": 183,
+        "review": 288,
+        "matchedPlayers": 233,
+        "changedPlayers": 177
+      },
+      "EFL Championship": {
+        "rows": 765,
+        "positive": 765,
+        "newLinks": 0,
+        "newSenior": 342,
+        "review": 334,
+        "matchedPlayers": 417,
+        "changedPlayers": 332
+      },
+      "EFL League One": {
+        "rows": 785,
+        "positive": 785,
+        "newLinks": 0,
+        "newSenior": 266,
+        "review": 517,
+        "matchedPlayers": 260,
+        "changedPlayers": 258
+      },
+      "EFL League Two": {
+        "rows": 762,
+        "positive": 762,
+        "newLinks": 0,
+        "newSenior": 160,
+        "review": 602,
+        "matchedPlayers": 156,
+        "changedPlayers": 156
+      },
+      "National League": {
+        "rows": 827,
+        "positive": 827,
+        "newLinks": 0,
+        "newSenior": 73,
+        "review": 754,
+        "matchedPlayers": 67,
+        "changedPlayers": 67
+      },
+      "Challenger Pro League": {
+        "rows": 459,
+        "positive": 459,
+        "newLinks": 0,
+        "newSenior": 118,
+        "review": 296,
+        "matchedPlayers": 162,
+        "changedPlayers": 117
+      },
+      "Scottish Championship": {
+        "rows": 299,
+        "positive": 299,
+        "newLinks": 0,
+        "newSenior": 97,
+        "review": 202,
+        "matchedPlayers": 95,
+        "changedPlayers": 95
+      },
+      "Eerste Divisie": {
+        "rows": 665,
+        "positive": 665,
+        "newLinks": 0,
+        "newSenior": 129,
+        "review": 491,
+        "matchedPlayers": 169,
+        "changedPlayers": 126
+      },
+      "Superettan": {
+        "rows": 338,
+        "positive": 338,
+        "newLinks": 0,
+        "newSenior": 19,
+        "review": 319,
+        "matchedPlayers": 19,
+        "changedPlayers": 19
+      },
+      "Campeonato Brasileiro Série B": {
+        "rows": 517,
+        "positive": 517,
+        "newLinks": 0,
+        "newSenior": 28,
+        "review": 489,
+        "matchedPlayers": 27,
+        "changedPlayers": 27
+      },
+      "J2 League": {
+        "rows": 526,
+        "positive": 526,
+        "newLinks": 0,
+        "newSenior": 15,
+        "review": 511,
+        "matchedPlayers": 15,
+        "changedPlayers": 15
+      },
+      "USL Championship": {
+        "rows": 522,
+        "positive": 522,
+        "newLinks": 0,
+        "newSenior": 22,
+        "review": 500,
+        "matchedPlayers": 22,
+        "changedPlayers": 22
+      },
+      "USL League One": {
+        "rows": 297,
+        "positive": 297,
+        "newLinks": 0,
+        "newSenior": 6,
+        "review": 291,
+        "matchedPlayers": 6,
+        "changedPlayers": 6
+      },
+      "Liga Profesional de Fútbol Argentina": {
+        "rows": 815,
+        "positive": 815,
+        "newLinks": 0,
+        "newSenior": 138,
+        "review": 677,
+        "matchedPlayers": 138,
+        "changedPlayers": 138
+      },
+      "A-League Men": {
+        "rows": 350,
+        "positive": 350,
+        "newLinks": 0,
+        "newSenior": 94,
+        "review": 256,
+        "matchedPlayers": 93,
+        "changedPlayers": 93
+      },
+      "Austrian Football Bundesliga": {
+        "rows": 358,
+        "positive": 358,
+        "newLinks": 0,
+        "newSenior": 98,
+        "review": 260,
+        "matchedPlayers": 98,
+        "changedPlayers": 98
+      },
+      "Belgian Pro League": {
+        "rows": 486,
+        "positive": 486,
+        "newLinks": 2,
+        "newSenior": 94,
+        "review": 322,
+        "matchedPlayers": 162,
+        "changedPlayers": 93
+      },
+      "División de Fútbol Profesional": {
+        "rows": 400,
+        "positive": 400,
+        "newLinks": 0,
+        "newSenior": 2,
+        "review": 398,
+        "matchedPlayers": 2,
+        "changedPlayers": 2
+      },
+      "Campeonato Brasileiro Série A": {
+        "rows": 532,
+        "positive": 532,
+        "newLinks": 0,
+        "newSenior": 137,
+        "review": 395,
+        "matchedPlayers": 137,
+        "changedPlayers": 137
+      },
+      "First Professional Football League": {
+        "rows": 538,
+        "positive": 538,
+        "newLinks": 0,
+        "newSenior": 37,
+        "review": 501,
+        "matchedPlayers": 36,
+        "changedPlayers": 36
+      },
+      "Canadian Premier League": {
+        "rows": 170,
+        "positive": 170,
+        "newLinks": 0,
+        "newSenior": 10,
+        "review": 160,
+        "matchedPlayers": 10,
+        "changedPlayers": 10
+      },
+      "Chilean Primera División": {
+        "rows": 381,
+        "positive": 381,
+        "newLinks": 0,
+        "newSenior": 12,
+        "review": 369,
+        "matchedPlayers": 12,
+        "changedPlayers": 12
+      },
+      "Chinese Football Association Super League": {
+        "rows": 387,
+        "positive": 387,
+        "newLinks": 0,
+        "newSenior": 18,
+        "review": 369,
+        "matchedPlayers": 18,
+        "changedPlayers": 18
+      },
+      "Categoría Primera A": {
+        "rows": 595,
+        "positive": 595,
+        "newLinks": 0,
+        "newSenior": 16,
+        "review": 579,
+        "matchedPlayers": 16,
+        "changedPlayers": 16
+      },
+      "Croatian Football League": {
+        "rows": 346,
+        "positive": 346,
+        "newLinks": 0,
+        "newSenior": 73,
+        "review": 273,
+        "matchedPlayers": 73,
+        "changedPlayers": 73
+      },
+      "Czech First League": {
+        "rows": 545,
+        "positive": 545,
+        "newLinks": 0,
+        "newSenior": 172,
+        "review": 373,
+        "matchedPlayers": 159,
+        "changedPlayers": 159
+      },
+      "Danish Superliga": {
+        "rows": 370,
+        "positive": 370,
+        "newLinks": 0,
+        "newSenior": 14,
+        "review": 305,
+        "matchedPlayers": 63,
+        "changedPlayers": 14
+      },
+      "Liga Profesional Ecuador": {
+        "rows": 399,
+        "positive": 399,
+        "newLinks": 0,
+        "newSenior": 6,
+        "review": 393,
+        "matchedPlayers": 6,
+        "changedPlayers": 6
+      },
+      "Premier League": {
+        "rows": 574,
+        "positive": 574,
+        "newLinks": 0,
+        "newSenior": 0,
+        "review": 171,
+        "matchedPlayers": 394,
+        "changedPlayers": 0
+      },
+      "La Liga": {
+        "rows": 601,
+        "positive": 601,
+        "newLinks": 0,
+        "newSenior": 1,
+        "review": 211,
+        "matchedPlayers": 380,
+        "changedPlayers": 1
+      },
+      "Veikkausliiga": {
+        "rows": 261,
+        "positive": 261,
+        "newLinks": 0,
+        "newSenior": 15,
+        "review": 246,
+        "matchedPlayers": 15,
+        "changedPlayers": 15
+      },
+      "Ligue 1": {
+        "rows": 553,
+        "positive": 553,
+        "newLinks": 0,
+        "newSenior": 0,
+        "review": 176,
+        "matchedPlayers": 370,
+        "changedPlayers": 0
+      },
+      "Super League Greece": {
+        "rows": 446,
+        "positive": 446,
+        "newLinks": 0,
+        "newSenior": 139,
+        "review": 307,
+        "matchedPlayers": 138,
+        "changedPlayers": 138
+      },
+      "Nemzeti Bajnokság I": {
+        "rows": 388,
+        "positive": 388,
+        "newLinks": 0,
+        "newSenior": 60,
+        "review": 328,
+        "matchedPlayers": 57,
+        "changedPlayers": 57
+      },
+      "Indian Super League": {
+        "rows": 342,
+        "positive": 342,
+        "newLinks": 0,
+        "newSenior": 6,
+        "review": 336,
+        "matchedPlayers": 6,
+        "changedPlayers": 6
+      },
+      "Persian Gulf Pro League": {
+        "rows": 519,
+        "positive": 519,
+        "newLinks": 0,
+        "newSenior": 15,
+        "review": 504,
+        "matchedPlayers": 15,
+        "changedPlayers": 15
+      },
+      "Serie A": {
+        "rows": 277,
+        "positive": 277,
+        "newLinks": 0,
+        "newSenior": 0,
+        "review": 277,
+        "matchedPlayers": 0,
+        "changedPlayers": 0
+      },
+      "J1 League": {
+        "rows": 515,
+        "positive": 515,
+        "newLinks": 0,
+        "newSenior": 182,
+        "review": 333,
+        "matchedPlayers": 182,
+        "changedPlayers": 182
+      },
+      "K League 1": {
+        "rows": 325,
+        "positive": 325,
+        "newLinks": 0,
+        "newSenior": 9,
+        "review": 316,
+        "matchedPlayers": 9,
+        "changedPlayers": 9
+      },
+      "Saudi Professional League": {
+        "rows": 518,
+        "positive": 518,
+        "newLinks": 0,
+        "newSenior": 75,
+        "review": 443,
+        "matchedPlayers": 75,
+        "changedPlayers": 75
+      },
+      "Liga MX": {
+        "rows": 636,
+        "positive": 636,
+        "newLinks": 0,
+        "newSenior": 108,
+        "review": 528,
+        "matchedPlayers": 104,
+        "changedPlayers": 104
+      },
+      "Eredivisie": {
+        "rows": 534,
+        "positive": 534,
+        "newLinks": 0,
+        "newSenior": 0,
+        "review": 198,
+        "matchedPlayers": 330,
+        "changedPlayers": 0
+      },
+      "Eliteserien": {
+        "rows": 333,
+        "positive": 333,
+        "newLinks": 0,
+        "newSenior": 161,
+        "review": 172,
+        "matchedPlayers": 161,
+        "changedPlayers": 161
+      },
+      "Paraguayan Primera División": {
+        "rows": 383,
+        "positive": 383,
+        "newLinks": 0,
+        "newSenior": 13,
+        "review": 370,
+        "matchedPlayers": 13,
+        "changedPlayers": 13
+      },
+      "Liga 1 de Fútbol Profesional": {
+        "rows": 469,
+        "positive": 469,
+        "newLinks": 0,
+        "newSenior": 13,
+        "review": 456,
+        "matchedPlayers": 13,
+        "changedPlayers": 13
+      },
+      "Ekstraklasa": {
+        "rows": 552,
+        "positive": 552,
+        "newLinks": 0,
+        "newSenior": 194,
+        "review": 358,
+        "matchedPlayers": 191,
+        "changedPlayers": 191
+      },
+      "Primeira Liga": {
+        "rows": 585,
+        "positive": 585,
+        "newLinks": 0,
+        "newSenior": 0,
+        "review": 310,
+        "matchedPlayers": 271,
+        "changedPlayers": 0
+      },
+      "Liga I": {
+        "rows": 574,
+        "positive": 574,
+        "newLinks": 0,
+        "newSenior": 59,
+        "review": 515,
+        "matchedPlayers": 56,
+        "changedPlayers": 56
+      },
+      "South African Premier Division": {
+        "rows": 538,
+        "positive": 538,
+        "newLinks": 0,
+        "newSenior": 6,
+        "review": 532,
+        "matchedPlayers": 6,
+        "changedPlayers": 6
+      },
+      "Russian Premier League": {
+        "rows": 477,
+        "positive": 477,
+        "newLinks": 0,
+        "newSenior": 128,
+        "review": 342,
+        "matchedPlayers": 132,
+        "changedPlayers": 125
+      },
+      "Scottish Premiership": {
+        "rows": 372,
+        "positive": 372,
+        "newLinks": 0,
+        "newSenior": 71,
+        "review": 254,
+        "matchedPlayers": 118,
+        "changedPlayers": 71
+      },
+      "Serbian SuperLiga": {
+        "rows": 573,
+        "positive": 573,
+        "newLinks": 0,
+        "newSenior": 66,
+        "review": 507,
+        "matchedPlayers": 63,
+        "changedPlayers": 63
+      },
+      "Swiss Super League": {
+        "rows": 380,
+        "positive": 380,
+        "newLinks": 0,
+        "newSenior": 65,
+        "review": 315,
+        "matchedPlayers": 65,
+        "changedPlayers": 65
+      },
+      "Allsvenskan": {
+        "rows": 356,
+        "positive": 356,
+        "newLinks": 0,
+        "newSenior": 150,
+        "review": 206,
+        "matchedPlayers": 150,
+        "changedPlayers": 150
+      },
+      "Süper Lig": {
+        "rows": 569,
+        "positive": 569,
+        "newLinks": 0,
+        "newSenior": 30,
+        "review": 293,
+        "matchedPlayers": 268,
+        "changedPlayers": 30
+      },
+      "Ukrainian Premier League": {
+        "rows": 521,
+        "positive": 521,
+        "newLinks": 0,
+        "newSenior": 17,
+        "review": 448,
+        "matchedPlayers": 72,
+        "changedPlayers": 17
+      },
+      "Uruguayan Primera División": {
+        "rows": 437,
+        "positive": 437,
+        "newLinks": 0,
+        "newSenior": 21,
+        "review": 416,
+        "matchedPlayers": 21,
+        "changedPlayers": 21
+      },
+      "Major League Soccer": {
+        "rows": 727,
+        "positive": 727,
+        "newLinks": 0,
+        "newSenior": 257,
+        "review": 470,
+        "matchedPlayers": 255,
+        "changedPlayers": 255
+      },
+      "Venezuelan Primera División": {
+        "rows": 386,
+        "positive": 386,
+        "newLinks": 0,
+        "newSenior": 1,
+        "review": 385,
+        "matchedPlayers": 1,
+        "changedPlayers": 1
+      }
+    },
+    "tests": {
+      "audit": [
+        155,
+        0
+      ],
+      "clubTests": 4773,
+      "pairTests": 3,
+      "searchChecks": 4555,
+      "lostFields": 0,
+      "ambiguousBefore": 81,
+      "ambiguousAfter": 81,
+      "negativeTests": 4555
+    },
+    "before": 98128,
+    "after": 98128,
+    "source": "https://github.com/Denisbrezu/DM-Project/blob/ee37657c061a8f6f0564667ac6de1b8a00f05568/Football_Players_Data.csv",
+    "tm": "https://github.com/dcaribou/transfermarkt-datasets"
+  },
+  "cumulative": {
+    "uniqueMatchedPlayers": 25003,
+    "changedPlayers": 18604,
+    "newClubLinks": 800,
+    "seniorEvidenceAdded": 33748,
+    "fullyCheckedCareers": 0
+  },
+  "reviewReasons": {
+    "niet_gevonden": 12120,
+    "TM_ID_naam_nationaliteit_niet_eenduidig": 4241,
+    "bronidentiteit_onzeker": 2139,
+    "database_naamgenoot": 730,
+    "geen_bevestigende_cluboverlap_of_transfer": 3097,
+    "reserve_of_jeugd": 142,
+    "nieuwe_club_vraagt_onafhankelijke_wedstrijdbron": 110
+  },
+  "technical": {
+    "rebuild": "geslaagd",
+    "generatedDatabaseBytes": 59431766,
+    "allScripts": [
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 10.66,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 9.77,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 3.63,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 1.02,
+        "baselineExit": 1
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 1.34,
+        "baselineExit": 1
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 5.38,
+        "baselineExit": 1
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 0.4,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 0.08,
+        "baselineExit": 1
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 1.14,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 0.08,
+        "baselineExit": 1
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 2.3,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 14.47,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 14.41,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 12.33,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 9.17,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 14.71,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 15.91,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 16.11,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 12.49,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 0.09,
+        "baselineExit": 1
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 13.93,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 12.42,
+        "baselineExit": 0
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 9.13,
+        "baselineExit": 0
+      }
+    ],
+    "passed": 17,
+    "existingFailures": 6,
+    "newFailures": 0,
+    "route": "zes volledige UI-antwoordroutes, naamvarianten en hergebruik geslaagd",
+    "soloNederland": "270 borden, 6750 geldige vakken",
+    "soloWereld": "270 borden, 6750 geldige vakken",
+    "realNegativeCases": [
+      {
+        "id": "TM675754",
+        "club": "Oita Trinita",
+        "source": [
+          "https://www.jleague.jp/en/player/1637925/",
+          "https://www.jleague.jp/en/player/1626167/"
+        ],
+        "accepted": false,
+        "reason": "twee verschillende spelers met zelfde geromaniseerde naam Yusuke Matsuo"
+      },
+      {
+        "id": "TM605017",
+        "club": "Iwaki FC",
+        "source": [
+          "https://www.jleague.jp/en/player/1620802/"
+        ],
+        "accepted": false,
+        "reason": "officiële carrière Kashiwa/Tochigi, niet Iwaki; bronnaam onvoldoende"
+      },
+      {
+        "id": "TM427927",
+        "club": "Greenock Morton",
+        "source": [
+          "https://gtfc.co.uk/davies-signs-for-town/",
+          "https://gmfc.net/player/jordan-davies/",
+          "https://www.soccerbase.com/players/player.sd?player_id=94452&season_id=157"
+        ],
+        "accepted": false,
+        "reason": "naamgenoot, gelijktijdige periode Grimsby en Morton"
+      }
+    ],
+    "backup": {
+      "baseCommit": "0dfb16078de359ad59d1a8adfc425a462f52af19",
+      "archiveSHA256": "0ffa5213673e21025870732f32b920f1b89891795a4e5fe4cd0c461c6446f6a4",
+      "verifiedSourceBlobs": {
+        "corrections": "bdbb9be75864329fc69102027a7965be4fc3729b",
+        "progress": "9a09bbb0f88c1ff105a7158a5288a15b61e005c1",
+        "database": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+        "legends": "8b2d23b2eea4fee4abf7908a2cab4ace4159ccd5",
+        "clubConfig": "312357250c512b127d9852ed2e7fe29749f58377"
+      }
+    },
+    "publicationScope": "actieve bronlaag en broncontrolebestanden; lokaal herbouwde afgeleide game-database niet geüpload wegens omvang en onbereikbare rechtstreekse Git-route; live code bouwt zelf uit bronbestanden"
+  },
+  "newConfirmedClubLinks": [
+    {
+      "id": "TM981537",
+      "name": "Nunzio Engwanda",
+      "club": "Anderlecht",
+      "independentSource": "https://www.anderlecht-online.be/en/playershistory/2024-2025"
+    },
+    {
+      "id": "TM1029619",
+      "name": "Amando Lapage",
+      "club": "Anderlecht",
+      "independentSource": "https://www.anderlecht-online.be/en/playershistory/2024-2025"
+    }
+  ],
+  "limitations": [
+    "De bron vermeldt alleen naam/nationaliteit en speelminuten, geen stabiele speler-ID of geboortedatum. Identiteitscontrole: unieke volledige naam in bron en game, eenduidig bestaand TM-ID met gelijke naam en nationaliteit; bestaande cluboverlap verplicht, tenzij onafhankelijk wedstrijdbewijs. Geen nieuwe koppelingen op alleen meerdere bronregels met naamoverlap.",
+    "Bron bevat vastgestelde naamgenoten, drie echte negatieve gevallen apart getest; daarom is een voorlopige ruimere vergelijking teruggedraaid. Geen bestaande koppeling verwijderd of samengevoegd.",
+    "61 herencompetities gedeeltelijk onderzocht in momentopname mei 2025, Europese seizoenen doorgaans 2024/25, kalenderjaarcompetities momentopname 2025; geen volledige seizoensdekking gegarandeerd.",
+    "2. Bundesliga, 3. Liga niet in bron; 11footy tweede divisie-archief geprobeerd maar download niet toegankelijk.",
+    "Alleen positieve speelminuten en optredens; jeugd- en reserveteams uitgesloten. Sommige aliassen zijn alleen in vergelijking genormaliseerd; centraal ontbrekende aliasconfiguratie blijft een apart aandachtspunt.",
+    "22.579 openstaande regels zijn bronrijen, geen uniek aantal spelers en niet opgeteld bij eerdere brongebonden twijfelgevallen.",
+    "Geen volledige carrières. Geen aantallen uit niet-toegankelijke bronnen ingevuld."
+  ],
+  "changeFile": "data/carrierecontrole/bulk4-wijzigingen.json",
+  "reviewFile": "data/carrierecontrole/bulk4-openstaand.json"
+}

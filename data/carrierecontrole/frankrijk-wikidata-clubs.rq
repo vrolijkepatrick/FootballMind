@@ -1,0 +1,1 @@
+SELECT DISTINCT ?club ?clubLabel ?league ?leagueLabel ?clubDescription WHERE { VALUES ?league { wd:Q13394 wd:Q217374 wd:Q864298 wd:Q1061291 wd:Q973312 } ?club p:P118/ps:P118 ?league . SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }

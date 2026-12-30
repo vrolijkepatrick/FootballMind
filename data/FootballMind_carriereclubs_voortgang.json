@@ -15196,7 +15196,7 @@
         "previousChangedCount": 3085,
         "newUniqueCompared": 2572
       },
-      "githubUpdate": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-bulk2-20261230",
+      "githubUpdate": "https://github.com/vrolijkepatrick/FootballMind/pull/29",
       "technical": {
         "rebuild": "geslaagd",
         "generatedDatabaseBytes": 57654974,
@@ -15356,6 +15356,20 @@
         "publicationScope": "actieve bronlaag en broncontrolebestanden; lokaal herbouwde afgeleide game-database niet geüpload wegens omvang en onbereikbare rechtstreekse Git-route; live code bouwt zelf uit bronbestanden",
         "backup": "ZIP van main 92a8747892522668ed38b8b2dbb176ad52ffb609; hoofdbron, game-database, voortgang en correctielaag geverifieerd met Git blob-hashes"
       }
+    }
+  ],
+  "githubUpdates": [
+    {
+      "number": 28,
+      "url": "https://github.com/vrolijkepatrick/FootballMind/pull/28",
+      "baseCommit": "335247e727a54fa029cccc533cef4a7d1df894bb",
+      "mergedCommit": "92a8747892522668ed38b8b2dbb176ad52ffb609"
+    },
+    {
+      "number": 29,
+      "url": "https://github.com/vrolijkepatrick/FootballMind/pull/29",
+      "baseCommit": "92a8747892522668ed38b8b2dbb176ad52ffb609",
+      "status": "vastgelegd in PR; samenvoegstatus te verifiëren via PR"
     }
   ]
 }

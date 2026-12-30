@@ -1,0 +1,745 @@
+{
+  "date": "2026-12-30",
+  "baseCommit": "97513de74a9ea6d4418baaff49d58fbb5e934ea8",
+  "source": "https://github.com/dcaribou/transfermarkt-datasets",
+  "snapshot": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/transfermarkt-datasets.zip",
+  "sourceSnapshot": "Publicatiebron snapshot t/m 6 juli 2026; optredens t/m 28 juni 2026 volgens bronhouder",
+  "hashesSHA256": {
+    "archive": "AE2270F7820E09329C423A12562F4494E237D0DC1A4624CFF21DF050E79D5A18",
+    "appearances": "E096C2B158FC3D52C4550526C4D4850DD62F31007652F4BCAE112EADB1646802",
+    "lineups": "5E83D6FAD28364AADFEA608013700CF09990062EEDE1AD9EF189189B0AF47BA2",
+    "games": "142561989017D379BCF9E72BAD0B87E0996BAE0E7B710EBB3DEF9255F464C741",
+    "players": "D22E407981D5B51A79BF8FF59835729F3526F7DC3495A6D8ED2F852ED2E86403",
+    "clubs": "AA57AB56E87FAFFAEA1E8697439A32CAF10116D8F2F2DFB3A57193C0BB1D641B",
+    "competitions": "8924DDFBC0E9989F4A42A3C32EBB6FAA671614625086D7FA84353F955352EA88"
+  },
+  "summary": {
+    "sourceRows": 1894350,
+    "sourceUniquePlayers": 26297,
+    "matchRowsRejected": 0,
+    "lineupRows": 3179016,
+    "lineupMissing": 87460,
+    "lineupConflict": 202,
+    "matchedPlayers": 18830,
+    "changedPlayers": 12785,
+    "newClubLinks": 631,
+    "seniorEvidenceAdded": 20424,
+    "fullyCheckedCareers": 0,
+    "heldClubLinks": 12993,
+    "identityIssues": 610,
+    "sourceNotDirectlyMatched": 6768,
+    "stats": {
+      "L1": {
+        "rows": 124613,
+        "positive": 124613,
+        "matchedPlayers": 1879,
+        "newLinks": 143,
+        "newSenior": 2007,
+        "heldClubLinks": 41,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "ES1": {
+        "rows": 153877,
+        "positive": 153877,
+        "matchedPlayers": 2300,
+        "newLinks": 92,
+        "newSenior": 2347,
+        "heldClubLinks": 532,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "IT1": {
+        "rows": 155187,
+        "positive": 155187,
+        "matchedPlayers": 2311,
+        "newLinks": 50,
+        "newSenior": 2300,
+        "heldClubLinks": 798,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "FR1": {
+        "rows": 143395,
+        "positive": 143394,
+        "matchedPlayers": 2390,
+        "newLinks": 104,
+        "newSenior": 1974,
+        "heldClubLinks": 722,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "BE1": {
+        "rows": 100926,
+        "positive": 100926,
+        "matchedPlayers": 2024,
+        "newLinks": 0,
+        "newSenior": 1730,
+        "heldClubLinks": 990,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "PO1": {
+        "rows": 119936,
+        "positive": 119936,
+        "matchedPlayers": 2223,
+        "newLinks": 129,
+        "newSenior": 1776,
+        "heldClubLinks": 1040,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "SC1": {
+        "rows": 81189,
+        "positive": 81189,
+        "matchedPlayers": 1486,
+        "newLinks": 8,
+        "newSenior": 1123,
+        "heldClubLinks": 823,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "TR1": {
+        "rows": 132464,
+        "positive": 132463,
+        "matchedPlayers": 2142,
+        "newLinks": 11,
+        "newSenior": 2186,
+        "heldClubLinks": 1041,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "A1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "C1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "DK1": {
+        "rows": 65284,
+        "positive": 65284,
+        "matchedPlayers": 1273,
+        "newLinks": 0,
+        "newSenior": 1167,
+        "heldClubLinks": 542,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "NO1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "SE1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "GR1": {
+        "rows": 87752,
+        "positive": 87752,
+        "matchedPlayers": 1648,
+        "newLinks": 0,
+        "newSenior": 264,
+        "heldClubLinks": 2050,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "KR1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "PL1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "RO1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "RU1": {
+        "rows": 95397,
+        "positive": 95397,
+        "matchedPlayers": 1240,
+        "newLinks": 0,
+        "newSenior": 354,
+        "heldClubLinks": 1685,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "SER1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "TS1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "UKR1": {
+        "rows": 76312,
+        "positive": 76312,
+        "matchedPlayers": 1162,
+        "newLinks": 0,
+        "newSenior": 1072,
+        "heldClubLinks": 1137,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "ARG1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "BRA1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "MLS1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "MEX1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "JAP1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "RSK1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "SA1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "AUS1": {
+        "rows": 0,
+        "positive": 0,
+        "matchedPlayers": 0,
+        "newLinks": 0,
+        "newSenior": 0,
+        "heldClubLinks": 0,
+        "seasons": []
+      },
+      "GB1": {
+        "rows": 149751,
+        "positive": 149751,
+        "matchedPlayers": 2181,
+        "newLinks": 81,
+        "newSenior": 465,
+        "heldClubLinks": 991,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "NL1": {
+        "rows": 120019,
+        "positive": 120018,
+        "matchedPlayers": 2006,
+        "newLinks": 13,
+        "newSenior": 1659,
+        "heldClubLinks": 601,
+        "seasons": [
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      }
+    },
+    "tests": {
+      "audit": [
+        155,
+        0
+      ],
+      "clubTests": 20424,
+      "pairTests": 2806,
+      "searchChecks": 12807,
+      "lostFields": 0,
+      "ambiguousBefore": 81,
+      "ambiguousAfter": 81,
+      "negativeTests": 12785
+    },
+    "before": 98128,
+    "after": 98128,
+    "source": "https://github.com/dcaribou/transfermarkt-datasets",
+    "snapshot": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/transfermarkt-datasets.zip"
+  },
+  "cumulative": {
+    "checked": 23035,
+    "changed": 16009,
+    "newClubLinks": 798,
+    "seniorEvidenceAdded": 28975,
+    "fullyCheckedCareers": 0
+  },
+  "changeFile": "data/carrierecontrole/bulk3-wijzigingen.json",
+  "reviewFile": "data/carrierecontrole/bulk3-openstaand.json",
+  "limitations": [
+    "Controle op exacte Transfermarkt-speler-ID plus volledige genormaliseerde naam of alias. Geen name-only koppelingen.",
+    "Positieve wedstrijdminuten alleen bij bevestigende club-ID in daadwerkelijk gespeelde wedstrijd én wedstrijdopstelling. 202 conflicterende regels en 87.460 regels zonder opstelling uitgesloten.",
+    "14 eerste divisies met wedstrijdoptredens in dit archief, geen tweede- of derdedivisiegegevens. De beschikbaarheid van een competitierecord zonder optredens is geen bewijs van dekking.",
+    "Clubnamen met onvoldoende eenduidige vergelijking of niet-geconfigureerde nieuwe club buiten bestaande carrière blijven apart; 12.993 clubkoppelingen in review.",
+    "Geen transfers verwerkt zonder bevestigde wedstrijd, geen jeugd/reserve/coachkoppelingen. Geen volledige wereldwijde carrières.",
+    "Geen verwijderingen, samenvoegingen of identiteitscorrecties; 610 potentiële ID-naamverschillen apart vastgelegd. Niet alle bronspelers zijn op een stabiel Transfermarkt-ID gekoppeld.",
+    "Bron heeft aantoonbare interne tegenstrijdigheden; alleen overeenkomende positieve optredens en opstellingen verwerkt. Geen onafhankelijke handmatige controle van elke wedstrijd.",
+    "De actieve spelbron wordt gepubliceerd; lokaal herbouwde afgeleide game-JSON niet gepubliceerd door omvang en gebrek aan directe Git-verbinding. Live spel herbouwt zelf uit bronbestanden."
+  ],
+  "technical": {
+    "rebuild": "geslaagd",
+    "generatedDatabaseBytes": 58679109,
+    "playerCount": 98128,
+    "allScripts": [
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 8.29,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 9.96,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 4.81,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 2.7,
+        "baselineExit": 1,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 3.57,
+        "baselineExit": 1,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 12.17,
+        "baselineExit": 1,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 0.55,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 0.12,
+        "baselineExit": 1,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 2.39,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 0.5,
+        "baselineExit": 1,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 6.55,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 24.94,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 12.09,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 11.9,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 8.76,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 15.11,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 29.09,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 17.12,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 10.45,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 0.09,
+        "baselineExit": 1,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 14.62,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 13.02,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 10.15,
+        "baselineExit": null
+      }
+    ],
+    "passed": 17,
+    "existingFailures": 6,
+    "newFailures": 0,
+    "route": "zes volledige UI-antwoordroutes, naamvarianten en hergebruik geslaagd",
+    "soloNederland": "270 borden, 6750 geldige vakken",
+    "soloWereld": "270 borden, 6750 geldige vakken",
+    "negativeOpponentExamples": [
+      {
+        "playerId": "TM388198",
+        "row": "SC Freiburg",
+        "column": "Werder Bremen",
+        "accepted": false
+      },
+      {
+        "playerId": "TM388198",
+        "row": "SC Freiburg",
+        "column": "RB Leipzig",
+        "accepted": false
+      },
+      {
+        "playerId": "TM330223",
+        "row": "Hannover 96",
+        "column": "Werder Bremen",
+        "accepted": false
+      },
+      {
+        "playerId": "TM284188",
+        "row": "1.FC Nuremberg",
+        "column": "Schalke 04",
+        "accepted": false
+      },
+      {
+        "playerId": "TM379980",
+        "row": "Bayern München",
+        "column": "Eintracht Frankfurt",
+        "accepted": false
+      }
+    ],
+    "allLineupConflictsSaved": 202,
+    "missingLineupGroupsSaved": 6009,
+    "publicationScope": "actieve bronlaag en broncontrolebestanden; lokaal herbouwde afgeleide game-database niet geüpload wegens omvang en onbereikbare rechtstreekse Git-route; live code bouwt zelf uit bronbestanden",
+    "backup": "Officiële #28 ZIP plus byte-identieke bevestigde #29 correctielaag en audit-bestanden; #29 GitHub commit 97513de74a9ea6d4418baaff49d58fbb5e934ea8 als basis geverifieerd."
+  },
+  "scopeCounts": {
+    "allAppearanceRows": 1894350,
+    "eligibleTopTierRows": 1606102,
+    "positiveTopTierRows": 1606099,
+    "actualDivisions": 14,
+    "missingLineupGroups": 6009
+  }
+}

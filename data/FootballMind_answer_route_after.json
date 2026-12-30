@@ -42,9 +42,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 89832,
+        "playerIndex": 95047,
         "nameLookup": [
-          89832
+          95047
         ],
         "cluePlayers": [
           {
@@ -63,7 +63,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -74,7 +74,7 @@
         "owner": 1
       },
       "boardShowsCorrect": true,
-      "visibleResults": 1,
+      "visibleResults": 3,
       "pagesVisited": 1,
       "debug": {
         "selectedPlayerId": "LEGEND-WESLEY-SNEIJDER",
@@ -117,9 +117,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 89832,
+          "playerLookup": 95047,
           "nameLookup": [
-            89832
+            95047
           ],
           "cluePlayers": [
             true,
@@ -141,7 +141,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -167,8 +167,10 @@
         "Washington Diplomats",
         "Levante"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -190,9 +192,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 43116,
+        "playerIndex": 45582,
         "nameLookup": [
-          43116
+          45582
         ],
         "cluePlayers": [
           {
@@ -211,7 +213,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -238,8 +240,10 @@
           "Washington Diplomats",
           "Levante"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -265,9 +269,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 43116,
+          "playerLookup": 45582,
           "nameLookup": [
-            43116
+            45582
           ],
           "cluePlayers": [
             true,
@@ -289,7 +293,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -312,8 +316,11 @@
         "Arsenal",
         "Inter"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Arsenal",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -333,9 +340,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 20936,
+        "playerIndex": 21849,
         "nameLookup": [
-          20936
+          21849
         ],
         "cluePlayers": [
           {
@@ -354,7 +361,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -365,7 +372,7 @@
         "owner": 1
       },
       "boardShowsCorrect": true,
-      "visibleResults": 1,
+      "visibleResults": 2,
       "pagesVisited": 1,
       "debug": {
         "selectedPlayerId": "LEGEND-DENNIS-BERGKAMP",
@@ -378,8 +385,11 @@
           "Arsenal",
           "Inter"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Arsenal",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -403,9 +413,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 20936,
+          "playerLookup": 21849,
           "nameLookup": [
-            20936
+            21849
           ],
           "cluePlayers": [
             true,
@@ -427,7 +437,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -452,8 +462,12 @@
         "Southampton",
         "WDS '19 Jeugd"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Southampton",
+        "Liverpool",
+        "Celtic"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -475,9 +489,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 88935,
+        "playerIndex": 94133,
         "nameLookup": [
-          88935
+          94133
         ],
         "cluePlayers": [
           {
@@ -496,7 +510,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -507,7 +521,7 @@
         "owner": 1
       },
       "boardShowsCorrect": true,
-      "visibleResults": 7,
+      "visibleResults": 21,
       "pagesVisited": 1,
       "debug": {
         "selectedPlayerId": "TM139208",
@@ -522,8 +536,12 @@
           "Southampton",
           "WDS '19 Jeugd"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Southampton",
+          "Liverpool",
+          "Celtic"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -549,9 +567,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 88935,
+          "playerLookup": 94133,
           "nameLookup": [
-            88935
+            94133
           ],
           "cluePlayers": [
             true,
@@ -573,7 +591,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -595,8 +613,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -618,9 +639,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 47834,
+        "playerIndex": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           {
@@ -639,7 +660,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -662,8 +683,11 @@
           "Ajax",
           "Lazio"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Lazio",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -689,9 +713,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 47834,
+          "playerLookup": 50648,
           "nameLookup": [
-            47834
+            50648
           ],
           "cluePlayers": [
             true,
@@ -713,7 +737,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -735,8 +759,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -758,9 +785,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 47834,
+        "playerIndex": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           {
@@ -779,7 +806,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -802,8 +829,11 @@
           "Ajax",
           "Lazio"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Lazio",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -829,9 +859,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 47834,
+          "playerLookup": 50648,
           "nameLookup": [
-            47834
+            50648
           ],
           "cluePlayers": [
             true,
@@ -853,7 +883,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -876,8 +906,11 @@
       "Ajax",
       "Lazio"
     ],
-    "firstTeamClubs": [],
-    "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+    "firstTeamClubs": [
+      "Lazio",
+      "Ajax"
+    ],
+    "firstTeamEvidence": "expliciete bronvelden",
     "internationalTeams": [
       "Nederland"
     ],
@@ -899,9 +932,9 @@
     ],
     "sameCanonicalObject": true,
     "usedIndex": {
-      "playerIndex": 47834,
+      "playerIndex": 50648,
       "nameLookup": [
-        47834
+        50648
       ],
       "cluePlayers": [
         {
@@ -920,7 +953,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+      "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
     },
     "result": "GOED",
     "reason": null,
@@ -943,8 +976,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamClubsSource": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -970,9 +1006,9 @@
       ],
       "reason": null,
       "usedIndex": {
-        "playerLookup": 47834,
+        "playerLookup": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           true,
@@ -994,7 +1030,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },
@@ -1016,8 +1052,11 @@
       "Ajax",
       "Lazio"
     ],
-    "firstTeamClubs": [],
-    "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+    "firstTeamClubs": [
+      "Lazio",
+      "Ajax"
+    ],
+    "firstTeamEvidence": "expliciete bronvelden",
     "internationalTeams": [
       "Nederland"
     ],
@@ -1039,9 +1078,9 @@
     ],
     "sameCanonicalObject": true,
     "usedIndex": {
-      "playerIndex": 47834,
+      "playerIndex": 50648,
       "nameLookup": [
-        47834
+        50648
       ],
       "cluePlayers": [
         {
@@ -1060,7 +1099,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+      "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
     },
     "result": "GOED",
     "reason": null,
@@ -1083,8 +1122,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamClubsSource": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -1110,9 +1152,9 @@
       ],
       "reason": null,
       "usedIndex": {
-        "playerLookup": 47834,
+        "playerLookup": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           true,
@@ -1134,7 +1176,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },
@@ -1184,9 +1226,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 89832,
+        "playerIndex": 95047,
         "nameLookup": [
-          89832
+          95047
         ],
         "cluePlayers": [
           {
@@ -1205,7 +1247,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -1259,9 +1301,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 89832,
+          "playerLookup": 95047,
           "nameLookup": [
-            89832
+            95047
           ],
           "cluePlayers": [
             true,
@@ -1283,7 +1325,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1332,9 +1374,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 89832,
+        "playerIndex": 95047,
         "nameLookup": [
-          89832
+          95047
         ],
         "cluePlayers": [
           {
@@ -1353,7 +1395,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -1407,9 +1449,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 89832,
+          "playerLookup": 95047,
           "nameLookup": [
-            89832
+            95047
           ],
           "cluePlayers": [
             true,
@@ -1431,7 +1473,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1457,8 +1499,10 @@
         "Washington Diplomats",
         "Levante"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -1480,9 +1524,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 43116,
+        "playerIndex": 45582,
         "nameLookup": [
-          43116
+          45582
         ],
         "cluePlayers": [
           {
@@ -1501,7 +1545,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -1528,8 +1572,10 @@
           "Washington Diplomats",
           "Levante"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -1555,9 +1601,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 43116,
+          "playerLookup": 45582,
           "nameLookup": [
-            43116
+            45582
           ],
           "cluePlayers": [
             true,
@@ -1579,7 +1625,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1605,8 +1651,10 @@
         "Washington Diplomats",
         "Levante"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -1628,9 +1676,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 43116,
+        "playerIndex": 45582,
         "nameLookup": [
-          43116
+          45582
         ],
         "cluePlayers": [
           {
@@ -1649,7 +1697,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -1676,8 +1724,10 @@
           "Washington Diplomats",
           "Levante"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -1703,9 +1753,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 43116,
+          "playerLookup": 45582,
           "nameLookup": [
-            43116
+            45582
           ],
           "cluePlayers": [
             true,
@@ -1727,7 +1777,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1750,8 +1800,11 @@
         "Arsenal",
         "Inter"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Arsenal",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -1771,9 +1824,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 20936,
+        "playerIndex": 21849,
         "nameLookup": [
-          20936
+          21849
         ],
         "cluePlayers": [
           {
@@ -1792,7 +1845,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -1816,8 +1869,11 @@
           "Arsenal",
           "Inter"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Arsenal",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -1841,9 +1897,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 20936,
+          "playerLookup": 21849,
           "nameLookup": [
-            20936
+            21849
           ],
           "cluePlayers": [
             true,
@@ -1865,7 +1921,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1888,8 +1944,11 @@
         "Arsenal",
         "Inter"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Arsenal",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -1909,9 +1968,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 20936,
+        "playerIndex": 21849,
         "nameLookup": [
-          20936
+          21849
         ],
         "cluePlayers": [
           {
@@ -1930,7 +1989,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -1954,8 +2013,11 @@
           "Arsenal",
           "Inter"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Arsenal",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -1979,9 +2041,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 20936,
+          "playerLookup": 21849,
           "nameLookup": [
-            20936
+            21849
           ],
           "cluePlayers": [
             true,
@@ -2003,7 +2065,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2028,8 +2090,12 @@
         "Southampton",
         "WDS '19 Jeugd"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Southampton",
+        "Liverpool",
+        "Celtic"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -2051,9 +2117,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 88935,
+        "playerIndex": 94133,
         "nameLookup": [
-          88935
+          94133
         ],
         "cluePlayers": [
           {
@@ -2072,7 +2138,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -2098,8 +2164,12 @@
           "Southampton",
           "WDS '19 Jeugd"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Southampton",
+          "Liverpool",
+          "Celtic"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -2125,9 +2195,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 88935,
+          "playerLookup": 94133,
           "nameLookup": [
-            88935
+            94133
           ],
           "cluePlayers": [
             true,
@@ -2149,7 +2219,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2174,8 +2244,12 @@
         "Southampton",
         "WDS '19 Jeugd"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Southampton",
+        "Liverpool",
+        "Celtic"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -2197,9 +2271,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 88935,
+        "playerIndex": 94133,
         "nameLookup": [
-          88935
+          94133
         ],
         "cluePlayers": [
           {
@@ -2218,7 +2292,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -2229,7 +2303,7 @@
         "owner": 1
       },
       "boardShowsCorrect": true,
-      "visibleResults": 15,
+      "visibleResults": 18,
       "pagesVisited": 1,
       "debug": {
         "selectedPlayerId": "TM139208",
@@ -2244,8 +2318,12 @@
           "Southampton",
           "WDS '19 Jeugd"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Southampton",
+          "Liverpool",
+          "Celtic"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -2271,9 +2349,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 88935,
+          "playerLookup": 94133,
           "nameLookup": [
-            88935
+            94133
           ],
           "cluePlayers": [
             true,
@@ -2295,7 +2373,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2317,8 +2395,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -2340,9 +2421,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 47834,
+        "playerIndex": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           {
@@ -2361,7 +2442,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -2384,8 +2465,11 @@
           "Ajax",
           "Lazio"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Lazio",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -2411,9 +2495,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 47834,
+          "playerLookup": 50648,
           "nameLookup": [
-            47834
+            50648
           ],
           "cluePlayers": [
             true,
@@ -2435,7 +2519,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2457,8 +2541,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -2480,9 +2567,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 47834,
+        "playerIndex": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           {
@@ -2501,7 +2588,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -2512,7 +2599,7 @@
         "owner": 1
       },
       "boardShowsCorrect": true,
-      "visibleResults": 27,
+      "visibleResults": 30,
       "pagesVisited": 1,
       "debug": {
         "selectedPlayerId": "TM470394",
@@ -2524,8 +2611,11 @@
           "Ajax",
           "Lazio"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Lazio",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -2551,9 +2641,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 47834,
+          "playerLookup": 50648,
           "nameLookup": [
-            47834
+            50648
           ],
           "cluePlayers": [
             true,
@@ -2575,7 +2665,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2597,8 +2687,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -2620,9 +2713,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 47834,
+        "playerIndex": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           {
@@ -2641,7 +2734,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -2664,8 +2757,11 @@
           "Ajax",
           "Lazio"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Lazio",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -2691,9 +2787,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 47834,
+          "playerLookup": 50648,
           "nameLookup": [
-            47834
+            50648
           ],
           "cluePlayers": [
             true,
@@ -2715,7 +2811,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2737,8 +2833,11 @@
         "Ajax",
         "Lazio"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Lazio",
+        "Ajax"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -2760,9 +2859,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 47834,
+        "playerIndex": 50648,
         "nameLookup": [
-          47834
+          50648
         ],
         "cluePlayers": [
           {
@@ -2781,7 +2880,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
       },
       "result": "GOED",
       "reason": null,
@@ -2792,7 +2891,7 @@
         "owner": 1
       },
       "boardShowsCorrect": true,
-      "visibleResults": 27,
+      "visibleResults": 30,
       "pagesVisited": 1,
       "debug": {
         "selectedPlayerId": "TM470394",
@@ -2804,8 +2903,11 @@
           "Ajax",
           "Lazio"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Lazio",
+          "Ajax"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -2831,9 +2933,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 47834,
+          "playerLookup": 50648,
           "nameLookup": [
-            47834
+            50648
           ],
           "cluePlayers": [
             true,
@@ -2855,7 +2957,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+          "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2879,8 +2981,11 @@
       "Arsenal",
       "Inter"
     ],
-    "firstTeamClubs": [],
-    "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+    "firstTeamClubs": [
+      "Arsenal",
+      "Ajax"
+    ],
+    "firstTeamEvidence": "expliciete bronvelden",
     "internationalTeams": [
       "Nederland"
     ],
@@ -2900,9 +3005,9 @@
     ],
     "sameCanonicalObject": true,
     "usedIndex": {
-      "playerIndex": 20936,
+      "playerIndex": 21849,
       "nameLookup": [
-        20936
+        21849
       ],
       "cluePlayers": [
         {
@@ -2921,13 +3026,13 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6"
+      "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071"
     },
     "result": "FOUT",
     "reason": "✕ Dennis Bergkamp is fout voor Speler 1 · beurt voorbij",
     "cell": null,
     "boardShowsCorrect": false,
-    "visibleResults": 1,
+    "visibleResults": 2,
     "pagesVisited": 1,
     "debug": {
       "selectedPlayerId": "LEGEND-DENNIS-BERGKAMP",
@@ -2940,8 +3045,11 @@
         "Arsenal",
         "Inter"
       ],
-      "firstTeamClubs": [],
-      "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Arsenal",
+        "Ajax"
+      ],
+      "firstTeamClubsSource": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -2965,9 +3073,9 @@
       ],
       "reason": "row_mismatch",
       "usedIndex": {
-        "playerLookup": 20936,
+        "playerLookup": 21849,
         "nameLookup": [
-          20936
+          21849
         ],
         "cluePlayers": [
           false,
@@ -2989,7 +3097,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "52f2abd85e8685bfbae1a12911b9b746b9309b426cdebf090a1833a6fa9dd9a6",
+        "inputRevision": "87e734e5a88b10513a89ef739309412ad9a7ee80b2cfb70d971b94b570432071",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },

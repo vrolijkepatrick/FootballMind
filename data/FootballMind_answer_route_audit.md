@@ -41,7 +41,7 @@ Carrièreclubs: Ajax, Barcelona, Feyenoord, Los Angeles Aztecs, Washington Diplo
 Nationaal team: Nederland.
 Competities: Eredivisie, La Liga, North American Soccer League.
 Aliassen: Johan Cruyff.
-Eerste-elftalclubs: niet afzonderlijk bewezen in de bron.
+Eerste-elftalclubs: Ajax.
 
 ### Dennis Bergkamp
 
@@ -50,7 +50,7 @@ Carrièreclubs: Ajax, Arsenal, Inter.
 Nationaal team: Nederland.
 Competities: Eredivisie, Premier League, Serie A.
 Aliassen: geen.
-Eerste-elftalclubs: niet afzonderlijk bewezen in de bron.
+Eerste-elftalclubs: Arsenal, Ajax.
 
 ### Virgil van Dijk
 
@@ -59,7 +59,7 @@ Carrièreclubs: Celtic, FC Groningen, Liverpool, Southampton, WDS '19 Jeugd.
 Nationaal team: Nederland.
 Competities: Championship, Eredivisie, Premier League, Scottish Premiership, U21 Division 1 Fall.
 Aliassen: geen.
-Eerste-elftalclubs: niet afzonderlijk bewezen in de bron.
+Eerste-elftalclubs: Southampton, Liverpool, Celtic.
 
 ### Kenneth Taylor
 
@@ -68,7 +68,7 @@ Carrièreclubs: Ajax, Lazio.
 Nationaal team: Nederland.
 Competities: Eredivisie, Keuken Kampioen Divisie, Serie A.
 Aliassen: Kenneth Ina Dorothea Taylor.
-Eerste-elftalclubs: niet afzonderlijk bewezen in de bron.
+Eerste-elftalclubs: Lazio, Ajax.
 
 ## Centrale verwerking
 

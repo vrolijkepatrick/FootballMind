@@ -48662,8 +48662,72 @@
         "branch": "carrierecontrole-frankrijk-2026-12-30",
         "url": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-frankrijk-2026-12-30",
         "baseCommit": "b04c2788efa18e5cea978e9654ab427ece061096",
-        "status": "prepared; merge and live verification pending",
-        "correctionsBlob": "cae52c897b22fc9d4ae3f1a03ca59a4d5cef7ded"
+        "status": "merged and independently verified on main",
+        "pullRequest": "https://github.com/vrolijkepatrick/FootballMind/pull/33",
+        "pullRequestNumber": 33,
+        "branchCommit": "20699e2169383715f04aefddd2f4d7041b84d41a",
+        "mergeCommit": "16010d1cd172704bdab7913c1858824d9546431e",
+        "mergeCommitURL": "https://github.com/vrolijkepatrick/FootballMind/commit/16010d1cd172704bdab7913c1858824d9546431e",
+        "mainVerified": true,
+        "correctionsBlob": "cae52c897b22fc9d4ae3f1a03ca59a4d5cef7ded",
+        "liveVerification": {
+          "status": "verified: published inputs, script and engine",
+          "date": "2026-12-30",
+          "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+          "httpStatus": 200,
+          "sourceBlobHashesMatchMain": {
+            "FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+            "FootballMind_legends.json": "8b2d23b2eea4fee4abf7908a2cab4ace4159ccd5",
+            "FootballMind_career_corrections.json": "cae52c897b22fc9d4ae3f1a03ca59a4d5cef7ded",
+            "FootballMind_club_competitions.json": "312357250c512b127d9852ed2e7fe29749f58377",
+            "database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+            "script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2"
+          },
+          "liveScriptReadsFreshSources": true,
+          "actualLiveInputsEngineResult": {
+            "players": 98382,
+            "passed": 155,
+            "failed": 0,
+            "newPlayers": [
+              {
+                "id": "FM-FFF-9778",
+                "name": "Alain Giresse",
+                "firstTeamClubs": [
+                  "Bordeaux",
+                  "Olympique Marseille"
+                ]
+              },
+              {
+                "id": "TM18900",
+                "name": "Hatem Ben Arfa",
+                "firstTeamClubs": [
+                  "Paris Saint-Germain",
+                  "Lille OSC",
+                  "Rennes",
+                  "Olympique Lyon",
+                  "Olympique Marseille",
+                  "OGC Nice",
+                  "Bordeaux",
+                  "Newcastle United",
+                  "Hull City",
+                  "Real Valladolid CF"
+                ]
+              },
+              {
+                "id": "FM-FFF-9769",
+                "name": "Jean Tigana",
+                "firstTeamClubs": [
+                  "SC Toulon",
+                  "Olympique Lyon",
+                  "Bordeaux",
+                  "Olympique Marseille"
+                ]
+              }
+            ],
+            "ambiguousIdentities": 81
+          },
+          "note": "All four actual public input sources and both game script and shared engine downloaded and independently verified against main; built and audited downloaded inputs. No full manual browser gameplay session. Generated static database JSON remains at earlier revision; the live code builds fresh from source."
+        }
       }
     }
   ],
@@ -48733,8 +48797,72 @@
       "branch": "carrierecontrole-frankrijk-2026-12-30",
       "url": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-frankrijk-2026-12-30",
       "baseCommit": "b04c2788efa18e5cea978e9654ab427ece061096",
-      "status": "prepared; merge and live verification pending",
-      "correctionsBlob": "cae52c897b22fc9d4ae3f1a03ca59a4d5cef7ded"
+      "status": "merged and independently verified on main",
+      "pullRequest": "https://github.com/vrolijkepatrick/FootballMind/pull/33",
+      "pullRequestNumber": 33,
+      "branchCommit": "20699e2169383715f04aefddd2f4d7041b84d41a",
+      "mergeCommit": "16010d1cd172704bdab7913c1858824d9546431e",
+      "mergeCommitURL": "https://github.com/vrolijkepatrick/FootballMind/commit/16010d1cd172704bdab7913c1858824d9546431e",
+      "mainVerified": true,
+      "correctionsBlob": "cae52c897b22fc9d4ae3f1a03ca59a4d5cef7ded",
+      "liveVerification": {
+        "status": "verified: published inputs, script and engine",
+        "date": "2026-12-30",
+        "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+        "httpStatus": 200,
+        "sourceBlobHashesMatchMain": {
+          "FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+          "FootballMind_legends.json": "8b2d23b2eea4fee4abf7908a2cab4ace4159ccd5",
+          "FootballMind_career_corrections.json": "cae52c897b22fc9d4ae3f1a03ca59a4d5cef7ded",
+          "FootballMind_club_competitions.json": "312357250c512b127d9852ed2e7fe29749f58377",
+          "database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+          "script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2"
+        },
+        "liveScriptReadsFreshSources": true,
+        "actualLiveInputsEngineResult": {
+          "players": 98382,
+          "passed": 155,
+          "failed": 0,
+          "newPlayers": [
+            {
+              "id": "FM-FFF-9778",
+              "name": "Alain Giresse",
+              "firstTeamClubs": [
+                "Bordeaux",
+                "Olympique Marseille"
+              ]
+            },
+            {
+              "id": "TM18900",
+              "name": "Hatem Ben Arfa",
+              "firstTeamClubs": [
+                "Paris Saint-Germain",
+                "Lille OSC",
+                "Rennes",
+                "Olympique Lyon",
+                "Olympique Marseille",
+                "OGC Nice",
+                "Bordeaux",
+                "Newcastle United",
+                "Hull City",
+                "Real Valladolid CF"
+              ]
+            },
+            {
+              "id": "FM-FFF-9769",
+              "name": "Jean Tigana",
+              "firstTeamClubs": [
+                "SC Toulon",
+                "Olympique Lyon",
+                "Bordeaux",
+                "Olympique Marseille"
+              ]
+            }
+          ],
+          "ambiguousIdentities": 81
+        },
+        "note": "All four actual public input sources and both game script and shared engine downloaded and independently verified against main; built and audited downloaded inputs. No full manual browser gameplay session. Generated static database JSON remains at earlier revision; the live code builds fresh from source."
+      }
     }
   ]
 }

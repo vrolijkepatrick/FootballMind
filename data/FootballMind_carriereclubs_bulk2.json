@@ -1,0 +1,840 @@
+{
+  "date": "2026-12-30",
+  "baseCommit": "92a8747892522668ed38b8b2dbb176ad52ffb609",
+  "source": "https://github.com/m-mahadi/top5-football-dataset/blob/8940299c2c56c2c0932d3caf292336f5e1689893/data/clean/players/standard.csv",
+  "sourceBlob": "789917442a443ee53a64cce092c7a5461f35a8de",
+  "summary": {
+    "before": 98128,
+    "after": 98128,
+    "sourceRows": 7941,
+    "sourceNames": 5028,
+    "matchedPlayers": 3623,
+    "changedPlayers": 3054,
+    "newClubLinks": 113,
+    "seniorEvidenceAdded": 3628,
+    "fullyCheckedCareers": 0,
+    "review": 1410,
+    "stats": {
+      "GER-Bundesliga": {
+        "rows": 999,
+        "positive": 999,
+        "sourceNames": 680,
+        "matched": 537,
+        "changes": 534,
+        "newLinks": 15,
+        "newSenior": 576,
+        "unmatched": 98,
+        "review": 45
+      },
+      "ESP-La Liga": {
+        "rows": 1212,
+        "positive": 1212,
+        "sourceNames": 833,
+        "matched": 528,
+        "changes": 525,
+        "newLinks": 20,
+        "newSenior": 582,
+        "unmatched": 112,
+        "review": 193
+      },
+      "ITA-Serie A": {
+        "rows": 1243,
+        "positive": 1243,
+        "sourceNames": 828,
+        "matched": 644,
+        "changes": 638,
+        "newLinks": 30,
+        "newSenior": 757,
+        "unmatched": 78,
+        "review": 106
+      },
+      "FRA-Ligue 1": {
+        "rows": 1114,
+        "positive": 1114,
+        "sourceNames": 818,
+        "matched": 622,
+        "changes": 621,
+        "newLinks": 31,
+        "newSenior": 678,
+        "unmatched": 119,
+        "review": 77
+      },
+      "POR-Primeira Liga": {
+        "rows": 1164,
+        "positive": 1164,
+        "sourceNames": 847,
+        "matched": 409,
+        "changes": 408,
+        "newLinks": 15,
+        "newSenior": 431,
+        "unmatched": 165,
+        "review": 273
+      },
+      "ENG-Premier League": {
+        "rows": 1125,
+        "positive": 1125,
+        "sourceNames": 756,
+        "matched": 593,
+        "changes": 45,
+        "newLinks": 2,
+        "newSenior": 46,
+        "unmatched": 51,
+        "review": 112
+      },
+      "NED-Eredivisie": {
+        "rows": 1084,
+        "positive": 1084,
+        "sourceNames": 768,
+        "matched": 687,
+        "changes": 517,
+        "newLinks": 0,
+        "newSenior": 558,
+        "unmatched": 49,
+        "review": 32
+      }
+    },
+    "tests": {
+      "audit": [
+        155,
+        0
+      ],
+      "clubTests": 3628,
+      "pairTests": 545,
+      "searchChecks": 3063,
+      "lostFields": 0,
+      "ambiguousBefore": 81,
+      "ambiguousAfter": 81,
+      "negativeTests": 3054
+    },
+    "previousChangedCount": 3085,
+    "newUniqueCompared": 2572
+  },
+  "cumulative": {
+    "checked": 9051,
+    "changed": 5731,
+    "newClubLinks": 167,
+    "seniorEvidenceAdded": 8551,
+    "fullyCheckedCareers": 0,
+    "bulk2Unmatched": 631,
+    "bulk2Review": 779
+  },
+  "comparisonAliasGroups": [
+    [
+      "Augsburg",
+      "FC Augsburg"
+    ],
+    [
+      "Bayern München",
+      "Bayern Munich",
+      "Bayern Munich FC",
+      "FC Bayern München",
+      "Bayern"
+    ],
+    [
+      "VfL Bochum",
+      "Bochum"
+    ],
+    [
+      "Borussia Dortmund",
+      "Dortmund",
+      "B. Dortmund"
+    ],
+    [
+      "Eintracht Frankfurt",
+      "Frankfurt"
+    ],
+    [
+      "SC Freiburg",
+      "Freiburg"
+    ],
+    [
+      "Borussia Mönchengladbach",
+      "Gladbach",
+      "Bor. Mönchengladbach",
+      "Bor. M’gladbach",
+      "Bor. M'gladbach"
+    ],
+    [
+      "Hamburger SV",
+      "Hamburg",
+      "HSV"
+    ],
+    [
+      "1. FC Heidenheim",
+      "Heidenheim",
+      "1.FC Heidenheim"
+    ],
+    [
+      "TSG Hoffenheim",
+      "Hoffenheim",
+      "1899 Hoffenheim",
+      "TSG 1899 Hoffenheim"
+    ],
+    [
+      "Holstein Kiel",
+      "Kiel"
+    ],
+    [
+      "1. FC Köln",
+      "Köln",
+      "1.FC Köln",
+      "FC Cologne"
+    ],
+    [
+      "Bayer Leverkusen",
+      "Leverkusen",
+      "Bayer 04 Leverkusen"
+    ],
+    [
+      "Mainz 05",
+      "1. FSV Mainz 05",
+      "1.FSV Mainz 05",
+      "FSV Mainz 05",
+      "Mainz"
+    ],
+    [
+      "RB Leipzig",
+      "Leipzig"
+    ],
+    [
+      "FC St. Pauli",
+      "St Pauli",
+      "St. Pauli"
+    ],
+    [
+      "VfB Stuttgart",
+      "Stuttgart"
+    ],
+    [
+      "Union Berlin",
+      "1. FC Union Berlin",
+      "1.FC Union Berlin"
+    ],
+    [
+      "Werder Bremen",
+      "SV Werder Bremen"
+    ],
+    [
+      "Wolfsburg",
+      "VfL Wolfsburg"
+    ],
+    [
+      "Deportivo Alavés",
+      "Alavés"
+    ],
+    [
+      "Athletic Bilbao",
+      "Athletic Club",
+      "Athletic Club Bilbao",
+      "Athletic"
+    ],
+    [
+      "Atlético Madrid",
+      "Atlético de Madrid"
+    ],
+    [
+      "Barcelona",
+      "FC Barcelona"
+    ],
+    [
+      "Celta Vigo",
+      "Celta de Vigo",
+      "RC Celta"
+    ],
+    [
+      "Elche",
+      "Elche CF"
+    ],
+    [
+      "Espanyol",
+      "RCD Espanyol"
+    ],
+    [
+      "Getafe",
+      "Getafe CF"
+    ],
+    [
+      "Girona",
+      "Girona FC"
+    ],
+    [
+      "Las Palmas",
+      "UD Las Palmas"
+    ],
+    [
+      "Leganés",
+      "CD Leganés"
+    ],
+    [
+      "Levante",
+      "Levante UD"
+    ],
+    [
+      "Mallorca",
+      "RCD Mallorca"
+    ],
+    [
+      "Osasuna",
+      "CA Osasuna"
+    ],
+    [
+      "Real Oviedo",
+      "Oviedo"
+    ],
+    [
+      "Rayo Vallecano",
+      "Rayo"
+    ],
+    [
+      "Real Betis",
+      "Betis"
+    ],
+    [
+      "Real Madrid",
+      "Real Madrid CF"
+    ],
+    [
+      "Real Sociedad",
+      "Real Sociedad de Fútbol"
+    ],
+    [
+      "Sevilla",
+      "Sevilla FC"
+    ],
+    [
+      "Valencia",
+      "Valencia CF"
+    ],
+    [
+      "Real Valladolid",
+      "Valladolid"
+    ],
+    [
+      "Villarreal",
+      "Villarreal CF"
+    ],
+    [
+      "Atalanta",
+      "Atalanta BC"
+    ],
+    [
+      "Bologna",
+      "Bologna FC",
+      "Bologna FC 1909"
+    ],
+    [
+      "Cagliari",
+      "Cagliari Calcio"
+    ],
+    [
+      "Como",
+      "Como 1907"
+    ],
+    [
+      "Cremonese",
+      "US Cremonese"
+    ],
+    [
+      "Empoli",
+      "Empoli FC",
+      "FC Empoli"
+    ],
+    [
+      "Fiorentina",
+      "ACF Fiorentina"
+    ],
+    [
+      "Genoa",
+      "Genoa CFC"
+    ],
+    [
+      "Hellas Verona",
+      "Verona"
+    ],
+    [
+      "Inter",
+      "Inter Milan",
+      "Internazionale"
+    ],
+    [
+      "Juventus",
+      "Juventus FC"
+    ],
+    [
+      "Lazio",
+      "SS Lazio"
+    ],
+    [
+      "Lecce",
+      "US Lecce"
+    ],
+    [
+      "AC Milan",
+      "Milan"
+    ],
+    [
+      "Monza",
+      "AC Monza"
+    ],
+    [
+      "Napoli",
+      "SSC Napoli"
+    ],
+    [
+      "Parma",
+      "Parma Calcio 1913"
+    ],
+    [
+      "Pisa",
+      "Pisa SC"
+    ],
+    [
+      "AS Roma",
+      "Roma"
+    ],
+    [
+      "Sassuolo",
+      "US Sassuolo"
+    ],
+    [
+      "Torino",
+      "Torino FC"
+    ],
+    [
+      "Udinese",
+      "Udinese Calcio"
+    ],
+    [
+      "Venezia",
+      "Venezia FC"
+    ],
+    [
+      "Angers SCO",
+      "Angers"
+    ],
+    [
+      "Auxerre",
+      "AJ Auxerre"
+    ],
+    [
+      "Stade Brestois 29",
+      "Brest",
+      "Stade Brestois"
+    ],
+    [
+      "Le Havre AC",
+      "Le Havre"
+    ],
+    [
+      "Lens",
+      "RC Lens"
+    ],
+    [
+      "Lille OSC",
+      "Lille",
+      "LOSC Lille"
+    ],
+    [
+      "FC Lorient",
+      "Lorient"
+    ],
+    [
+      "Olympique Lyon",
+      "Lyon",
+      "Olympique Lyonnais"
+    ],
+    [
+      "Olympique Marseille",
+      "Marseille",
+      "Olympique de Marseille"
+    ],
+    [
+      "FC Metz",
+      "Metz"
+    ],
+    [
+      "AS Monaco",
+      "Monaco"
+    ],
+    [
+      "Montpellier",
+      "Montpellier HSC"
+    ],
+    [
+      "Nantes",
+      "FC Nantes"
+    ],
+    [
+      "OGC Nice",
+      "Nice"
+    ],
+    [
+      "Paris FC",
+      "Paris"
+    ],
+    [
+      "Paris Saint-Germain",
+      "PSG",
+      "Paris SG"
+    ],
+    [
+      "Stade de Reims",
+      "Reims",
+      "Stade Reims"
+    ],
+    [
+      "Rennes",
+      "Stade Rennais",
+      "Stade Rennes"
+    ],
+    [
+      "Saint-Étienne",
+      "AS Saint-Étienne"
+    ],
+    [
+      "RC Strasbourg",
+      "Strasbourg",
+      "R. Strasbourg",
+      "RC Strasbourg Alsace"
+    ],
+    [
+      "Toulouse FC",
+      "Toulouse"
+    ],
+    [
+      "Benfica",
+      "SL Benfica"
+    ],
+    [
+      "FC Porto",
+      "Porto"
+    ],
+    [
+      "Sporting CP",
+      "Sporting Lisbon",
+      "Sporting Lisboa"
+    ],
+    [
+      "Braga",
+      "SC Braga"
+    ],
+    [
+      "Boavista",
+      "Boavista FC"
+    ],
+    [
+      "FC Alverca",
+      "Alverca"
+    ],
+    [
+      "FC Arouca",
+      "Arouca"
+    ],
+    [
+      "AVS Futebol",
+      "AVS"
+    ],
+    [
+      "Casa Pia AC",
+      "Casa Pia"
+    ],
+    [
+      "Estoril Praia",
+      "Estoril",
+      "GD Estoril Praia"
+    ],
+    [
+      "Estrela Amadora",
+      "Estrela",
+      "CF Estrela Amadora"
+    ],
+    [
+      "FC Famalicão",
+      "Famalicão"
+    ],
+    [
+      "SC Farense",
+      "Farense"
+    ],
+    [
+      "Gil Vicente",
+      "Gil Vicente FC"
+    ],
+    [
+      "Moreirense",
+      "Moreirense FC"
+    ],
+    [
+      "CD Nacional",
+      "Nacional"
+    ],
+    [
+      "Rio Ave",
+      "Rio Ave FC"
+    ],
+    [
+      "Santa Clara",
+      "CD Santa Clara"
+    ],
+    [
+      "CD Tondela",
+      "Tondela"
+    ],
+    [
+      "Vitória Guimarães",
+      "Vit. Guimarães",
+      "Vitória SC",
+      "Vitoria Guimaraes"
+    ],
+    [
+      "AFC Bournemouth",
+      "Bournemouth"
+    ],
+    [
+      "Brighton & Hove Albion",
+      "Brighton"
+    ],
+    [
+      "Manchester United",
+      "Manchester Utd",
+      "Man Utd"
+    ],
+    [
+      "Newcastle United",
+      "Newcastle"
+    ],
+    [
+      "Nottingham Forest",
+      "Nottingham",
+      "Nottm Forest",
+      "Forest"
+    ],
+    [
+      "Leicester City",
+      "Leicester"
+    ],
+    [
+      "Tottenham Hotspur",
+      "Tottenham"
+    ],
+    [
+      "West Ham United",
+      "West Ham"
+    ],
+    [
+      "Wolverhampton Wanderers",
+      "Wolves",
+      "Wolverhampton"
+    ],
+    [
+      "SC Heerenveen",
+      "Heerenveen"
+    ],
+    [
+      "FC Groningen",
+      "Groningen"
+    ],
+    [
+      "FC Twente",
+      "Twente"
+    ],
+    [
+      "FC Utrecht",
+      "Utrecht"
+    ],
+    [
+      "PEC Zwolle",
+      "Zwolle"
+    ],
+    [
+      "Sparta Rotterdam",
+      "Sparta R."
+    ],
+    [
+      "NEC",
+      "NEC Nijmegen"
+    ],
+    [
+      "AZ",
+      "AZ Alkmaar"
+    ],
+    [
+      "Almere City FC",
+      "Almere City"
+    ],
+    [
+      "FC Volendam",
+      "Volendam"
+    ]
+  ],
+  "changeFile": "data/carrierecontrole/bulk2-wijzigingen.json",
+  "reviewFile": "data/carrierecontrole/bulk2-openstaand.json",
+  "limitations": [
+    "Geen volledige carrières; enkel twee seizoenen in zeven hoogste divisies.",
+    "Afgeleide FBref-bron, geen directe bron-ID of gecontroleerde geboortedatum in FootballMind; unieke volledige naam en bevestigende cluboverlap vereist.",
+    "Jeugd- en reserveclubs werden niet gelijkgesteld aan eerste elftallen.",
+    "Bronconflicten en naamgenoten niet aangepast; aantallen openstaande brongevallen zijn niet optelbaar als unieke personen over bronnen.",
+    "Geen wijziging spelcode of clubconfiguratie; nieuw samengestelde database lokaal opnieuw opgebouwd.",
+    "Afgeleide clubnaam-equivalenties alleen voor vergelijking; bestaande ongededupliceerde varianten blijven behouden.",
+    "Live versie gebruikt vier bronbestanden; lokaal gegenereerde grote game-database alleen publiceren indien de transportlimiet dit toestaat."
+  ],
+  "technical": {
+    "rebuild": "geslaagd",
+    "generatedDatabaseBytes": 57654974,
+    "playerCount": 98128,
+    "allScripts": [
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 7.83,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 7.89,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 3.27,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 0.94,
+        "baselineExit": 1,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 1.09,
+        "baselineExit": 1,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 4.47,
+        "baselineExit": 1,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 0.36,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 0.08,
+        "baselineExit": 1,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 1.02,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 0.08,
+        "baselineExit": 1,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 2.14,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 10.47,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 11.18,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 12.11,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 9.95,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 16.69,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 13.39,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 24.47,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 10.35,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 0.11,
+        "baselineExit": 1,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 14.55,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 12.01,
+        "baselineExit": null
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 9.43,
+        "baselineExit": null
+      }
+    ],
+    "passed": 17,
+    "existingFailures": 6,
+    "newFailures": 0,
+    "route": "zes volledige UI-antwoordroutes, naamvarianten en hergebruik geslaagd",
+    "soloNederland": "270 borden, 6750 geldige vakken",
+    "soloWereld": "270 borden, 6750 geldige vakken",
+    "publicationScope": "actieve bronlaag en broncontrolebestanden; lokaal herbouwde afgeleide game-database niet geüpload wegens omvang en onbereikbare rechtstreekse Git-route; live code bouwt zelf uit bronbestanden",
+    "backup": "ZIP van main 92a8747892522668ed38b8b2dbb176ad52ffb609; hoofdbron, game-database, voortgang en correctielaag geverifieerd met Git blob-hashes"
+  }
+}

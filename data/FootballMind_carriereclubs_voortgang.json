@@ -996,6 +996,7 @@
     "FM-PANINI-cd776d5bc1f65d",
     "FM-PANINI-ce46425933f62d",
     "FM-PANINI-ce8dbac34ea450",
+    "FM-PANINI-cfbf5bced3433f",
     "FM-PANINI-d43e4122363e1f",
     "FM-PANINI-d58cb419e35aab",
     "FM-PANINI-d762e3ac11ae9d",
@@ -27005,11 +27006,11 @@
       "alleen_alias": 1
     },
     "dutchUniqueMatchedPlayers": 3404,
-    "uniqueMatchedPlayers": 26450,
-    "changedPlayers": 20499,
+    "uniqueMatchedPlayers": 26451,
+    "changedPlayers": 20500,
     "playersWithNewClubs": 45,
-    "newClubLinks": 7929,
-    "seniorEvidenceAdded": 48728,
+    "newClubLinks": 7935,
+    "seniorEvidenceAdded": 48735,
     "fullyCheckedCareers": 0,
     "newPlayers": 485,
     "removedLinks": 9,
@@ -29630,7 +29631,7 @@
       "Spanje/spanje-tm-openstaand.json.gz": 903,
       "Spanje/spanje-wikidata-openstaand.json.gz": 16383
     },
-    "lastUserReportedFix": "john-de-wolf-feedback-2026-12-31"
+    "lastUserReportedFix": "didier-martel-feedback-2026-12-31"
   },
   "report": "data/FootballMind_carriereclubs_achterstanden.json",
   "reviewFile": "data/carrierecontrole/achterstand-2026-12-31-opgelost.json.gz",
@@ -29654,6 +29655,7 @@
     "FM-NFT-14106",
     "FM-NFT-18127",
     "FM-NFT-18321",
+    "FM-PANINI-cfbf5bced3433f",
     "FM-PANINI-fef6cdfd3907a2",
     "FM-SC-beereroy001",
     "FM-SC-colinjur001",
@@ -54371,6 +54373,91 @@
       "regressionTest": "tools/audit_john_de_wolf.mjs",
       "sourceBlob": "1b549b12215995b95d703381f33251d0d99ebb63",
       "coverage": "all seven verified professional senior club spells, not all historical amateur appearances"
+    },
+    {
+      "batch": "didier-martel-feedback-2026-12-31",
+      "date": "2026-12-31",
+      "playerId": "FM-PANINI-cfbf5bced3433f",
+      "name": "Didier Martel",
+      "countries": [
+        "Nederland",
+        "Frankrijk"
+      ],
+      "reportedClues": [
+        "Frankrijk",
+        "FC Utrecht"
+      ],
+      "rootCause": "Missing French nationality/country clue, only FC Utrecht in career. No engine error.",
+      "sources": [
+        "https://www.fcutrecht.nl/nieuws/2014/10/didier-martel-als-scout-terug-bij-fc-utrecht/",
+        "https://www.vi.nl/nieuws/utrecht-koopt-franse-spits",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=114&persid=3658",
+        "https://histoiredupsg.fr/didier-martel/",
+        "https://www.transfermarkt.nl/didier-martel/profil/spieler/4431",
+        "https://fr.wikipedia.org/wiki/Didier_Martel"
+      ],
+      "addedClubs": [
+        "Vitesse",
+        "Helmond Sport",
+        "Nîmes Olympique",
+        "LB Châteauroux",
+        "ASOA Valence",
+        "Paris Saint-Germain"
+      ],
+      "countryClueAdded": "Frankrijk",
+      "countryClueNote": "Confirmed French nationality; legacy country-clue field internationalTeams does not establish that the player was capped for France.",
+      "firstTeamConfirmed": [
+        "FC Utrecht",
+        "Vitesse",
+        "Helmond Sport",
+        "Nîmes Olympique",
+        "LB Châteauroux",
+        "ASOA Valence",
+        "Paris Saint-Germain"
+      ],
+      "newPlayers": 0,
+      "improvedPlayers": 1,
+      "newClubLinks": 6,
+      "seniorEvidenceAdded": 7,
+      "technical": {
+        "player": "Didier Martel",
+        "id": "FM-PANINI-cfbf5bced3433f",
+        "playerCount": 98613,
+        "clubs": [
+          "FC Utrecht",
+          "Vitesse",
+          "Helmond Sport",
+          "Nîmes Olympique",
+          "LB Châteauroux",
+          "ASOA Valence",
+          "Paris Saint-Germain"
+        ],
+        "firstTeamClubs": [
+          "FC Utrecht",
+          "Vitesse",
+          "Helmond Sport",
+          "Nîmes Olympique",
+          "LB Châteauroux",
+          "ASOA Valence",
+          "Paris Saint-Germain"
+        ],
+        "countryClue": "Frankrijk",
+        "pairChecks": 28,
+        "alias": true,
+        "negativeCase": true,
+        "reuse": true,
+        "engineAudit": [
+          155,
+          0
+        ]
+      },
+      "previouslyIncorrectAnswer": "row_mismatch",
+      "onlyChangedPlayerRecord": true,
+      "previousMainCommit": "3757dfb77e2b068e7fdf0d0dd926f99c72dd5069",
+      "sourceFile": "data/FootballMind_career_corrections.json",
+      "sourceBlob": "550a081398e9b0a93a08caf545e8d53f7ad19671",
+      "regressionTest": "tools/audit_didier_martel.mjs",
+      "coverage": "all seven verified professional senior club spells; Auxerre youth and uncertain amateur periods excluded."
     }
   ]
 }

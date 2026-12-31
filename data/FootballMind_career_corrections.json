@@ -13892,10 +13892,34 @@
       "id": "FM-PANINI-cfbf5bced3433f",
       "name": "Didier Martel",
       "clubs": [
-        "FC Utrecht"
+        "FC Utrecht",
+        "Vitesse",
+        "Helmond Sport",
+        "Nîmes Olympique",
+        "LB Châteauroux",
+        "ASOA Valence",
+        "Paris Saint-Germain"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
+        "https://www.fcutrecht.nl/nieuws/2014/10/didier-martel-als-scout-terug-bij-fc-utrecht/",
+        "https://www.vi.nl/nieuws/utrecht-koopt-franse-spits",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=114&persid=3658",
+        "https://histoiredupsg.fr/didier-martel/",
+        "https://www.transfermarkt.nl/didier-martel/profil/spieler/4431",
+        "https://fr.wikipedia.org/wiki/Didier_Martel"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht",
+        "Vitesse",
+        "Helmond Sport",
+        "Nîmes Olympique",
+        "LB Châteauroux",
+        "ASOA Valence",
+        "Paris Saint-Germain"
+      ],
+      "internationalTeams": [
+        "Frankrijk"
       ]
     },
     {

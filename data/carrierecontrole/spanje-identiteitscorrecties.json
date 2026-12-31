@@ -1,0 +1,156 @@
+[
+  {
+    "id": "TM424784",
+    "identity": "Luis Javier Suárez Charris",
+    "dob": "1997-12-02",
+    "remove": {
+      "clubs": [
+        "Watford",
+        "Ajax",
+        "FC Groningen",
+        "Liverpool",
+        "Barcelona",
+        "Atlético Madrid"
+      ],
+      "internationalTeams": [
+        "Uruguay"
+      ],
+      "awards": [
+        "Ballon d'Or",
+        "Champions League winnaar"
+      ],
+      "competitions": [
+        "Championship",
+        "Premier League",
+        "Eredivisie"
+      ]
+    },
+    "sources": [
+      "https://www.transfermarkt.com/granada-make-suarez-their-record-signing-watford-keep-parts-of-the-rights/view/news/371893",
+      "https://www.realzaragoza.com/noticias/el-real-zaragoza-llega-a-un-acuerdo-con-el-watford-por-la-cesion-de-luis-suarez",
+      "https://backoffice.sporting.pt/pt/futebol/equipa-principal/plantel/luis-javier-suarez-charris",
+      "https://www.uefa.com/news-media/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-has-won-football-s-most-prestig/"
+    ],
+    "reason": "Colombian international, not the Uruguayan namesake. Watford owned his contract but he never made a first-team appearance; distinct career and official club profiles."
+  },
+  {
+    "id": "TM44352",
+    "identity": "Luis Alberto Suárez Díaz",
+    "dob": "1987-01-24",
+    "remove": {
+      "awards": [
+        "Ballon d'Or"
+      ]
+    },
+    "addAwards": [
+      "Champions League winnaar"
+    ],
+    "sources": [
+      "https://www.uefa.com/news-media/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-has-won-football-s-most-prestig/",
+      "https://www.uefa.com/uefachampionsleague/match/2015227--juventus-vs-barcelona/"
+    ],
+    "reason": "Uruguayan Luis Suárez won Champions League, not Ballon d’Or; UEFA winners list distinguishes the Spanish namesake."
+  },
+  {
+    "id": "LEGEND-LUIS-SUAREZ-SPANJE",
+    "identity": "Luis Suárez Miramontes",
+    "remove": {},
+    "addAwards": [
+      "Champions League winnaar",
+      "Ballon d'Or"
+    ],
+    "sources": [
+      "https://www.uefa.com/news-media/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-has-won-football-s-most-prestig/",
+      "https://www.inter.it/en/archivio_giocatore/G0621/luis-suarez"
+    ],
+    "reason": "Spanish Luis Suárez was the 1960 Ballon d’Or winner and European Cup winner with Inter."
+  },
+  {
+    "id": "TM1174407",
+    "identity": "Raúl Baptista Filipe",
+    "dob": "2004-06-16",
+    "remove": {
+      "clubs": [
+        "Real Madrid"
+      ],
+      "internationalTeams": [
+        "Spanje"
+      ],
+      "awards": [
+        "Champions League winnaar"
+      ],
+      "competitions": [
+        "La Liga"
+      ]
+    },
+    "sources": [
+      "https://www.transfermarkt.com/raul/profil/spieler/1174407",
+      "https://goskyhawks.com/sports/mens-soccer/roster/raul-baptista-filipe/10412",
+      "https://www.realmadrid.com/es-ES/el-club/historia/leyendas-futbol/raul-gonzalez-blanco/"
+    ],
+    "reason": "Portuguese college player, not the Real Madrid Spanish international."
+  },
+  {
+    "id": "TM520093",
+    "identity": "Raul Jonas Steffens",
+    "dob": "1997-07-28",
+    "remove": {
+      "clubs": [
+        "Real Madrid"
+      ],
+      "internationalTeams": [
+        "Spanje"
+      ],
+      "awards": [
+        "Champions League winnaar"
+      ],
+      "competitions": [
+        "La Liga"
+      ]
+    },
+    "sources": [
+      "https://botafogo.com.br/noticias/oportunidade-merecida",
+      "https://www.transfermarkt.com/raul/profil/spieler/520093",
+      "https://www.realmadrid.com/es-ES/el-club/historia/leyendas-futbol/raul-gonzalez-blanco/"
+    ],
+    "reason": "Brazilian goalkeeper; same name is not same identity."
+  },
+  {
+    "id": "TM479587",
+    "identity": "Raul Lô Gonçalves",
+    "dob": "1996-07-11",
+    "remove": {
+      "clubs": [
+        "Real Madrid"
+      ],
+      "internationalTeams": [
+        "Spanje"
+      ],
+      "awards": [
+        "Champions League winnaar"
+      ],
+      "competitions": [
+        "La Liga"
+      ]
+    },
+    "sources": [
+      "https://www.cuiabaesporteclube.com.br/noticia/324/cuiaba-anuncia-o-meia-raul-para-a-sequencia-da-temporada/",
+      "https://www.transfermarkt.nl/raul/profil/spieler/479587",
+      "https://www.realmadrid.com/es-ES/el-club/historia/leyendas-futbol/raul-gonzalez-blanco/"
+    ],
+    "reason": "Brazilian midfielder; DOB and four distinctive career-club overlaps support identity."
+  },
+  {
+    "id": "TM7349",
+    "identity": "Raúl González Blanco",
+    "dob": "1977-06-27",
+    "remove": {},
+    "addAwards": [
+      "Champions League winnaar"
+    ],
+    "sources": [
+      "https://www.realmadrid.com/es-ES/el-club/historia/leyendas-futbol/raul-gonzalez-blanco/"
+    ],
+    "reason": "Correct Spanish international and Real Madrid European Cup winner; award attached to his ID rather than all players named Raúl."
+  }
+]

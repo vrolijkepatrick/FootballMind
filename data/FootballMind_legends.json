@@ -10652,10 +10652,11 @@
         "Uruguay"
       ],
       "awards": [
-        "Ballon d'Or"
+        "Champions League winnaar"
       ],
       "competitions": [],
-      "legend": true
+      "legend": true,
+      "id": "TM44352"
     },
     {
       "identityKey": "luis-suarez-spanje",
@@ -14367,7 +14368,8 @@
       ],
       "awards": [],
       "competitions": [],
-      "legend": true
+      "legend": true,
+      "id": "TM7349"
     },
     {
       "identityKey": "ray-clemence",

@@ -19,8 +19,13 @@
         "OGC Nice",
         "Al-Gharafa"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Ajax",
+        "Galatasaray",
+        "OGC Nice",
+        "Real Madrid"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -42,9 +47,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 95402,
+        "playerIndex": 95512,
         "nameLookup": [
-          95402
+          95512
         ],
         "cluePlayers": [
           {
@@ -63,7 +68,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -90,8 +95,13 @@
           "OGC Nice",
           "Al-Gharafa"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Ajax",
+          "Galatasaray",
+          "OGC Nice",
+          "Real Madrid"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -117,9 +127,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 95402,
+          "playerLookup": 95512,
           "nameLookup": [
-            95402
+            95512
           ],
           "cluePlayers": [
             true,
@@ -141,7 +151,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -192,9 +202,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 45767,
+        "playerIndex": 45818,
         "nameLookup": [
-          45767
+          45818
         ],
         "cluePlayers": [
           {
@@ -213,7 +223,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -269,9 +279,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 45767,
+          "playerLookup": 45818,
           "nameLookup": [
-            45767
+            45818
           ],
           "cluePlayers": [
             true,
@@ -293,7 +303,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -340,9 +350,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 21941,
+        "playerIndex": 21970,
         "nameLookup": [
-          21941
+          21970
         ],
         "cluePlayers": [
           {
@@ -361,7 +371,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -413,9 +423,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 21941,
+          "playerLookup": 21970,
           "nameLookup": [
-            21941
+            21970
           ],
           "cluePlayers": [
             true,
@@ -437,7 +447,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -489,9 +499,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 94486,
+        "playerIndex": 94596,
         "nameLookup": [
-          94486
+          94596
         ],
         "cluePlayers": [
           {
@@ -510,7 +520,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -567,9 +577,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 94486,
+          "playerLookup": 94596,
           "nameLookup": [
-            94486
+            94596
           ],
           "cluePlayers": [
             true,
@@ -591,7 +601,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -639,9 +649,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 50856,
+        "playerIndex": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           {
@@ -660,7 +670,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -713,9 +723,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 50856,
+          "playerLookup": 50916,
           "nameLookup": [
-            50856
+            50916
           ],
           "cluePlayers": [
             true,
@@ -737,7 +747,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -785,9 +795,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 50856,
+        "playerIndex": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           {
@@ -806,7 +816,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -859,9 +869,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 50856,
+          "playerLookup": 50916,
           "nameLookup": [
-            50856
+            50916
           ],
           "cluePlayers": [
             true,
@@ -883,7 +893,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -932,9 +942,9 @@
     ],
     "sameCanonicalObject": true,
     "usedIndex": {
-      "playerIndex": 50856,
+      "playerIndex": 50916,
       "nameLookup": [
-        50856
+        50916
       ],
       "cluePlayers": [
         {
@@ -953,7 +963,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+      "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
     },
     "result": "GOED",
     "reason": null,
@@ -1006,9 +1016,9 @@
       ],
       "reason": null,
       "usedIndex": {
-        "playerLookup": 50856,
+        "playerLookup": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           true,
@@ -1030,7 +1040,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },
@@ -1078,9 +1088,9 @@
     ],
     "sameCanonicalObject": true,
     "usedIndex": {
-      "playerIndex": 50856,
+      "playerIndex": 50916,
       "nameLookup": [
-        50856
+        50916
       ],
       "cluePlayers": [
         {
@@ -1099,7 +1109,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+      "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
     },
     "result": "GOED",
     "reason": null,
@@ -1152,9 +1162,9 @@
       ],
       "reason": null,
       "usedIndex": {
-        "playerLookup": 50856,
+        "playerLookup": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           true,
@@ -1176,7 +1186,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },
@@ -1203,8 +1213,13 @@
         "OGC Nice",
         "Al-Gharafa"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Ajax",
+        "Galatasaray",
+        "OGC Nice",
+        "Real Madrid"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -1226,9 +1241,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 95402,
+        "playerIndex": 95512,
         "nameLookup": [
-          95402
+          95512
         ],
         "cluePlayers": [
           {
@@ -1247,7 +1262,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -1274,8 +1289,13 @@
           "OGC Nice",
           "Al-Gharafa"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Ajax",
+          "Galatasaray",
+          "OGC Nice",
+          "Real Madrid"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -1301,9 +1321,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 95402,
+          "playerLookup": 95512,
           "nameLookup": [
-            95402
+            95512
           ],
           "cluePlayers": [
             true,
@@ -1325,7 +1345,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1351,8 +1371,13 @@
         "OGC Nice",
         "Al-Gharafa"
       ],
-      "firstTeamClubs": [],
-      "firstTeamEvidence": "niet afzonderlijk vastgelegd",
+      "firstTeamClubs": [
+        "Ajax",
+        "Galatasaray",
+        "OGC Nice",
+        "Real Madrid"
+      ],
+      "firstTeamEvidence": "expliciete bronvelden",
       "internationalTeams": [
         "Nederland"
       ],
@@ -1374,9 +1399,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 95402,
+        "playerIndex": 95512,
         "nameLookup": [
-          95402
+          95512
         ],
         "cluePlayers": [
           {
@@ -1395,7 +1420,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -1422,8 +1447,13 @@
           "OGC Nice",
           "Al-Gharafa"
         ],
-        "firstTeamClubs": [],
-        "firstTeamClubsSource": "niet afzonderlijk vastgelegd",
+        "firstTeamClubs": [
+          "Ajax",
+          "Galatasaray",
+          "OGC Nice",
+          "Real Madrid"
+        ],
+        "firstTeamClubsSource": "expliciete bronvelden",
         "internationalTeams": [
           "Nederland"
         ],
@@ -1449,9 +1479,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 95402,
+          "playerLookup": 95512,
           "nameLookup": [
-            95402
+            95512
           ],
           "cluePlayers": [
             true,
@@ -1473,7 +1503,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1524,9 +1554,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 45767,
+        "playerIndex": 45818,
         "nameLookup": [
-          45767
+          45818
         ],
         "cluePlayers": [
           {
@@ -1545,7 +1575,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -1601,9 +1631,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 45767,
+          "playerLookup": 45818,
           "nameLookup": [
-            45767
+            45818
           ],
           "cluePlayers": [
             true,
@@ -1625,7 +1655,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1676,9 +1706,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 45767,
+        "playerIndex": 45818,
         "nameLookup": [
-          45767
+          45818
         ],
         "cluePlayers": [
           {
@@ -1697,7 +1727,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -1753,9 +1783,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 45767,
+          "playerLookup": 45818,
           "nameLookup": [
-            45767
+            45818
           ],
           "cluePlayers": [
             true,
@@ -1777,7 +1807,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1824,9 +1854,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 21941,
+        "playerIndex": 21970,
         "nameLookup": [
-          21941
+          21970
         ],
         "cluePlayers": [
           {
@@ -1845,7 +1875,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -1897,9 +1927,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 21941,
+          "playerLookup": 21970,
           "nameLookup": [
-            21941
+            21970
           ],
           "cluePlayers": [
             true,
@@ -1921,7 +1951,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1968,9 +1998,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 21941,
+        "playerIndex": 21970,
         "nameLookup": [
-          21941
+          21970
         ],
         "cluePlayers": [
           {
@@ -1989,7 +2019,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -2041,9 +2071,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 21941,
+          "playerLookup": 21970,
           "nameLookup": [
-            21941
+            21970
           ],
           "cluePlayers": [
             true,
@@ -2065,7 +2095,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2117,9 +2147,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 94486,
+        "playerIndex": 94596,
         "nameLookup": [
-          94486
+          94596
         ],
         "cluePlayers": [
           {
@@ -2138,7 +2168,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -2195,9 +2225,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 94486,
+          "playerLookup": 94596,
           "nameLookup": [
-            94486
+            94596
           ],
           "cluePlayers": [
             true,
@@ -2219,7 +2249,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2271,9 +2301,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 94486,
+        "playerIndex": 94596,
         "nameLookup": [
-          94486
+          94596
         ],
         "cluePlayers": [
           {
@@ -2292,7 +2322,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -2349,9 +2379,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 94486,
+          "playerLookup": 94596,
           "nameLookup": [
-            94486
+            94596
           ],
           "cluePlayers": [
             true,
@@ -2373,7 +2403,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2421,9 +2451,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 50856,
+        "playerIndex": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           {
@@ -2442,7 +2472,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -2495,9 +2525,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 50856,
+          "playerLookup": 50916,
           "nameLookup": [
-            50856
+            50916
           ],
           "cluePlayers": [
             true,
@@ -2519,7 +2549,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2567,9 +2597,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 50856,
+        "playerIndex": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           {
@@ -2588,7 +2618,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -2641,9 +2671,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 50856,
+          "playerLookup": 50916,
           "nameLookup": [
-            50856
+            50916
           ],
           "cluePlayers": [
             true,
@@ -2665,7 +2695,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2713,9 +2743,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 50856,
+        "playerIndex": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           {
@@ -2734,7 +2764,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -2787,9 +2817,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 50856,
+          "playerLookup": 50916,
           "nameLookup": [
-            50856
+            50916
           ],
           "cluePlayers": [
             true,
@@ -2811,7 +2841,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2859,9 +2889,9 @@
       ],
       "sameCanonicalObject": true,
       "usedIndex": {
-        "playerIndex": 50856,
+        "playerIndex": 50916,
         "nameLookup": [
-          50856
+          50916
         ],
         "cluePlayers": [
           {
@@ -2880,7 +2910,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
       },
       "result": "GOED",
       "reason": null,
@@ -2933,9 +2963,9 @@
         ],
         "reason": null,
         "usedIndex": {
-          "playerLookup": 50856,
+          "playerLookup": 50916,
           "nameLookup": [
-            50856
+            50916
           ],
           "cluePlayers": [
             true,
@@ -2957,7 +2987,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -3005,9 +3035,9 @@
     ],
     "sameCanonicalObject": true,
     "usedIndex": {
-      "playerIndex": 21941,
+      "playerIndex": 21970,
       "nameLookup": [
-        21941
+        21970
       ],
       "cluePlayers": [
         {
@@ -3026,7 +3056,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4"
+      "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
     },
     "result": "FOUT",
     "reason": "✕ Dennis Bergkamp is fout voor Speler 1 · beurt voorbij",
@@ -3073,9 +3103,9 @@
       ],
       "reason": "row_mismatch",
       "usedIndex": {
-        "playerLookup": 21941,
+        "playerLookup": 21970,
         "nameLookup": [
-          21941
+          21970
         ],
         "cluePlayers": [
           false,
@@ -3097,7 +3127,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "676eda6f7af1ccb614975e0112cb15567e779811b67cd8178480b16ee221e8b4",
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },

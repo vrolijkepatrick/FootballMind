@@ -32,7 +32,7 @@ Carrièreclubs: Ajax, Inter, Galatasaray, Real Madrid, OGC Nice, Al-Gharafa.
 Nationaal team: Nederland.
 Competities: Eredivisie, Serie A, Süper Lig, La Liga, Ligue 1.
 Aliassen: geen.
-Eerste-elftalclubs: niet afzonderlijk bewezen in de bron.
+Eerste-elftalclubs: Ajax, Galatasaray, OGC Nice, Real Madrid.
 
 ### Johan Cruijff
 

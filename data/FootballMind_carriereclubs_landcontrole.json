@@ -380,6 +380,56 @@
     "baseCommit": "f29ba4e55c7eb64df17674134742209c8b28fe53",
     "backupBranch": "backup-voor-panini-hercontrole-2026-12-31",
     "correctionsBlob": "ba996134e47538216a5b458aea63f61fb7a4e579",
-    "status": "awaiting publication and live verification"
+    "status": "merged and independently verified on main and the published game inputs",
+    "mainVerified": true,
+    "branchCommit": "667a4fd13bd6d708f7b410bb4542e15b9526438d",
+    "mergeCommit": "141e3a422f74536257de08f3f353229d62879845",
+    "mergeCommitURL": "https://github.com/vrolijkepatrick/FootballMind/commit/141e3a422f74536257de08f3f353229d62879845",
+    "pullRequest": "https://github.com/vrolijkepatrick/FootballMind/pull/36",
+    "pullRequestNumber": 36,
+    "liveVerification": {
+      "date": "2026-12-31",
+      "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+      "status": "verified: published inputs, game page, script and engine all match actual main; live inputs rebuilt and verified byte-identical to local generated database; targeted tests independently re-run from live inputs",
+      "attemptLog": "attempt 1 HTTP 200 121ffd53d25fbe35ffe2a5954035f9bf392635ea\nattempt 2 HTTP 200 121ffd53d25fbe35ffe2a5954035f9bf392635ea\nattempt 3 HTTP 200 ba996134e47538216a5b458aea63f61fb7a4e579\ngame/index.html d1f1fb09dd3efec7dd2263d46c3a767367242a4e\ngame/database.js 684d9e33792c38470ab522d7f9c521de26105c99\ndata/FootballMind_legends.json 1b549b12215995b95d703381f33251d0d99ebb63\ndata/FootballMind_club_competitions.json 6b97bc0281b9de2b63dc05dbf16184bcbb62449b\ngame/script.js 8a88c8d60436adec4fb730828a83b6d768ede2c2\ndata/FootballMind_database.json 58e24bef40f47c9385476b7f2e743bb16254afb2\n{\n  playerCount: 98613,\n  engineAudit: [ 155, 0 ],\n  ambiguities: 79,\n  inputRevision: 'af629fade351f38c55d5c5bcb971e728a18e4de3464a817b0cefcf79cb4be7bc',\n  builtGameSHA256: '3c10547996e46683980a9f23269120c2aad3ec593ac4d5d674013a5e662da38c'\n}\n",
+      "sourceBlobHashesMatchMain": {
+        "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+        "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+        "data/FootballMind_career_corrections.json": "ba996134e47538216a5b458aea63f61fb7a4e579",
+        "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+        "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+        "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+        "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+      },
+      "playerCount": 98613,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "ambiguities": 79,
+      "inputRevision": "af629fade351f38c55d5c5bcb971e728a18e4de3464a817b0cefcf79cb4be7bc",
+      "builtGameSHA256": "3c10547996e46683980a9f23269120c2aad3ec593ac4d5d674013a5e662da38c",
+      "targetedLiveTests": {
+        "before": 98613,
+        "after": 98613,
+        "changed": 646,
+        "checked": 646,
+        "clubChecks": 207,
+        "countryChecks": 650,
+        "sourceWitnesses": 568,
+        "pairs": 2246,
+        "negative": 650,
+        "reuse": 2035,
+        "aliases": 2,
+        "engineAudit": [
+          155,
+          0
+        ],
+        "lostFields": 0,
+        "duplicateCanonicalIDs": 0,
+        "newAmbiguities": 0
+      },
+      "note": "No manual visual gameplay test; independently verified actual public source files and rebuilt active database. Game cache revision reads four source files with no-store."
+    }
   }
 }

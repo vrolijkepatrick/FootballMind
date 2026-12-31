@@ -8399,14 +8399,35 @@
       "name": "John de Wolf",
       "aliases": [],
       "clubs": [
-        "Feyenoord"
+        "Feyenoord",
+        "Sparta Rotterdam",
+        "FC Groningen",
+        "Wolverhampton Wanderers",
+        "VVV-Venlo",
+        "H. Ashkelon",
+        "Helmond Sport"
       ],
       "internationalTeams": [
         "Nederland"
       ],
       "awards": [],
       "competitions": [],
-      "legend": true
+      "legend": true,
+      "firstTeamClubs": [
+        "Sparta Rotterdam",
+        "FC Groningen",
+        "Feyenoord",
+        "Wolverhampton Wanderers",
+        "VVV-Venlo",
+        "H. Ashkelon",
+        "Helmond Sport"
+      ],
+      "sources": [
+        "https://historie.vvv-venlo.nl/nl/spelers/Wolf/John/10-12-1962",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=100&persid=565",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=2725&persid=565",
+        "https://www.feyenoordshirtmuseum.nl/teamoverzichten/spelers-a-k/a-m/w/wolf-john-de"
+      ]
     },
     {
       "identityKey": "john-greig",

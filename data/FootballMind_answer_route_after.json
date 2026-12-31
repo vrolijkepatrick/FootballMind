@@ -68,7 +68,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -151,7 +151,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -223,7 +223,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -303,7 +303,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -371,7 +371,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -447,7 +447,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -520,7 +520,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -601,7 +601,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -670,7 +670,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -747,7 +747,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -816,7 +816,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -893,7 +893,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -963,7 +963,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+      "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
     },
     "result": "GOED",
     "reason": null,
@@ -1040,7 +1040,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },
@@ -1109,7 +1109,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+      "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
     },
     "result": "GOED",
     "reason": null,
@@ -1186,7 +1186,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },
@@ -1262,7 +1262,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -1345,7 +1345,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1420,7 +1420,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -1503,7 +1503,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1575,7 +1575,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -1655,7 +1655,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1727,7 +1727,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -1807,7 +1807,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -1875,7 +1875,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -1951,7 +1951,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2019,7 +2019,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -2095,7 +2095,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2168,7 +2168,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -2249,7 +2249,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2322,7 +2322,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -2403,7 +2403,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2472,7 +2472,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -2549,7 +2549,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2618,7 +2618,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -2695,7 +2695,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2764,7 +2764,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -2841,7 +2841,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -2910,7 +2910,7 @@
         "normalization": "2026-11-player-identity-v2",
         "cache": 5,
         "cacheKey": "game-database-v7",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
       },
       "result": "GOED",
       "reason": null,
@@ -2987,7 +2987,7 @@
         "versions": {
           "database": 5,
           "normalization": "2026-11-player-identity-v2",
-          "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+          "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
           "cache": 5,
           "cacheKey": "game-database-v7"
         },
@@ -3056,7 +3056,7 @@
       "normalization": "2026-11-player-identity-v2",
       "cache": 5,
       "cacheKey": "game-database-v7",
-      "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1"
+      "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21"
     },
     "result": "FOUT",
     "reason": "✕ Dennis Bergkamp is fout voor Speler 1 · beurt voorbij",
@@ -3127,7 +3127,7 @@
       "versions": {
         "database": 5,
         "normalization": "2026-11-player-identity-v2",
-        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+        "inputRevision": "0cd03efeef16b7a7163daff9381ce3e169311abc5cdc486954c3c555a4ceac21",
         "cache": 5,
         "cacheKey": "game-database-v7"
       },

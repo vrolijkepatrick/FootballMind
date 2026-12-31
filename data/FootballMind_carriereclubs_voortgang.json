@@ -3605,6 +3605,7 @@
     "LEGEND-JARI-LITMANEN",
     "LEGEND-JEAN-PIERRE-PAPIN",
     "LEGEND-JOHN-BARNES",
+    "LEGEND-JOHN-DE-WOLF",
     "LEGEND-JOSE-LUIS-GAYA",
     "LEGEND-JURGEN-KLINSMANN",
     "LEGEND-JUST-FONTAINE",
@@ -27004,11 +27005,11 @@
       "alleen_alias": 1
     },
     "dutchUniqueMatchedPlayers": 3404,
-    "uniqueMatchedPlayers": 26449,
-    "changedPlayers": 20498,
+    "uniqueMatchedPlayers": 26450,
+    "changedPlayers": 20499,
     "playersWithNewClubs": 45,
-    "newClubLinks": 7924,
-    "seniorEvidenceAdded": 48721,
+    "newClubLinks": 7929,
+    "seniorEvidenceAdded": 48728,
     "fullyCheckedCareers": 0,
     "newPlayers": 485,
     "removedLinks": 9,
@@ -29628,7 +29629,8 @@
       "Spanje/spanje-openstaand.json.gz": 3774,
       "Spanje/spanje-tm-openstaand.json.gz": 903,
       "Spanje/spanje-wikidata-openstaand.json.gz": 16383
-    }
+    },
+    "lastUserReportedFix": "john-de-wolf-feedback-2026-12-31"
   },
   "report": "data/FootballMind_carriereclubs_achterstanden.json",
   "reviewFile": "data/carrierecontrole/achterstand-2026-12-31-opgelost.json.gz",
@@ -29699,6 +29701,7 @@
     "LEGEND-JAN-M-LBY",
     "LEGEND-JEAN-PIERRE-PAPIN",
     "LEGEND-JOHN-BARNES",
+    "LEGEND-JOHN-DE-WOLF",
     "LEGEND-JOSE-LUIS-GAYA",
     "LEGEND-JURGEN-KLINSMANN",
     "LEGEND-JUST-FONTAINE",
@@ -54289,6 +54292,85 @@
         "builtGameSHA256": "0302f67d9f338abbcdb2346a5246c049df883ac2fabe1d5d44e16ba58aff0a99",
         "note": "Game script fetches four source JSON files with cache:no-store, hashes their revision and rebuilds stale cache. Live engine and all sources matched main. Static generated game JSON deliberately not pushed (large and not used by active game). No manual visual browser gameplay test."
       }
+    }
+  ],
+  "userReportedFixes": [
+    {
+      "batch": "john-de-wolf-feedback-2026-12-31",
+      "date": "2026-12-31",
+      "playerId": "LEGEND-JOHN-DE-WOLF",
+      "name": "John de Wolf",
+      "country": "Nederland",
+      "reportedClues": [
+        "Sparta",
+        "Feyenoord"
+      ],
+      "rootCause": "Sparta absent from career clubs, so row_mismatch. No engine error.",
+      "sources": [
+        "https://historie.vvv-venlo.nl/nl/spelers/Wolf/John/10-12-1962",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=100&persid=565",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=2725&persid=565",
+        "https://www.feyenoordshirtmuseum.nl/teamoverzichten/spelers-a-k/a-m/w/wolf-john-de"
+      ],
+      "addedClubs": [
+        "Sparta Rotterdam",
+        "Wolverhampton Wanderers",
+        "VVV-Venlo",
+        "H. Ashkelon",
+        "Helmond Sport"
+      ],
+      "clubNameNote": "H. Ashkelon is the existing database spelling for Hapoel Ashkelon.",
+      "firstTeamConfirmed": [
+        "Sparta Rotterdam",
+        "FC Groningen",
+        "Feyenoord",
+        "Wolverhampton Wanderers",
+        "VVV-Venlo",
+        "H. Ashkelon",
+        "Helmond Sport"
+      ],
+      "newPlayers": 0,
+      "improvedPlayers": 1,
+      "newClubLinks": 5,
+      "seniorEvidenceAdded": 7,
+      "technical": {
+        "player": "John de Wolf",
+        "id": "LEGEND-JOHN-DE-WOLF",
+        "playerCount": 98613,
+        "clubs": [
+          "Feyenoord",
+          "Sparta Rotterdam",
+          "FC Groningen",
+          "Wolverhampton Wanderers",
+          "VVV-Venlo",
+          "H. Ashkelon",
+          "Helmond Sport"
+        ],
+        "firstTeamClubs": [
+          "Sparta Rotterdam",
+          "FC Groningen",
+          "Feyenoord",
+          "Wolverhampton Wanderers",
+          "VVV-Venlo",
+          "H. Ashkelon",
+          "Helmond Sport"
+        ],
+        "pairChecks": 21,
+        "spartaAlias": true,
+        "negativeCase": true,
+        "reuse": true,
+        "engineAudit": [
+          155,
+          0
+        ]
+      },
+      "previouslyIncorrectAnswer": "row_mismatch",
+      "onlyChangedPlayerRecord": true,
+      "previousMainCommit": "14378f90aafd7408215706e9ffd12ac7265ee4d5",
+      "sourceFile": "data/FootballMind_legends.json",
+      "regressionTest": "tools/audit_john_de_wolf.mjs",
+      "sourceBlob": "1b549b12215995b95d703381f33251d0d99ebb63",
+      "coverage": "all seven verified professional senior club spells, not all historical amateur appearances"
     }
   ]
 }

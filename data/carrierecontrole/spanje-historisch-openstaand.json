@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGEND-LASZLO-KUBALA",
+    "name": "Laszlo Kubala",
+    "club": "Pro Patria",
+    "season": "1949/50",
+    "competition": "Serie A",
+    "appearanceEvidence": "16 league matches",
+    "sources": [
+      "https://www.fcbarcelona.com/en/fitxa/648245/ladislao-kubala",
+      "https://www.mla.hu/szemely/kubala.laszlo",
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Kubala"
+    ],
+    "contradictingSources": [
+      "https://sport.sky.it/calcio/2014/06/01/matti_da_lega_pro_amarcord_pro_patria",
+      "https://tempofradi.hu/kubala-laszlo-2"
+    ],
+    "reason": "Only friendlies/training; official match evidence contradicted, not added."
+  }
+]

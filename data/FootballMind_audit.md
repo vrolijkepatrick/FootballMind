@@ -1,6 +1,6 @@
 # FootballMind database-audit
 
-98.382 canonieke records. 155 controles geslaagd; 0 verplichte controles mislukt.
+98.501 canonieke records. 155 controles geslaagd; 0 verplichte controles mislukt.
 
 - OK: Zoeken Cruijff → Johan Cruijff
 - OK: Zoeken Bergkamp → Dennis Bergkamp
@@ -159,8 +159,8 @@
 - OK: Wesley Sneijder: alle aanwezige carrièreclubs in clubPlayers en cluePlayers
 
 Ontbrekende afgeleide koppelingen bij geconfigureerde clubs: 0.
-Nog zonder centrale competitiekoppeling: 38.495 verschillende clubnamen uit de volledige bron (inclusief jeugd- en amateurclubs).
-Onzekere aanvullingen: 81; deze zijn overgeslagen om naamgenoten niet verkeerd samen te voegen.
+Nog zonder centrale competitiekoppeling: 38.501 verschillende clubnamen uit de volledige bron (inclusief jeugd- en amateurclubs).
+Onzekere aanvullingen: 79; deze zijn overgeslagen om naamgenoten niet verkeerd samen te voegen.
 
 Alle beschikbare carrièreclubs blijven behouden; volledigheid van de oorspronkelijke carrières is niet extern voor alle spelers gecontroleerd.
 

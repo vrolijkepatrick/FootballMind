@@ -5321,6 +5321,7 @@
     "Azzurri Yverdon",
     "Ação",
     "Añorga",
+    "B SAD",
     "B16 Diamamague",
     "B1903",
     "B1908 Amager",
@@ -9991,6 +9992,7 @@
     "Cobh Ramblers FC",
     "Cobham",
     "Cobras",
+    "Cobreandino",
     "Cobreloa",
     "Cobresal",
     "Cobresol",
@@ -16160,6 +16162,7 @@
     "Gangwon FC",
     "Ganju Iwate",
     "Gansu Tianma",
+    "Ganz TE",
     "Ganzhou Ruishi",
     "Gap",
     "Gapcheon MS",
@@ -29753,6 +29756,7 @@
     "SD Eibar C",
     "SD Eivissa",
     "SD Ejea",
+    "SD Erandio",
     "SD Fisterra",
     "SD Formentera",
     "SD Grixoa",
@@ -33287,6 +33291,7 @@
     "Sporting Melun",
     "Sporting Nord-Isère",
     "Sporting Pedara",
+    "Sporting Portugal",
     "Sporting Praia",
     "Sporting Predappio",
     "Sporting Recco",
@@ -37448,6 +37453,7 @@
     "Vasalund Jgd.",
     "Vasalund/Essinge",
     "Vasalunds IF",
+    "Vasas",
     "Vasas FC",
     "Vasas Jgd.",
     "Vasas SC",
@@ -40180,14 +40186,6 @@
       ]
     },
     {
-      "name": "Luis Suárez",
-      "layer": "legend",
-      "candidates": [
-        "TM424784",
-        "TM44352"
-      ]
-    },
-    {
       "name": "Luisão",
       "layer": "legend",
       "candidates": [
@@ -40346,16 +40344,6 @@
       "candidates": [
         "TM349722",
         "TM54170"
-      ]
-    },
-    {
-      "name": "Raúl",
-      "layer": "legend",
-      "candidates": [
-        "TM479587",
-        "TM520093",
-        "TM1174407",
-        "TM7349"
       ]
     },
     {

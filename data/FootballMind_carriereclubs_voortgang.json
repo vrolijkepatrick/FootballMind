@@ -957,6 +957,7 @@
     "FM-PANINI-46f201dfbdc1f9",
     "FM-PANINI-488bd8e4cd0aaa",
     "FM-PANINI-48c2b57417d491",
+    "FM-PANINI-526781a6c1cae4",
     "FM-PANINI-52a297dcab1aab",
     "FM-PANINI-52d8453b920eaa",
     "FM-PANINI-535a720d142d7b",
@@ -27006,11 +27007,11 @@
       "alleen_alias": 1
     },
     "dutchUniqueMatchedPlayers": 3404,
-    "uniqueMatchedPlayers": 26451,
-    "changedPlayers": 20500,
+    "uniqueMatchedPlayers": 26452,
+    "changedPlayers": 20501,
     "playersWithNewClubs": 45,
-    "newClubLinks": 7935,
-    "seniorEvidenceAdded": 48735,
+    "newClubLinks": 7938,
+    "seniorEvidenceAdded": 48743,
     "fullyCheckedCareers": 0,
     "newPlayers": 485,
     "removedLinks": 9,
@@ -29631,11 +29632,12 @@
       "Spanje/spanje-tm-openstaand.json.gz": 903,
       "Spanje/spanje-wikidata-openstaand.json.gz": 16383
     },
-    "lastUserReportedFix": "didier-martel-feedback-2026-12-31"
+    "lastUserReportedFix": "boogers-bogarde-feedback-2026-12-31"
   },
   "report": "data/FootballMind_carriereclubs_achterstanden.json",
   "reviewFile": "data/carrierecontrole/achterstand-2026-12-31-opgelost.json.gz",
   "nextPriorities": [
+    "Prioritize older FM-PANINI records with sparse career clubs or empty country-clue field; user reported Martel and Boogers. Use reliable nationality/identity and positive senior-appearance sources. Batch feedback to minimize rebuilds and credit use.",
     "First reuse exact unresolved original queue rows with row-hash ledger; do not reprocess resolved assignments.",
     "England: 62,416 original 11footy rows remain; oldest seasons, lower tiers, all non-league Wikidata candidates and missing independent identities; cross-check loans and club predecessors with dated archive evidence.",
     "France and Spain: 3,684 / 3,774 original review rows remain plus overlapping source-only records; historical/lower tiers and disputed identities.",
@@ -29655,6 +29657,7 @@
     "FM-NFT-14106",
     "FM-NFT-18127",
     "FM-NFT-18321",
+    "FM-PANINI-526781a6c1cae4",
     "FM-PANINI-cfbf5bced3433f",
     "FM-PANINI-fef6cdfd3907a2",
     "FM-SC-beereroy001",
@@ -54458,6 +54461,110 @@
       "sourceBlob": "550a081398e9b0a93a08caf545e8d53f7ad19671",
       "regressionTest": "tools/audit_didier_martel.mjs",
       "coverage": "all seven verified professional senior club spells; Auxerre youth and uncertain amateur periods excluded."
+    },
+    {
+      "batch": "boogers-bogarde-feedback-2026-12-31",
+      "date": "2026-12-31",
+      "playerIds": [
+        "FM-PANINI-526781a6c1cae4",
+        "TM645686"
+      ],
+      "reportedClues": [
+        "Nederland",
+        "West Ham United"
+      ],
+      "boogers": {
+        "name": "Marco Boogers",
+        "rootCause": "Old Panini record omitted nationality and three senior clubs (incl. West Ham).",
+        "addedClubs": [
+          "Sparta Rotterdam",
+          "West Ham United",
+          "FC Volendam"
+        ],
+        "countryClueAdded": "Nederland",
+        "firstTeamConfirmed": [
+          "FC Dordrecht",
+          "FC Utrecht",
+          "Fortuna Sittard",
+          "RKC Waalwijk",
+          "Sparta Rotterdam",
+          "West Ham United",
+          "FC Volendam"
+        ],
+        "sources": [
+          "https://www.premierleague.com/en/players/16908/marco-boogers/overview",
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=2191&persid=27596",
+          "https://www.voetbalstats.nl/spelerclubere.php?clubid=2714&persid=27596",
+          "https://www.vi.nl/nieuws/marco-boogers-keert-terug-op-oude-nest",
+          "https://www.soccerbase.com/players/player.sd?player_id=818"
+        ],
+        "held": "FC Groningen loan, official match not reliably confirmed (Soccerbase zero). DS79 maps to existing FC Dordrecht identity. No claim of senior national team caps."
+      },
+      "bogarde": {
+        "name": "Lamare Bogarde",
+        "rootCause": "West Ham–Nederland correctly rejected; actual senior clubs Aston Villa and Bristol Rovers.",
+        "newFirstTeamConfirmation": "Bristol Rovers",
+        "sources": [
+          "https://www.avfc.co.uk/news/2024/august/20/bogarde-signs-new-contract/",
+          "https://next.avfc.co.uk/teams/mens/lamarbogarde",
+          "https://www.soccerbase.com/players/player.sd?player_id=136363"
+        ],
+        "held": "Do not add West Ham; Feyenoord youth not added as senior club."
+      },
+      "newPlayers": 0,
+      "improvedPlayers": 2,
+      "newClubLinks": 3,
+      "seniorEvidenceAdded": 8,
+      "technical": {
+        "playerCount": 98613,
+        "boogers": {
+          "id": "FM-PANINI-526781a6c1cae4",
+          "clubs": [
+            "FC Dordrecht",
+            "FC Utrecht",
+            "Fortuna Sittard",
+            "RKC Waalwijk",
+            "Sparta Rotterdam",
+            "West Ham United",
+            "FC Volendam"
+          ],
+          "firstTeamClubs": [
+            "FC Dordrecht",
+            "FC Utrecht",
+            "Fortuna Sittard",
+            "RKC Waalwijk",
+            "Sparta Rotterdam",
+            "West Ham United",
+            "FC Volendam"
+          ],
+          "countryClue": "Nederland",
+          "pairChecks": 28,
+          "westHamAlias": true,
+          "groningenRejected": true
+        },
+        "bogarde": {
+          "id": "TM645686",
+          "clubs": [
+            "Aston Villa",
+            "Bristol Rovers"
+          ],
+          "firstTeamClubs": [
+            "Aston Villa",
+            "Bristol Rovers"
+          ],
+          "westHamRejected": true,
+          "astonVillaAndBristolAccepted": true
+        },
+        "engineAudit": [
+          155,
+          0
+        ]
+      },
+      "onlyChangedPlayerRecords": true,
+      "previousMainCommit": "e956d6a9cfc4aa121d2d1ccb04a9a27b8cd0284c",
+      "sourceFile": "data/FootballMind_career_corrections.json",
+      "sourceBlob": "121ffd53d25fbe35ffe2a5954035f9bf392635ea",
+      "regressionTest": "tools/audit_boogers_bogarde.mjs"
     }
   ]
 }

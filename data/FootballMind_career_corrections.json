@@ -6799,7 +6799,10 @@
         "FC Dordrecht",
         "FC Utrecht",
         "Fortuna Sittard",
-        "RKC Waalwijk"
+        "RKC Waalwijk",
+        "Sparta Rotterdam",
+        "West Ham United",
+        "FC Volendam"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
@@ -6808,7 +6811,24 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.premierleague.com/en/players/16908/marco-boogers/overview",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=2191&persid=27596",
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=2714&persid=27596",
+        "https://www.vi.nl/nieuws/marco-boogers-keert-terug-op-oude-nest",
+        "https://www.soccerbase.com/players/player.sd?player_id=818"
+      ],
+      "firstTeamClubs": [
+        "FC Dordrecht",
+        "FC Utrecht",
+        "Fortuna Sittard",
+        "RKC Waalwijk",
+        "Sparta Rotterdam",
+        "West Ham United",
+        "FC Volendam"
+      ],
+      "internationalTeams": [
+        "Nederland"
       ]
     },
     {
@@ -106241,10 +106261,14 @@
       "name": "Lamare Bogarde",
       "clubs": [],
       "firstTeamClubs": [
-        "Aston Villa"
+        "Aston Villa",
+        "Bristol Rovers"
       ],
       "sources": [
-        "https://github.com/ethankaufman/PL-History-Dashboard/blob/b90cb4cf563121f3798482f91e119c96d4d5935c/data/player_seasons.csv"
+        "https://github.com/ethankaufman/PL-History-Dashboard/blob/b90cb4cf563121f3798482f91e119c96d4d5935c/data/player_seasons.csv",
+        "https://www.avfc.co.uk/news/2024/august/20/bogarde-signs-new-contract/",
+        "https://next.avfc.co.uk/teams/mens/lamarbogarde",
+        "https://www.soccerbase.com/players/player.sd?player_id=136363"
       ]
     },
     {

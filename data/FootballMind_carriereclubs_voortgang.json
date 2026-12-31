@@ -54252,12 +54252,42 @@
     },
     {
       "branch": "carrierecontrole-achterstanden-2026-12-31",
+      "url": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-achterstanden-2026-12-31",
       "backupBranch": "backup-voor-achterstandcontrole-2026-12-31",
       "baseCommit": "3558a3b95d736f90de0f76ca579a612695911ac1",
-      "status": "tested locally; publication verification pending",
-      "mainVerified": false,
+      "status": "merged and independently verified on main",
+      "mainVerified": true,
+      "branchCommit": "59f9431af1085c543f6636d3b310aae4a4d1e937",
+      "mergeCommit": "d08e4c257395b2279ad3b82146c1db1636f0522c",
+      "mergeCommitURL": "https://github.com/vrolijkepatrick/FootballMind/commit/d08e4c257395b2279ad3b82146c1db1636f0522c",
+      "pullRequest": "https://github.com/vrolijkepatrick/FootballMind/pull/35",
+      "pullRequestNumber": 35,
+      "correctionsBlob": "3b93c4da7996e2e45fad4ecbeb8e4523dadc5635",
       "liveVerification": {
-        "status": "pending"
+        "date": "2026-12-31",
+        "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+        "status": "verified: published inputs, game page, script and engine; independently rebuilt and audited from live inputs",
+        "attemptLog": "attempt 1 HTTP 200 4fb27d57de923c715b9784c05a54d5d97782173e\nattempt 2 HTTP 200 4fb27d57de923c715b9784c05a54d5d97782173e\nattempt 3 HTTP 200 4fb27d57de923c715b9784c05a54d5d97782173e\nattempt 4 HTTP 200 4fb27d57de923c715b9784c05a54d5d97782173e\nattempt 5 HTTP 200 3b93c4da7996e2e45fad4ecbeb8e4523dadc5635\ngame/index.html d1f1fb09dd3efec7dd2263d46c3a767367242a4e\ngame/database.js 684d9e33792c38470ab522d7f9c521de26105c99\ndata/FootballMind_club_competitions.json 6b97bc0281b9de2b63dc05dbf16184bcbb62449b\ndata/FootballMind_legends.json a4b64f380112e907dc213c90dd083fcd838ff824\ngame/script.js 8a88c8d60436adec4fb730828a83b6d768ede2c2\ndata/FootballMind_database.json 58e24bef40f47c9385476b7f2e743bb16254afb2\n{\n  playerCount: 98613,\n  engineAudit: [ 155, 0 ],\n  ambiguities: 79,\n  inputRevision: '2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1',\n  builtGameSHA256: '0302f67d9f338abbcdb2346a5246c049df883ac2fabe1d5d44e16ba58aff0a99'\n}\n",
+        "expectedCorrectionsBlob": "3b93c4da7996e2e45fad4ecbeb8e4523dadc5635",
+        "httpStatus": 200,
+        "sourceBlobHashesMatchMain": {
+          "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+          "data/FootballMind_legends.json": "a4b64f380112e907dc213c90dd083fcd838ff824",
+          "data/FootballMind_career_corrections.json": "3b93c4da7996e2e45fad4ecbeb8e4523dadc5635",
+          "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+          "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+          "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+          "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+        },
+        "playerCount": 98613,
+        "engineAudit": [
+          155,
+          0
+        ],
+        "ambiguities": 79,
+        "inputRevision": "2c6b9422b5a2da1ec004b2dabd1c4aa3ef053a895d329de448b3e07c2140d2a1",
+        "builtGameSHA256": "0302f67d9f338abbcdb2346a5246c049df883ac2fabe1d5d44e16ba58aff0a99",
+        "note": "Game script fetches four source JSON files with cache:no-store, hashes their revision and rebuilds stale cache. Live engine and all sources matched main. Static generated game JSON deliberately not pushed (large and not used by active game). No manual visual browser gameplay test."
       }
     }
   ]

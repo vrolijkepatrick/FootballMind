@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "baseCommit": "da94ba07834cca937c5b41b610f8937d2e057a6e",
-  "status": "partial substantial source rounds; no competition or full career marked complete",
+  "status": "published and live verified; partial substantial source rounds; no competition or full career marked complete",
   "baseline": {
     "playerCount": 98382,
     "engineAudit": [
@@ -6320,11 +6320,41 @@
     "branch": "carrierecontrole-spanje-2026-12-31",
     "url": "https://github.com/vrolijkepatrick/FootballMind/tree/carrierecontrole-spanje-2026-12-31",
     "baseCommit": "da94ba07834cca937c5b41b610f8937d2e057a6e",
-    "status": "local verification; publishing pending",
+    "status": "merged and independently verified on main",
     "backupBranch": "backup-voor-carrierecontrole-spanje-2026-12-31",
-    "mainVerified": false,
+    "mainVerified": true,
     "liveVerification": {
-      "status": "pending"
-    }
+      "status": "verified: published inputs, script and engine; independently rebuilt from live files",
+      "date": "2026-12-31",
+      "gameURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+      "httpStatus": 200,
+      "sourceBlobHashesMatchMain": {
+        "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+        "data/FootballMind_legends.json": "a4b64f380112e907dc213c90dd083fcd838ff824",
+        "data/FootballMind_career_corrections.json": "4fb27d57de923c715b9784c05a54d5d97782173e",
+        "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+        "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+        "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2"
+      },
+      "playerCount": 98501,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "ambiguities": 79,
+      "newHistoricIDsVerified": [
+        "FM-NFT-14106",
+        "FM-NFT-18127",
+        "FM-NFT-18321"
+      ],
+      "wrongColombianLuisSuarezClubsAbsent": true,
+      "note": "Game script fetches four live source JSON files with cache:no-store, verifies input revision and rebuilds on changes. Actual UI was not manually played in browser; six automated UI answer routes were tested locally. Published inputs and engine rebuilt successfully."
+    },
+    "pullRequest": "https://github.com/vrolijkepatrick/FootballMind/pull/34",
+    "pullRequestNumber": 34,
+    "branchCommit": "9346f3d312b6a16714d25c6b0337d330e0b37f73",
+    "mergeCommit": "d7fc330b630b074ab56b5048fb91b3fc608f7e33",
+    "mergeCommitURL": "https://github.com/vrolijkepatrick/FootballMind/commit/d7fc330b630b074ab56b5048fb91b3fc608f7e33",
+    "correctionsBlob": "4fb27d57de923c715b9784c05a54d5d97782173e"
   }
 }

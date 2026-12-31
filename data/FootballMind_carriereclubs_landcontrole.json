@@ -1,0 +1,385 @@
+{
+  "batch": "landcontrole-2026-12-31",
+  "date": "2026-12-31",
+  "baseCommit": "f29ba4e55c7eb64df17674134742209c8b28fe53",
+  "backupBranch": "backup-voor-panini-hercontrole-2026-12-31",
+  "status": "Partial source audit of missing country clues and legacy Panini profiles, plus retained open queues. No new country campaign. No complete careers claimed.",
+  "summary": {
+    "scope": 5943,
+    "panini": 1179,
+    "candidateProfiles": 1474,
+    "identityLinked": 653,
+    "improved": 646,
+    "countries": 646,
+    "newClubs": 204,
+    "firstTeamClubs": 207,
+    "matchWitnesses": 2382,
+    "held": 823,
+    "noCandidate": 4469,
+    "paniniImproved": 0,
+    "clubNameVariantLinks": 2,
+    "newClueLinks": 206,
+    "firstTeamPhysicalPairs": 205,
+    "heldRecords": 841,
+    "heldProfiles": 833,
+    "playerCountBefore": 98613,
+    "playerCountAfter": 98613,
+    "newPlayers": 0,
+    "countriesBeforeMissing": 5940,
+    "countriesAfterMissing": 5294,
+    "countryClueLinks": 650,
+    "queueRowsResolved": 31,
+    "queueUniquePlayersResolved": 18,
+    "queueSeniorRowsResolved": 13,
+    "queueIdentityOnlyRowsResolved": 18,
+    "matchWitnessDateRange": [
+      "2001-09-27",
+      "2026-10-22"
+    ],
+    "clubMatchWitnessRows": 568,
+    "nationalMatchWitnessRows": 1814,
+    "newFullyCheckedCareers": 0
+  },
+  "byCountry": {
+    "Nederland": {
+      "nationalityProfilesAdded": 78,
+      "profilesWithNewClubEvidenceInCountry": 2,
+      "newClueLinksInCountry": 1,
+      "firstTeamClueConfirmationsInCountry": 2,
+      "originalQueueRowsResolved": 0,
+      "originalQueueUniquePlayersResolved": 0,
+      "seniorClubRowsResolved": 0,
+      "identityOnlyRowsResolved": 0,
+      "remainingOriginalQueueRows": 1071,
+      "originalQueueRowsBefore": 1071,
+      "coverage": "partially checked; no complete competition or career coverage"
+    },
+    "Duitsland": {
+      "nationalityProfilesAdded": 11,
+      "profilesWithNewClubEvidenceInCountry": 17,
+      "newClueLinksInCountry": 19,
+      "firstTeamClueConfirmationsInCountry": 19,
+      "originalQueueRowsResolved": 0,
+      "originalQueueUniquePlayersResolved": 0,
+      "seniorClubRowsResolved": 0,
+      "identityOnlyRowsResolved": 0,
+      "remainingOriginalQueueRows": 598,
+      "originalQueueRowsBefore": 598,
+      "coverage": "partially checked; no complete competition or career coverage"
+    },
+    "Engeland": {
+      "nationalityProfilesAdded": 29,
+      "profilesWithNewClubEvidenceInCountry": 11,
+      "newClueLinksInCountry": 18,
+      "firstTeamClueConfirmationsInCountry": 18,
+      "originalQueueRowsResolved": 11,
+      "originalQueueUniquePlayersResolved": 11,
+      "seniorClubRowsResolved": 0,
+      "identityOnlyRowsResolved": 11,
+      "remainingOriginalQueueRows": 75568,
+      "originalQueueRowsBefore": 75579,
+      "coverage": "partially checked; no complete competition or career coverage"
+    },
+    "Frankrijk": {
+      "nationalityProfilesAdded": 100,
+      "profilesWithNewClubEvidenceInCountry": 4,
+      "newClueLinksInCountry": 5,
+      "firstTeamClueConfirmationsInCountry": 5,
+      "originalQueueRowsResolved": 13,
+      "originalQueueUniquePlayersResolved": 5,
+      "seniorClubRowsResolved": 9,
+      "identityOnlyRowsResolved": 4,
+      "remainingOriginalQueueRows": 18421,
+      "originalQueueRowsBefore": 18434,
+      "coverage": "partially checked; no complete competition or career coverage"
+    },
+    "Spanje": {
+      "nationalityProfilesAdded": 32,
+      "profilesWithNewClubEvidenceInCountry": 3,
+      "newClueLinksInCountry": 3,
+      "firstTeamClueConfirmationsInCountry": 3,
+      "originalQueueRowsResolved": 7,
+      "originalQueueUniquePlayersResolved": 4,
+      "seniorClubRowsResolved": 4,
+      "identityOnlyRowsResolved": 3,
+      "remainingOriginalQueueRows": 22269,
+      "originalQueueRowsBefore": 22276,
+      "coverage": "partially checked; no complete competition or career coverage"
+    }
+  },
+  "sources": [
+    {
+      "source": "https://github.com/dcaribou/transfermarkt-datasets",
+      "version": "2026-09-05",
+      "archiveSHA256": "ae2270f7820e09329c423a12562f4494e237d0dc1a4624cff21df050e79d5a18",
+      "license": "CC0 dataset publisher; underlying Transfermarkt source; only derived evidence republished",
+      "use": "Citizenship from identity-matched profiles, dated transfers only for identity; positive minutes of played matches independently matched to same-side lineup; no transfer-only club additions."
+    },
+    {
+      "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+      "version": "2026-11-10 / VDF1",
+      "dbSHA256": "2cec0c72103d6bdc843f239a71b6a711492744ab34af8843e8e75adeeddc3169",
+      "license": "CC BY-NC 4.0, attribution 11footy, non-commercial hobby use only",
+      "use": "Positive played minutes, starter/sub, senior competitions and national teams, no contradictory stats or opposing side records."
+    },
+    {
+      "source": "data/nl-2000-2011/verified.csv; data/nl-2011-2024/verified.csv; data/nl-2024-2026/verified.csv",
+      "version": "official repository main f29ba4e55c7eb64df17674134742209c8b28fe53",
+      "use": "Independent dated match-archive identity evidence; original source URLs included per record."
+    },
+    {
+      "source": "data/carrierecontrole/achterstand-2026-12-31-historische-identiteiten.json.gz",
+      "version": "2026-12-31",
+      "use": "Previously checked Wikidata exact day-precision DOB and source IDs, supplementary identity evidence only."
+    }
+  ],
+  "sourceExclusions": [
+    "Eredivisie top1000: https://eredivisie.nl/algemene-voorwaarden/ does not permit automated bulk mining; no data extracted or reused.",
+    "Fresh Wikidata identity endpoint returned HTTP 503; no incomplete query data used.",
+    "ewenme/squads has no explicit license in repository listing, not imported."
+  ],
+  "method": [
+    "Full primary-name normalization and uniqueness across existing game IDs; exact stable TM identity and independent earlier career match, or multiple corroborating career clubs, dated archive appearances, and day-precision DOB cross-source evidence.",
+    "Citizenship is a FootballMind country clue, NOT a claim of senior international appearances. Only actual senior international matches corroborate national representation.",
+    "TM positive appearance minutes + independent same-side lineup. 11footy actual positive minutes and consistent team ID. Excluded reserve/youth and ambiguous club successors. Dated transfer evidence used solely for identity corroboration.",
+    "Deduplicated physical clubs and source-specific spelling variants; distinct seasons give retained source witnesses, not total senior matches.",
+    "31 original queue records closed by stable source ID and exact name/date or precise club/season, 18 identity-only and 13 proven club rows. Unclosed queues preserved."
+  ],
+  "coverageLimitations": [
+    "1179 legacy Panini profiles screened; 1176 initially lacked country; zero changes proven to standard in this source pass. Older seasons/players remain high-priority, no claim of historical completion.",
+    "4469 of 5943 scoped players did not have candidate in these snapshots. 833 profiles have review records (some also improved in other respects).",
+    "All matches in available snapshots considered for identity candidates; evidenced additions between 2001 and 2026; full world career not established; Italy not started as dedicated country.",
+    "No removal, no new player IDs, no modification to engine/game rules. Original source queues kept immutable."
+  ],
+  "ledgers": {
+    "proof": "data/carrierecontrole/achterstand-2026-12-31-landcontrole-bewijzen.json.gz",
+    "review": "data/carrierecontrole/achterstand-2026-12-31-landcontrole-twijfelgevallen.json.gz",
+    "originalQueueResolutions": "data/carrierecontrole/achterstand-2026-12-31-landcontrole-opgelost.json.gz"
+  },
+  "technical": {
+    "build": "passed; 155/155 engine checks; six full UI answer routes",
+    "targeted": {
+      "before": 98613,
+      "after": 98613,
+      "changed": 646,
+      "checked": 646,
+      "clubChecks": 207,
+      "countryChecks": 650,
+      "sourceWitnesses": 568,
+      "pairs": 2246,
+      "negative": 650,
+      "reuse": 2035,
+      "aliases": 2,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "lostFields": 0,
+      "duplicateCanonicalIDs": 0,
+      "newAmbiguities": 0
+    },
+    "allStandardAndFeedbackAudits": [
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 4,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 4,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 22,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 2,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 5,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 24,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 10,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 45,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 46,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 45,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 42,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 38,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 49,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 38,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 1,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 60,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 48,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 71,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 55,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 30,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 36,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_john_de_wolf.mjs",
+        "exit": 0,
+        "seconds": 0,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_didier_martel.mjs",
+        "exit": 0,
+        "seconds": 0,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_boogers_bogarde.mjs",
+        "exit": 0,
+        "seconds": 0,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      }
+    ],
+    "passed": 20,
+    "knownFailures": 6,
+    "newFailures": 0,
+    "soloNederland": "Country boards {\n  Engeland: 3,\n  'Curaçao': 4,\n  'België': 6,\n  'Servië': 4,\n  Marokko: 4,\n  Duitsland: 4,\n  Finland: 4,\n  Zweden: 4,\n  Noorwegen: 3,\n  'Brazilië': 4,\n  Denemarken: 4\n}\nTopscorer: 51 exact identities; 27 medium boards; wrong namesakes rejected.\nEasy: 25.0/25 cells on average have a curated name, with all three top clubs present.\n270 Dutch boards, 6750 valid cells, 40 clubs, 235 board layouts. Easy uses only its 12-club pool and every square has at least 10 valid players; existing international mode and scores unchanged.\n",
+    "soloWereld": "easy: 17/65 clubs, 90 boards, 2250 valid cells\nmedium: 65/65 clubs, 90 boards, 2250 valid cells\nhard: 65/65 clubs, 90 boards, 2250 valid cells\nEntire international club pool playable; Teams and Solo Nederland unchanged.\n",
+    "generatedGameDatabase": "built locally; game loads 4 active JSON inputs, generated game file not served by active game."
+  },
+  "githubUpdate": {
+    "branch": "carrierecontrole-landcontrole-2026-12-31",
+    "baseCommit": "f29ba4e55c7eb64df17674134742209c8b28fe53",
+    "backupBranch": "backup-voor-panini-hercontrole-2026-12-31",
+    "correctionsBlob": "ba996134e47538216a5b458aea63f61fb7a4e579",
+    "status": "awaiting publication and live verification"
+  }
+}

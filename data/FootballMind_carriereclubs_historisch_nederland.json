@@ -539,11 +539,71 @@
     "generatedGameDatabase": "Rebuilt locally; live game uses four JSON inputs, not generated audit database."
   },
   "githubUpdate": {
+    "batch": "historisch-nederland-panini-2027-01-01",
+    "date": "2027-01-01",
     "branch": "carrierecontrole-historisch-nederland-2027-01-01",
-    "state": "PR 37 prepared pending merge and independent live verification",
     "pullRequest": 37,
     "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/37",
-    "dataCommit": "e3b06ce5c39ea0d9c6ff9f96b443588e490ee605"
+    "dataCommit": "e3b06ce5c39ea0d9c6ff9f96b443588e490ee605",
+    "reportCommit": "11a2a5b037c0d2d14354e9e51b6bfbb98cf99508",
+    "mergeCommit": "5b765ee7b53dd012289d8c6e0ca1dc3048e8afa5",
+    "merged": true,
+    "mainVerified": true,
+    "correctionsBlob": "43b7ac9fa93f1689f7df6e0bdbc755f5be82aaac",
+    "backupBranch": "backup-voor-panini-historische-broncontrole-2027-01-01",
+    "liveVerification": {
+      "checkedAt": "2027-01-01T18:13:15.485800+01:00",
+      "verified": true,
+      "publicURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+      "sourceBlobHashesMain": {
+        "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+        "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+        "data/FootballMind_career_corrections.json": "43b7ac9fa93f1689f7df6e0bdbc755f5be82aaac",
+        "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+        "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+        "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+        "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+      },
+      "publicBlobHashesObserved": {
+        "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+        "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+        "data/FootballMind_career_corrections.json": "43b7ac9fa93f1689f7df6e0bdbc755f5be82aaac",
+        "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+        "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+        "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+        "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+      },
+      "note": "No manual visual gameplay test; checked real public input files and rebuilt active database. The live game reads four source JSON files.",
+      "playerCount": 98613,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "ambiguities": 79,
+      "inputRevision": "cecac1dc150997eaf9ee7e32ad30f757a45215c1e3298d5c7d9af4b0385ecfd8",
+      "builtGameSHA256": "69d16806381b5a57c1a5b2d1e1668d69a630bbfa457c7dd5c6936a7a670aaeab",
+      "allActiveInputsIdenticalToLocalBuild": true,
+      "targetedLiveTests": {
+        "before": 98613,
+        "after": 98613,
+        "changed": 231,
+        "checked": 231,
+        "clubChecks": 187,
+        "countryChecks": 87,
+        "sourceWitnesses": 491,
+        "pairs": 332,
+        "negative": 274,
+        "reuse": 131,
+        "aliases": 0,
+        "engineAudit": [
+          155,
+          0
+        ],
+        "lostFields": 0,
+        "duplicateCanonicalIDs": 0,
+        "newAmbiguities": 0
+      }
+    }
   },
   "nextPriorities": [
     "Historical Dutch candidate register: 200 prioritized club-seasons not completed, including nine inaccessible or unambiguously unmapped. Use stored resume ledger; don’t infer nationality from birth place.",

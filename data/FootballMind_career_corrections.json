@@ -2011,10 +2011,21 @@
       "id": "FM-PANINI-017f35a2fdad8e",
       "name": "Henk ten Cate",
       "clubs": [
-        "Go Ahead Eagles"
+        "Go Ahead Eagles",
+        "Heracles Almelo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-tencahen001",
+        "https://www.wikidata.org/wiki/Q380732",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles",
+        "Heracles Almelo"
       ]
     },
     {
@@ -2120,7 +2131,14 @@
         "MVV Maastricht"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-taihujer001",
+        "https://www.wikidata.org/wiki/Q2071920"
+      ],
+      "firstTeamClubs": [
+        "MVV Maastricht"
       ]
     },
     {
@@ -2176,7 +2194,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-smithjer001",
+        "https://www.wikidata.org/wiki/Q23823786"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -2331,7 +2356,14 @@
         "NAC Breda"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-mukanjea001",
+        "https://www.wikidata.org/wiki/Q3165138"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -2418,7 +2450,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-meijeeri001",
+        "https://www.wikidata.org/wiki/Q697779"
+      ],
+      "firstTeamClubs": [
+        "PSV"
       ]
     },
     {
@@ -2538,7 +2577,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-poellrob001",
+        "https://www.wikidata.org/wiki/Q124419750"
+      ],
+      "firstTeamClubs": [
+        "Heracles Almelo"
       ]
     },
     {
@@ -2582,7 +2628,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-jans0ron001",
+        "https://www.wikidata.org/wiki/Q1375158"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -2641,7 +2694,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-wijnbpie001",
+        "https://www.wikidata.org/wiki/Q2793327"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -2655,7 +2715,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-doufiazi001",
+        "https://www.wikidata.org/wiki/Q1871757"
+      ],
+      "firstTeamClubs": [
+        "PEC Zwolle"
       ]
     },
     {
@@ -2782,7 +2849,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-ibrahali001",
+        "https://www.wikidata.org/wiki/Q1776413"
+      ],
+      "firstTeamClubs": [
+        "De Graafschap"
       ]
     },
     {
@@ -2817,7 +2891,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-ellerjuu001",
+        "https://www.wikidata.org/wiki/Q3811636"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -2855,7 +2936,17 @@
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-graefmau001",
+        "https://www.wikidata.org/wiki/Q3022294",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993"
+      ],
+      "firstTeamClubs": [
+        "Roda JC",
+        "VVV-Venlo"
       ]
     },
     {
@@ -2877,7 +2968,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/stats/p-smeetjor001",
+        "https://www.wikidata.org/wiki/Q2964197"
+      ],
+      "firstTeamClubs": [
+        "FC Volendam"
       ]
     },
     {
@@ -2941,7 +3039,13 @@
         "Heracles Almelo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-mors0joh001"
+      ],
+      "firstTeamClubs": [
+        "Heracles Almelo"
       ]
     },
     {
@@ -2991,7 +3095,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-boererem001",
+        "https://www.wikidata.org/wiki/Q1882014"
+      ],
+      "firstTeamClubs": [
+        "ADO Den Haag"
       ]
     },
     {
@@ -3062,7 +3173,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-pattiton001",
+        "https://www.wikidata.org/wiki/Q2557220"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -3162,12 +3280,23 @@
       "id": "FM-PANINI-147ec64e0368cd",
       "name": "Sigi Lens",
       "clubs": [
-        "Fortuna Sittard"
+        "Fortuna Sittard",
+        "AZ"
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-lens0sig001",
+        "https://www.wikidata.org/wiki/Q2372594",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985"
+      ],
+      "firstTeamClubs": [
+        "AZ",
+        "Fortuna Sittard"
       ]
     },
     {
@@ -3271,7 +3400,13 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/stats/p-jongspas001"
+      ],
+      "firstTeamClubs": [
+        "FC Volendam"
       ]
     },
     {
@@ -3292,7 +3427,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-koskijuk001",
+        "https://www.wikidata.org/wiki/Q2558728"
+      ],
+      "firstTeamClubs": [
+        "Willem II"
       ]
     },
     {
@@ -3317,7 +3459,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-linfojoh001",
+        "https://www.wikidata.org/wiki/Q2202289"
+      ],
+      "firstTeamClubs": [
+        "Fortuna Sittard"
       ]
     },
     {
@@ -3371,7 +3520,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-gesthfra001",
+        "https://www.wikidata.org/wiki/Q2301542"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -3436,7 +3592,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-ruttejos001",
+        "https://www.wikidata.org/wiki/Q14851964"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -3511,7 +3674,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-sturiedw001",
+        "https://www.wikidata.org/wiki/Q386683"
+      ],
+      "firstTeamClubs": [
+        "Vitesse"
       ]
     },
     {
@@ -3532,7 +3702,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-dekkeron001"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -3565,7 +3741,13 @@
         "SC Veendam"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-meertber001"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
       ]
     },
     {
@@ -3678,7 +3860,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-jol00mar001",
+        "https://www.wikidata.org/wiki/Q310181"
+      ],
+      "firstTeamClubs": [
+        "ADO Den Haag"
       ]
     },
     {
@@ -4089,7 +4278,17 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-kruzehen001",
+        "https://www.wikidata.org/wiki/Q1605074",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985"
+      ],
+      "firstTeamClubs": [
+        "FC Den Bosch",
+        "Heracles Almelo"
       ]
     },
     {
@@ -4335,7 +4534,13 @@
         "SC Veendam"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-redmejan001"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
       ]
     },
     {
@@ -4372,7 +4577,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-corbipet001",
+        "https://www.wikidata.org/wiki/Q2191878"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -4448,7 +4660,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-arnolgra001",
+        "https://www.wikidata.org/wiki/Q1336203"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -4530,7 +4749,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-lukasfra001",
+        "https://www.wikidata.org/wiki/Q1837819"
+      ],
+      "firstTeamClubs": [
+        "De Graafschap"
       ]
     },
     {
@@ -4604,7 +4830,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-maessren001",
+        "https://www.wikidata.org/wiki/Q2221571"
+      ],
+      "firstTeamClubs": [
+        "Fortuna Sittard"
       ]
     },
     {
@@ -4713,7 +4946,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-kruysger001",
+        "https://www.wikidata.org/wiki/Q2861332"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -4816,7 +5056,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-leenhaad001",
+        "https://www.wikidata.org/wiki/Q15943131"
+      ],
+      "firstTeamClubs": [
+        "Excelsior"
       ]
     },
     {
@@ -4906,7 +5153,14 @@
         "Go Ahead Eagles"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-witbaton001",
+        "https://www.wikidata.org/wiki/Q15943749"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -4943,7 +5197,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-janssant001",
+        "https://www.wikidata.org/wiki/Q2589326"
+      ],
+      "firstTeamClubs": [
+        "Fortuna Sittard"
       ]
     },
     {
@@ -4958,7 +5219,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-viscaeri001",
+        "https://www.wikidata.org/wiki/Q672118"
+      ],
+      "firstTeamClubs": [
+        "De Graafschap"
       ]
     },
     {
@@ -5010,7 +5278,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-vannijoh001",
+        "https://www.wikidata.org/wiki/Q16070289"
+      ],
+      "firstTeamClubs": [
+        "FC Den Bosch"
       ]
     },
     {
@@ -5033,7 +5308,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-vandehen014",
+        "https://www.wikidata.org/wiki/Q2588496"
+      ],
+      "firstTeamClubs": [
+        "Willem II"
       ]
     },
     {
@@ -5221,7 +5503,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-dekanpie001",
+        "https://www.wikidata.org/wiki/Q2780738"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -5412,7 +5701,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-libreray001",
+        "https://www.wikidata.org/wiki/Q2205029"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -5490,7 +5786,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCTTW310/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-willeron001",
+        "https://www.wikidata.org/wiki/Q7364539"
+      ],
+      "firstTeamClubs": [
+        "FC Twente"
       ]
     },
     {
@@ -5654,7 +5957,13 @@
         "Heracles Almelo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-schulpet004"
+      ],
+      "firstTeamClubs": [
+        "Heracles Almelo"
       ]
     },
     {
@@ -5826,7 +6135,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-youngkev001",
+        "https://www.wikidata.org/wiki/Q6397804"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -5902,7 +6218,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-vonk0mic001",
+        "https://www.wikidata.org/wiki/Q1821670"
+      ],
+      "firstTeamClubs": [
+        "MVV Maastricht"
       ]
     },
     {
@@ -5913,7 +6236,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-vandeton002"
+      ],
+      "firstTeamClubs": [
+        "Excelsior"
       ]
     },
     {
@@ -5964,7 +6293,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
+        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-duim0edw001",
+        "https://www.wikidata.org/wiki/Q2127717"
+      ],
+      "firstTeamClubs": [
+        "PEC Zwolle"
       ]
     },
     {
@@ -6085,7 +6421,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-hoekspet001",
+        "https://www.wikidata.org/wiki/Q64012"
+      ],
+      "firstTeamClubs": [
+        "PSV"
       ]
     },
     {
@@ -6127,7 +6470,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-dekocjoh001",
+        "https://www.wikidata.org/wiki/Q960744"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -6296,7 +6646,17 @@
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-vandemit006",
+        "https://www.wikidata.org/wiki/Q9293193",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht",
+        "PSV"
       ]
     },
     {
@@ -6319,7 +6679,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-vanlojoh003",
+        "https://www.wikidata.org/wiki/Q1387207"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -6441,7 +6808,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-visscger002",
+        "https://www.wikidata.org/wiki/Q13641843"
+      ],
+      "firstTeamClubs": [
+        "PEC Zwolle"
       ]
     },
     {
@@ -6524,7 +6898,17 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-vandejoc002",
+        "https://www.wikidata.org/wiki/Q13737502",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam",
+        "Vitesse"
       ]
     },
     {
@@ -6546,7 +6930,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-schepruu001"
+      ],
+      "firstTeamClubs": [
+        "Heracles Almelo"
       ]
     },
     {
@@ -6562,7 +6952,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-nortapau001",
+        "https://www.wikidata.org/wiki/Q2185316"
+      ],
+      "firstTeamClubs": [
+        "AZ"
       ]
     },
     {
@@ -6590,7 +6987,17 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-snoeimik001",
+        "https://www.wikidata.org/wiki/Q2783457",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987"
+      ],
+      "firstTeamClubs": [
+        "Excelsior",
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -7112,7 +7519,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-broodruu001",
+        "https://www.wikidata.org/wiki/Q1030588"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -7165,7 +7579,14 @@
         "VVV-Venlo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-hassecar001",
+        "https://www.wikidata.org/wiki/Q5042161"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -7223,7 +7644,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-smit0ren001"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -7266,7 +7693,14 @@
         "VVV-Venlo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-torkerem001",
+        "https://www.wikidata.org/wiki/Q3424478"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -7374,7 +7808,20 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q708694",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-berhagre001"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
+      ],
+      "internationalTeams": [
+        "United States",
+        "Verenigde Staten"
       ]
     },
     {
@@ -7484,7 +7931,13 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-bijnejoh001"
+      ],
+      "firstTeamClubs": [
+        "FC Den Bosch"
       ]
     },
     {
@@ -7570,7 +8023,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-brandern001",
+        "https://www.wikidata.org/wiki/Q781937"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -7585,7 +8045,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-korstwil001",
+        "https://www.wikidata.org/wiki/Q2475803"
+      ],
+      "firstTeamClubs": [
+        "Vitesse"
       ]
     },
     {
@@ -7623,7 +8090,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-wiebiber001"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
       ]
     },
     {
@@ -7655,7 +8128,14 @@
         "VVV-Venlo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-braemgee001",
+        "https://www.wikidata.org/wiki/Q2110712"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -7820,7 +8300,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-coorthan001",
+        "https://www.wikidata.org/wiki/Q14851323"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -7883,7 +8370,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-polmarog001",
+        "https://www.wikidata.org/wiki/Q14855246"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -7900,7 +8394,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-berghfra001",
+        "https://www.wikidata.org/wiki/Q434480"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -8062,7 +8563,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-schmirob009",
+        "https://www.wikidata.org/wiki/Q14283109"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -8087,7 +8595,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-klompale001",
+        "https://www.wikidata.org/wiki/Q106511327"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
       ]
     },
     {
@@ -8174,7 +8689,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-vermearj001",
+        "https://www.wikidata.org/wiki/Q1952442"
+      ],
+      "firstTeamClubs": [
+        "MVV Maastricht"
       ]
     },
     {
@@ -8290,7 +8812,17 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCTTW310/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-wilsoulr001",
+        "https://www.wikidata.org/wiki/Q5543688",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995"
+      ],
+      "firstTeamClubs": [
+        "FC Twente",
+        "FC Volendam"
       ]
     },
     {
@@ -8333,7 +8865,13 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-elevemar001"
+      ],
+      "firstTeamClubs": [
+        "Fortuna Sittard"
       ]
     },
     {
@@ -8353,7 +8891,14 @@
         "Heracles Almelo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-grittab0001",
+        "https://www.wikidata.org/wiki/Q303905"
+      ],
+      "firstTeamClubs": [
+        "Heracles Almelo"
       ]
     },
     {
@@ -8589,7 +9134,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-renfumai001",
+        "https://www.wikidata.org/wiki/Q1885411"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -8694,7 +9246,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCTTW310/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-poulsjan002",
+        "https://www.wikidata.org/wiki/Q1947582"
+      ],
+      "firstTeamClubs": [
+        "FC Twente"
       ]
     },
     {
@@ -9096,7 +9655,17 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-vangabar001",
+        "https://www.wikidata.org/wiki/Q809119",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda",
+        "Roda JC"
       ]
     },
     {
@@ -9392,7 +9961,11 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
         "https://www.uefa.com/uefachampionsleague/news/01c3-0e6e7138485a-06b16a8f4d15-1000--zenden-settles-on-marseille-switch/",
-        "https://www.premierleague.com/en/players/4073/boudewijn-zenden/career"
+        "https://www.premierleague.com/en/players/4073/boudewijn-zenden/career",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-zendebou001",
+        "https://www.wikidata.org/wiki/Q271615"
       ],
       "firstTeamClubs": [
         "Barcelona",
@@ -9400,7 +9973,8 @@
         "Middlesbrough",
         "Liverpool",
         "Olympique Marseille",
-        "Sunderland"
+        "Sunderland",
+        "PSV"
       ]
     },
     {
@@ -9505,7 +10079,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-vangohen001",
+        "https://www.wikidata.org/wiki/Q14851355"
+      ],
+      "firstTeamClubs": [
+        "Excelsior"
       ]
     },
     {
@@ -9606,7 +10187,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-curovdej001",
+        "https://www.wikidata.org/wiki/Q2093847"
+      ],
+      "firstTeamClubs": [
+        "Vitesse"
       ]
     },
     {
@@ -9643,7 +10231,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-riekejan001",
+        "https://www.wikidata.org/wiki/Q2485203"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -9764,7 +10359,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-tularroy001",
+        "https://www.wikidata.org/wiki/Q19818894"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -9872,7 +10474,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-eger0rob001"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -9895,7 +10503,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-brouwpet001",
+        "https://www.wikidata.org/wiki/Q15943609"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -10041,7 +10656,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-jalinnic001",
+        "https://www.wikidata.org/wiki/Q10393767"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -10064,7 +10686,13 @@
         "Heracles Almelo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-wiggeben002"
+      ],
+      "firstTeamClubs": [
+        "Heracles Almelo"
       ]
     },
     {
@@ -10151,7 +10779,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-oostrsan001",
+        "https://www.wikidata.org/wiki/Q2572953"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -10162,7 +10797,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-guyt0kee001",
+        "https://www.wikidata.org/wiki/Q2225853"
+      ],
+      "firstTeamClubs": [
+        "AZ"
       ]
     },
     {
@@ -10264,7 +10906,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-gorteedw001",
+        "https://www.wikidata.org/wiki/Q931795"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -10457,7 +11106,16 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-trostren001",
+        "https://www.wikidata.org/wiki/Q2664260",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -10510,7 +11168,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-wittehan002"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -10584,7 +11248,14 @@
         "VVV-Venlo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-smitswer001",
+        "https://www.wikidata.org/wiki/Q17351494"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -10609,7 +11280,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-vansthen002",
+        "https://www.wikidata.org/wiki/Q932236"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -10696,7 +11374,13 @@
         "Heracles Almelo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-lalophan001"
+      ],
+      "firstTeamClubs": [
+        "Heracles Almelo"
       ]
     },
     {
@@ -10760,7 +11444,14 @@
         "VVV-Venlo"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-vandenic018",
+        "https://www.wikidata.org/wiki/Q18225349"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -10810,7 +11501,13 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-plak0pab001"
+      ],
+      "firstTeamClubs": [
+        "ADO Den Haag"
       ]
     },
     {
@@ -11383,7 +12080,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-driesjay001",
+        "https://www.wikidata.org/wiki/Q2017349"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -11575,7 +12279,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-heus0ruu001",
+        "https://www.wikidata.org/wiki/Q2362059"
+      ],
+      "firstTeamClubs": [
+        "AZ"
       ]
     },
     {
@@ -11622,7 +12333,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-reynirem001",
+        "https://www.wikidata.org/wiki/Q2078630"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -11706,7 +12424,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-nijssfra001",
+        "https://www.wikidata.org/wiki/Q14850918"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -11808,7 +12533,13 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-voskahan001"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -11938,7 +12669,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-frasehen001",
+        "https://www.wikidata.org/wiki/Q1366792"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -11993,7 +12731,13 @@
         "Roda JC"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html"
+        "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-vanderoy003"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -12003,7 +12747,13 @@
         "Excelsior"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-demanjun001"
+      ],
+      "firstTeamClubs": [
+        "Excelsior"
       ]
     },
     {
@@ -12242,7 +12992,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-loeffhuu001",
+        "https://www.wikidata.org/wiki/Q2103003"
+      ],
+      "firstTeamClubs": [
+        "Willem II"
       ]
     },
     {
@@ -12336,7 +13093,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-hoekmdan001",
+        "https://www.wikidata.org/wiki/Q1164638"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -12348,7 +13112,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-plompger001",
+        "https://www.wikidata.org/wiki/Q5552586"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -12359,7 +13130,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-weggejan001",
+        "https://www.wikidata.org/wiki/Q2615995"
+      ],
+      "firstTeamClubs": [
+        "PEC Zwolle"
       ]
     },
     {
@@ -12735,7 +13513,14 @@
         "FC Volendam"
       ],
       "sources": [
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/stats/p-vukovivi001",
+        "https://www.wikidata.org/wiki/Q2265921"
+      ],
+      "firstTeamClubs": [
+        "FC Volendam"
       ]
     },
     {
@@ -12788,7 +13573,13 @@
         "FC Utrecht"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html"
+        "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-verromar001"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -12921,7 +13712,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-adelafra001",
+        "https://www.wikidata.org/wiki/Q442430"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -13205,7 +14003,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-dejonjer001",
+        "https://www.wikidata.org/wiki/Q777463"
+      ],
+      "firstTeamClubs": [
+        "MVV Maastricht"
       ]
     },
     {
@@ -13272,7 +14077,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
+        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-veldwfra001",
+        "https://www.wikidata.org/wiki/Q2115802"
+      ],
+      "firstTeamClubs": [
+        "PEC Zwolle"
       ]
     },
     {
@@ -13301,7 +14113,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/08/panini-holland-voetbal-95.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/stats/p-kromhelr001",
+        "https://www.wikidata.org/wiki/Q2362551"
+      ],
+      "firstTeamClubs": [
+        "FC Volendam"
       ]
     },
     {
@@ -13313,7 +14132,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-vanmaber001",
+        "https://www.wikidata.org/wiki/Q298976"
+      ],
+      "firstTeamClubs": [
+        "Fortuna Sittard"
       ]
     },
     {
@@ -13429,7 +14255,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-thijsfra002",
+        "https://www.wikidata.org/wiki/Q1347708"
+      ],
+      "firstTeamClubs": [
+        "Fortuna Sittard"
       ]
     },
     {
@@ -13442,7 +14275,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-dendujoh001",
+        "https://www.wikidata.org/wiki/Q2238737"
+      ],
+      "firstTeamClubs": [
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -14092,10 +14932,15 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://www.voetbalstats.nl/allespereclub.php?clubid=48"
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=48",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-bockljoo001",
+        "https://www.wikidata.org/wiki/Q2167477"
       ],
       "firstTeamClubs": [
-        "HFC Haarlem"
+        "HFC Haarlem",
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -14219,7 +15064,14 @@
         "ADO Den Haag"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-ADOHA305/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-morleton001",
+        "https://www.wikidata.org/wiki/Q2061646"
+      ],
+      "firstTeamClubs": [
+        "ADO Den Haag"
       ]
     },
     {
@@ -14412,7 +15264,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-vanhomar002",
+        "https://www.wikidata.org/wiki/Q323193"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -14461,7 +15320,14 @@
         "SC Veendam"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-dehaahen001",
+        "https://www.wikidata.org/wiki/Q4445989"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
       ]
     },
     {
@@ -14598,7 +15464,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q187457",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Australia",
+        "Australië"
       ]
     },
     {
@@ -14664,7 +15537,13 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q268914",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Nigeria"
       ]
     },
     {
@@ -14756,7 +15635,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-faberern001",
+        "https://www.wikidata.org/wiki/Q1356320"
+      ],
+      "firstTeamClubs": [
+        "PSV"
       ]
     },
     {
@@ -14782,7 +15668,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-gillhhan001",
+        "https://www.wikidata.org/wiki/Q1337178"
+      ],
+      "firstTeamClubs": [
+        "FC Den Bosch"
       ]
     },
     {
@@ -14830,7 +15723,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-wildspie001",
+        "https://www.wikidata.org/wiki/Q1031302"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -14953,7 +15853,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-wilnifab001",
+        "https://www.wikidata.org/wiki/Q2196046"
+      ],
+      "firstTeamClubs": [
+        "De Graafschap"
       ]
     },
     {
@@ -14993,7 +15900,17 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-valcksta001",
+        "https://www.wikidata.org/wiki/Q948439",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994"
+      ],
+      "firstTeamClubs": [
+        "PSV",
+        "VVV-Venlo"
       ]
     },
     {
@@ -15165,7 +16082,13 @@
         "FC Den Bosch"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-elbermar001"
+      ],
+      "firstTeamClubs": [
+        "FC Den Bosch"
       ]
     },
     {
@@ -15234,7 +16157,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-woudswim001",
+        "https://www.wikidata.org/wiki/Q14857021"
+      ],
+      "firstTeamClubs": [
+        "Go Ahead Eagles"
       ]
     },
     {
@@ -15397,7 +16327,14 @@
         "AZ"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-arntzpet001",
+        "https://www.wikidata.org/wiki/Q1539927"
+      ],
+      "firstTeamClubs": [
+        "AZ"
       ]
     },
     {
@@ -15465,7 +16402,13 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-castemar001"
+      ],
+      "firstTeamClubs": [
+        "AZ"
       ]
     },
     {
@@ -15501,7 +16444,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-linskedw001",
+        "https://www.wikidata.org/wiki/Q24294"
+      ],
+      "firstTeamClubs": [
+        "PSV"
       ]
     },
     {
@@ -15624,7 +16574,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-bos00the001",
+        "https://www.wikidata.org/wiki/Q128734"
+      ],
+      "firstTeamClubs": [
+        "Vitesse"
       ]
     },
     {
@@ -15788,10 +16745,18 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://www.voetbalstats.nl/allespereclub.php?clubid=48"
+        "https://www.voetbalstats.nl/allespereclub.php?clubid=48",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-haar0mar002",
+        "https://www.wikidata.org/wiki/Q787484",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987"
       ],
       "firstTeamClubs": [
-        "HFC Haarlem"
+        "HFC Haarlem",
+        "AZ",
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -15904,7 +16869,19 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q525400",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-perezken001"
+      ],
+      "firstTeamClubs": [
+        "MVV Maastricht"
+      ],
+      "internationalTeams": [
+        "Denemarken"
       ]
     },
     {
@@ -15968,7 +16945,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
         "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/stats/p-binkeren001",
+        "https://www.wikidata.org/wiki/Q22001720"
+      ],
+      "firstTeamClubs": [
+        "FC Volendam"
       ]
     },
     {
@@ -16011,7 +16995,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-vandecee003",
+        "https://www.wikidata.org/wiki/Q3160592"
+      ],
+      "firstTeamClubs": [
+        "FC Den Bosch"
       ]
     },
     {
@@ -16023,7 +17014,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SBVEX977/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-waslakoo001",
+        "https://www.wikidata.org/wiki/Q5765642"
+      ],
+      "firstTeamClubs": [
+        "Excelsior"
       ]
     },
     {
@@ -16110,7 +17108,14 @@
         "SC Veendam"
       ],
       "sources": [
-        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
+        "https://www.statscrew.com/worldfootball/stats/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-SCVVE100/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-vandeale001",
+        "https://www.wikidata.org/wiki/Q13428955"
+      ],
+      "firstTeamClubs": [
+        "SC Veendam"
       ]
     },
     {
@@ -16130,7 +17135,13 @@
         "FC Volendam"
       ],
       "sources": [
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/stats/p-vanveeri001"
+      ],
+      "firstTeamClubs": [
+        "FC Volendam"
       ]
     },
     {
@@ -16153,7 +17164,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
-        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html"
+        "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-nok00mic001",
+        "https://www.wikidata.org/wiki/Q23670490"
+      ],
+      "firstTeamClubs": [
+        "De Graafschap"
       ]
     },
     {
@@ -16206,7 +17224,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-suvriwil001",
+        "https://www.wikidata.org/wiki/Q1971609"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -16232,7 +17257,14 @@
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-PECZW169/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-booy0foe001",
+        "https://www.wikidata.org/wiki/Q763334"
+      ],
+      "firstTeamClubs": [
+        "PEC Zwolle"
       ]
     },
     {
@@ -16340,7 +17372,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-blattpie001",
+        "https://www.wikidata.org/wiki/Q2430695"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -16356,7 +17395,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-huibemax001",
+        "https://www.wikidata.org/wiki/Q3373100"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -16372,7 +17418,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-vink0mar001",
+        "https://www.wikidata.org/wiki/Q2306769"
+      ],
+      "firstTeamClubs": [
+        "PSV"
       ]
     },
     {
@@ -16433,7 +17486,14 @@
       ],
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-ringenor001",
+        "https://www.wikidata.org/wiki/Q830964"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -16582,7 +17642,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2015/10/panini-holland-voetbal-88.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-87.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-kaiseruu001",
+        "https://www.wikidata.org/wiki/Q367385"
+      ],
+      "firstTeamClubs": [
+        "FC Den Bosch"
       ]
     },
     {
@@ -16688,7 +17755,14 @@
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
         "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-86.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-verriher001",
+        "https://www.wikidata.org/wiki/Q2625985"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht"
       ]
     },
     {
@@ -16735,7 +17809,17 @@
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetball-93.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-91.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/03/panini-netherlands-voetbal-90.html",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "https://www.statscrew.com/worldfootball/stats/p-alflerob001",
+        "https://www.wikidata.org/wiki/Q2028426",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996"
+      ],
+      "firstTeamClubs": [
+        "FC Utrecht",
+        "Sparta Rotterdam"
       ]
     },
     {
@@ -16835,7 +17919,14 @@
       "sources": [
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-89.html",
         "https://cartophilic-info-exch.blogspot.com/2017/02/panini-netherlands-voetbal-92.html",
-        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html"
+        "https://cartophilic-info-exch.blogspot.com/2017/11/panini-netherlands-voetbal-94.html",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/stats/p-verbejun001",
+        "https://www.wikidata.org/wiki/Q17429493"
+      ],
+      "firstTeamClubs": [
+        "VVV-Venlo"
       ]
     },
     {
@@ -16860,7 +17951,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-2000.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-doomearn001",
+        "https://www.wikidata.org/wiki/Q1993630"
+      ],
+      "firstTeamClubs": [
+        "Roda JC"
       ]
     },
     {
@@ -16903,7 +18001,14 @@
         "https://cartophilic-info-exch.blogspot.com/2016/08/panini-netherlands-voetball-97.html",
         "https://cartophilic-info-exch.blogspot.com/2016/09/panini-netherlands-voetbal-98.html",
         "https://cartophilic-info-exch.blogspot.com/2016/10/panini-netherlands-voetbal-99.html",
-        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/"
+        "https://www.laststicker.com/nl/cards/panini_dutch_voetbal_1995-1996/",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-atmodmaa001",
+        "https://www.wikidata.org/wiki/Q361111"
+      ],
+      "firstTeamClubs": [
+        "NAC Breda"
       ]
     },
     {
@@ -18357,12 +19462,17 @@
       ],
       "firstTeamClubs": [
         "Sparta Rotterdam",
-        "Willem II"
+        "Willem II",
+        "Roda JC"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=90&persid=28535",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=100&persid=28535",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=28535"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=28535",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-caldejim001",
+        "https://www.wikidata.org/wiki/Q769012"
       ]
     },
     {
@@ -18647,12 +19757,17 @@
         "Ajax"
       ],
       "firstTeamClubs": [
-        "Ajax"
+        "Ajax",
+        "De Graafschap"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=9&persid=2989",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=41&persid=2989",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=2989"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=2989",
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-godeeedw001",
+        "https://www.wikidata.org/wiki/Q2008017"
       ]
     },
     {
@@ -18740,12 +19855,17 @@
         "Sparta Rotterdam"
       ],
       "firstTeamClubs": [
-        "Sparta Rotterdam"
+        "Sparta Rotterdam",
+        "AZ"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=13&persid=27954",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=100&persid=27954",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=27954"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=27954",
+        "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "https://www.statscrew.com/worldfootball/stats/p-loggidav001",
+        "https://www.wikidata.org/wiki/Q4335294"
       ]
     },
     {
@@ -18803,13 +19923,18 @@
         "Ajax"
       ],
       "firstTeamClubs": [
-        "Ajax"
+        "Ajax",
+        "Roda JC"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=9&persid=2603",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=42&persid=2603",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=90&persid=2603",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=2603"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=2603",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "https://www.statscrew.com/worldfootball/stats/p-vangemar004",
+        "https://www.wikidata.org/wiki/Q2210908"
       ]
     },
     {
@@ -18819,11 +19944,19 @@
         "Willem II"
       ],
       "firstTeamClubs": [
-        "Willem II"
+        "Willem II",
+        "VVV-Venlo",
+        "Vitesse"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=114&persid=3483",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=3483"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=3483",
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-laroslou001",
+        "https://www.wikidata.org/wiki/Q2084805",
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993",
+        "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993"
       ]
     },
     {
@@ -18885,14 +20018,24 @@
       "firstTeamClubs": [
         "ADO Den Haag",
         "Feyenoord",
-        "NAC Breda"
+        "NAC Breda",
+        "Willem II"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=37&persid=3460",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=42&persid=3460",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=70&persid=3460",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=81&persid=3460",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=3460"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=3460",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q522986",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-kolkkjoo001"
+      ],
+      "internationalTeams": [
+        "Finland"
       ]
     },
     {
@@ -18934,12 +20077,17 @@
         "Fortuna Sittard"
       ],
       "firstTeamClubs": [
-        "Fortuna Sittard"
+        "Fortuna Sittard",
+        "Willem II"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=44&persid=3493",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=2551&persid=3493",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=3493"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=3493",
+        "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-heerimar001",
+        "https://www.wikidata.org/wiki/Q2652992"
       ]
     },
     {
@@ -18953,7 +20101,13 @@
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=9&persid=1504",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=1504"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=1504",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q310803",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Tsjechië"
       ]
     },
     {
@@ -18981,13 +20135,18 @@
       ],
       "firstTeamClubs": [
         "Ajax",
-        "FC Groningen"
+        "FC Groningen",
+        "Willem II"
       ],
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=9&persid=28584",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=38&persid=28584",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=2191&persid=28584",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=28584"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=28584",
+        "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-wijnhcly001",
+        "https://www.wikidata.org/wiki/Q2313462"
       ]
     },
     {
@@ -19192,9 +20351,15 @@
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=13&persid=5405",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=2191&persid=5405",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=5405"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=5405",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q710207",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Marokko"
+      ]
     },
     {
       "id": "VS5666",
@@ -19594,9 +20759,16 @@
       "sources": [
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=70&persid=5004",
         "https://www.voetbalstats.nl/spelerclubere.php?clubid=81&persid=5004",
-        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=5004"
+        "https://www.voetbalstats.nl/spelerclubere.php?clubid=121&persid=5004",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q997143",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Hungary",
+        "Hongarije"
+      ]
     },
     {
       "id": "TM34556",
@@ -22844,9 +24016,15 @@
         "SC Heerenveen"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2006"
+        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2006",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q342237",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Brazilië"
+      ]
     },
     {
       "id": "FM-SC-boersage001",
@@ -23077,9 +24255,16 @@
         "Sparta Rotterdam"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-2009"
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-2009",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q361058",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Slovenia",
+        "Slovenië"
+      ]
     },
     {
       "id": "FM-SC-marzuale001",
@@ -23119,9 +24304,15 @@
         "Feyenoord"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2004"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2004",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q476621",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Zweden"
+      ]
     },
     {
       "id": "FM-SC-digreale001",
@@ -23454,9 +24645,15 @@
         "NEC"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-NECNI719/y-2003"
+        "https://www.statscrew.com/worldfootball/stats/t-NECNI719/y-2003",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q515355",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Polen"
+      ]
     },
     {
       "id": "FM-SC-sloryand001",
@@ -24300,9 +25497,15 @@
         "Feyenoord"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2004"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2004",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q446846",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "België"
+      ]
     },
     {
       "id": "FM-SC-meulebar001",
@@ -24770,9 +25973,16 @@
         "FC Twente"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2009"
+        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2009",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q215438",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "South Africa",
+        "Zuid-Afrika"
+      ]
     },
     {
       "id": "FM-SC-quainber001",
@@ -25114,9 +26324,16 @@
         "Ajax"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-2000"
+        "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-2000",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q221614",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Romania",
+        "Roemenië"
+      ]
     },
     {
       "id": "FM-SC-milicbog001",
@@ -25753,9 +26970,16 @@
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2008",
-        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2007"
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2007",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q310668",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Cote d'Ivoire",
+        "Ivoorkust"
+      ]
     },
     {
       "id": "FM-SC-jenneche001",
@@ -26223,9 +27447,16 @@
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2005",
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2004"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2004",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q1135783",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "United States",
+        "Verenigde Staten"
+      ]
     },
     {
       "id": "FM-PANINI-15c4d930e7f3fc",
@@ -26804,10 +28035,15 @@
         "FC Dordrecht"
       ],
       "firstTeamClubs": [
-        "FC Dordrecht"
+        "FC Dordrecht",
+        "Sparta Rotterdam"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCDDO920/y-2002"
+        "https://www.statscrew.com/worldfootball/stats/t-FCDDO920/y-2002",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-vandedav003",
+        "https://www.wikidata.org/wiki/Q16912210"
       ]
     },
     {
@@ -27514,14 +28750,19 @@
         "Fortuna Sittard",
         "Helmond Sport",
         "SC Cambuur",
-        "VVV-Venlo"
+        "VVV-Venlo",
+        "Roda JC"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-FCEEM944/y-2003",
         "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-2004",
         "https://www.statscrew.com/worldfootball/stats/t-HELSP353/y-2008",
         "https://www.statscrew.com/worldfootball/stats/t-SCCCA999/y-2001",
-        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-2005"
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-2005",
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "https://www.statscrew.com/worldfootball/stats/p-derksdir001",
+        "https://www.wikidata.org/wiki/Q2754400"
       ]
     },
     {
@@ -28086,9 +29327,15 @@
         "PSV"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-2006"
+        "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-2006",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q346789",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Ecuador"
+      ]
     },
     {
       "id": "LEGEND-EDOUARD-DUPLAN",
@@ -28460,7 +29707,13 @@
         "Roda JC"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2002"
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2002",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q353602",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Ghana"
       ]
     },
     {
@@ -29955,11 +31208,16 @@
       ],
       "firstTeamClubs": [
         "FC Dordrecht",
-        "Feyenoord"
+        "Feyenoord",
+        "Sparta Rotterdam"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-FCDDO920/y-2004",
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2002"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2002",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-denooger001",
+        "https://www.wikidata.org/wiki/Q2732908"
       ]
     },
     {
@@ -30460,9 +31718,16 @@
         "De Graafschap"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2007"
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2007",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q2268891",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Latvia",
+        "Letland"
+      ]
     },
     {
       "id": "FM-SC-summegle001",
@@ -33626,10 +34891,21 @@
         "ADO Den Haag"
       ],
       "firstTeamClubs": [
-        "ADO Den Haag"
+        "ADO Den Haag",
+        "FC Utrecht"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2005"
+        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2005",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q1332961",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-obriejoh001"
+      ],
+      "internationalTeams": [
+        "United States",
+        "Verenigde Staten"
       ]
     },
     {
@@ -33694,10 +34970,15 @@
         "De Graafschap"
       ],
       "firstTeamClubs": [
-        "De Graafschap"
+        "De Graafschap",
+        "Vitesse"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2000"
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2000",
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-vandejoh013",
+        "https://www.wikidata.org/wiki/Q733609"
       ]
     },
     {
@@ -33866,12 +35147,17 @@
       "firstTeamClubs": [
         "AZ",
         "De Graafschap",
-        "FC Den Bosch"
+        "FC Den Bosch",
+        "MVV Maastricht"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-2002",
         "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2005",
-        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-2004"
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-2004",
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-volmejoo001",
+        "https://www.wikidata.org/wiki/Q279767"
       ]
     },
     {
@@ -34634,9 +35920,15 @@
         "Go Ahead Eagles"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-2008"
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-2008",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q2341500",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Finland"
+      ]
     },
     {
       "id": "FM-SC-bridjkar001",
@@ -34964,9 +36256,16 @@
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-2009",
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2008"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2008",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q2135132",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "South Africa",
+        "Zuid-Afrika"
+      ]
     },
     {
       "id": "FM-SC-hofmaker002",
@@ -35138,9 +36437,15 @@
         "FC Utrecht"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-2007"
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-2007",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q640904",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "België"
+      ]
     },
     {
       "id": "FM-SC-vaneskev001",
@@ -35709,9 +37014,16 @@
         "Sparta Rotterdam"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-2008"
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-2008",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q730423",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Hungary",
+        "Hongarije"
+      ]
     },
     {
       "id": "FM-SC-steinkwo001",
@@ -35792,9 +37104,15 @@
         "Vitesse"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2010"
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2010",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q937703",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Ghana"
+      ]
     },
     {
       "id": "FM-SC-sidiblas001",
@@ -36437,9 +37755,16 @@
         "FC Utrecht"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-2006"
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-2006",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q1873272",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Romania",
+        "Roemenië"
+      ]
     },
     {
       "id": "FM-SC-dors0luc001",
@@ -37141,9 +38466,15 @@
         "SC Heerenveen"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2000"
+        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2000",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q313610",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Zweden"
+      ]
     },
     {
       "id": "LEGEND-MARCUS-BERG",
@@ -37311,9 +38642,15 @@
         "Roda JC"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2008"
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2008",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q301858",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "België"
+      ]
     },
     {
       "id": "FM-SC-fennemar002",
@@ -37393,10 +38730,15 @@
         "FC Den Bosch"
       ],
       "firstTeamClubs": [
-        "FC Den Bosch"
+        "FC Den Bosch",
+        "Willem II"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-2000"
+        "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-2000",
+        "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-schenmar004",
+        "https://www.wikidata.org/wiki/Q1900413"
       ]
     },
     {
@@ -38895,9 +40237,16 @@
         "FC Utrecht"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-2008"
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-2008",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q373729",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Romania",
+        "Roemenië"
+      ]
     },
     {
       "id": "FM-SC-ilo00mii001",
@@ -39463,11 +40812,15 @@
       ],
       "firstTeamClubs": [
         "FC Den Bosch",
-        "FC Emmen"
+        "FC Emmen",
+        "Sparta Rotterdam"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-2000",
-        "https://www.statscrew.com/worldfootball/stats/t-FCEEM944/y-2003"
+        "https://www.statscrew.com/worldfootball/stats/t-FCEEM944/y-2003",
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-mghizmou001"
       ]
     },
     {
@@ -39660,9 +41013,16 @@
         "FC Twente"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2009"
+        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2009",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q443185",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Iraq",
+        "Irak"
+      ]
     },
     {
       "id": "FM-SC-maachnas001",
@@ -41420,9 +42780,15 @@
         "SC Heerenveen"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2002"
+        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2002",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q299435",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Zweden"
+      ]
     },
     {
       "id": "FM-SC-bollephi001",
@@ -41818,10 +43184,15 @@
         "RKC Waalwijk"
       ],
       "firstTeamClubs": [
-        "RKC Waalwijk"
+        "RKC Waalwijk",
+        "FC Volendam"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-RKCWA694/y-2000"
+        "https://www.statscrew.com/worldfootball/stats/t-RKCWA694/y-2000",
+        "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "https://www.statscrew.com/worldfootball/stats/p-samarrad001",
+        "https://www.wikidata.org/wiki/Q3330060"
       ]
     },
     {
@@ -42227,10 +43598,15 @@
         "ADO Den Haag"
       ],
       "firstTeamClubs": [
-        "ADO Den Haag"
+        "ADO Den Haag",
+        "De Graafschap"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2007"
+        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2007",
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "https://www.statscrew.com/worldfootball/stats/p-victoray001",
+        "https://www.wikidata.org/wiki/Q330689"
       ]
     },
     {
@@ -42324,11 +43700,16 @@
       ],
       "firstTeamClubs": [
         "AZ",
-        "De Graafschap"
+        "De Graafschap",
+        "FC Utrecht"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-2001",
-        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2004"
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2004",
+        "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-robberei001",
+        "https://www.wikidata.org/wiki/Q2371259"
       ]
     },
     {
@@ -42857,11 +44238,16 @@
       ],
       "firstTeamClubs": [
         "Heracles Almelo",
-        "PEC Zwolle"
+        "PEC Zwolle",
+        "NAC Breda"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-2003",
-        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-2000"
+        "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-2000",
+        "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "https://www.statscrew.com/worldfootball/stats/p-roeloric001",
+        "https://www.wikidata.org/wiki/Q2533164"
       ]
     },
     {
@@ -44144,9 +45530,15 @@
         "Roda JC"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2007"
+        "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-2007",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q2083351",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "België"
+      ]
     },
     {
       "id": "FM-SC-landerol001",
@@ -45152,9 +46544,16 @@
         "Go Ahead Eagles"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-2008"
+        "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-2008",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q983781",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Estonia",
+        "Estland"
+      ]
     },
     {
       "id": "FM-SC-rozemsan001",
@@ -45211,9 +46610,15 @@
         "Sparta Rotterdam"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-2005"
+        "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-2005",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q310255",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Nigeria"
+      ]
     },
     {
       "id": "FM-SC-montesan004",
@@ -47178,9 +48583,16 @@
         "SC Heerenveen"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2003"
+        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2003",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q701322",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Austria",
+        "Oostenrijk"
+      ]
     },
     {
       "id": "FM-SC-vossetho001",
@@ -47239,7 +48651,13 @@
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-2002",
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2007"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2007",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q334405",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Nederland"
       ]
     },
     {
@@ -47610,7 +49028,13 @@
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2005",
-        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2004"
+        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2004",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q1378853",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Polen"
       ]
     },
     {
@@ -48137,11 +49561,16 @@
       ],
       "firstTeamClubs": [
         "AGOVV Apeldoorn",
-        "Fortuna Sittard"
+        "Fortuna Sittard",
+        "MVV Maastricht"
       ],
       "sources": [
         "https://www.statscrew.com/worldfootball/stats/t-AGOVV350/y-2003",
-        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-2005"
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-2005",
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "https://www.statscrew.com/worldfootball/stats/p-taiwowas001",
+        "https://www.wikidata.org/wiki/Q2488529"
       ]
     },
     {
@@ -49806,9 +51235,15 @@
         "Vitesse"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2011"
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2011",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q314734",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Ghana"
+      ]
     },
     {
       "id": "FM-SC-biekmant001",
@@ -50583,9 +52018,16 @@
         "Fortuna Sittard"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-2018"
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-2018",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q10553883",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Slovakia",
+        "Slowakije"
+      ]
     },
     {
       "id": "TM618050",
@@ -51145,9 +52587,15 @@
         "Vitesse"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2013"
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2013",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q919182",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Ghana"
+      ]
     },
     {
       "id": "FM-SC-dehaachr001",
@@ -53158,9 +54606,15 @@
         "De Graafschap"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2011"
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2011",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q972133",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Liberia"
+      ]
     },
     {
       "id": "FM-SC-mijnddus001",
@@ -54157,9 +55611,16 @@
         "ADO Den Haag"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2011"
+        "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-2011",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q2642497",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Slovakia",
+        "Slowakije"
+      ]
     },
     {
       "id": "FM-SC-pennafil001",
@@ -54840,9 +56301,15 @@
         "De Graafschap"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2011"
+        "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-2011",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q1362397",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Israel"
+      ]
     },
     {
       "id": "FM-SC-boersgin001",
@@ -55231,9 +56698,15 @@
         "Feyenoord"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2012"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2012",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q210955",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Noorwegen"
+      ]
     },
     {
       "id": "FM-SC-zeinshar001",
@@ -59728,9 +61201,15 @@
         "SC Heerenveen"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2012"
+        "https://www.statscrew.com/worldfootball/stats/t-SCHHE043/y-2012",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q327619",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Tsjechië"
+      ]
     },
     {
       "id": "FM-SC-zahovluk001",
@@ -60440,7 +61919,13 @@
         "MVV Maastricht"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-2017"
+        "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-2017",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q178627",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "België"
       ]
     },
     {
@@ -62886,9 +64371,15 @@
         "Feyenoord"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2023"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2023",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q40342123",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Tsjechië"
+      ]
     },
     {
       "id": "FM-SC-mihalond001",
@@ -62981,7 +64472,13 @@
         "Feyenoord"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2011"
+        "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-2011",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q459020",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Nederland"
       ]
     },
     {
@@ -63476,7 +64973,13 @@
         "Fortuna Sittard"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-2020"
+        "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-2020",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q715811",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "Nederland"
       ]
     },
     {
@@ -63680,9 +65183,16 @@
         "Vitesse"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2011"
+        "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-2011",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q375622",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Estonia",
+        "Estland"
+      ]
     },
     {
       "id": "FM-SC-seuntral001",
@@ -65580,7 +67090,14 @@
         "Helmond Sport"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-HELSP353/y-2012"
+        "https://www.statscrew.com/worldfootball/stats/t-HELSP353/y-2012",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q327525",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      ],
+      "internationalTeams": [
+        "North Macedonia",
+        "Noord-Macedonië"
       ]
     },
     {
@@ -68335,9 +69852,16 @@
         "VVV-Venlo"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-2014"
+        "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-2014",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q471507",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Latvia",
+        "Letland"
+      ]
     },
     {
       "id": "FM-SC-saba0vit001",
@@ -68868,9 +70392,15 @@
         "FC Twente"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2016"
+        "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-2016",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q20056623",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Ghana"
+      ]
     },
     {
       "id": "FM-SC-benmoyes001",
@@ -69124,9 +70654,16 @@
         "NEC"
       ],
       "sources": [
-        "https://www.statscrew.com/worldfootball/stats/t-NECNI719/y-2011"
+        "https://www.statscrew.com/worldfootball/stats/t-NECNI719/y-2011",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q219041",
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
       ],
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Hungary",
+        "Hongarije"
+      ]
     },
     {
       "id": "FM-FOTMOB-1640681",
@@ -409221,10 +410758,16 @@
       ],
       "sources": [
         "https://github.com/dcaribou/transfermarkt-datasets",
-        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q44730"
       ],
       "identityKey": "dob:1992-02-14",
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Tunisia",
+        "Tunesië"
+      ]
     },
     {
       "id": "TM122582",
@@ -411875,10 +413418,16 @@
       ],
       "sources": [
         "https://github.com/dcaribou/transfermarkt-datasets",
-        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q44743"
       ],
       "identityKey": "dob:1990-04-21",
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Comoros",
+        "Comoren"
+      ]
     },
     {
       "id": "TM165793",
@@ -413947,10 +415496,15 @@
       "sources": [
         "https://github.com/dcaribou/transfermarkt-datasets",
         "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
-        "https://media.fff.fr/uploads/document/be176ca8e4816fad663955d58fd09f53.pdf"
+        "https://media.fff.fr/uploads/document/be176ca8e4816fad663955d58fd09f53.pdf",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q4022676"
       ],
       "identityKey": "dob:1992-03-17",
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Costa Rica"
+      ]
     },
     {
       "id": "TM194460",
@@ -440557,10 +442111,16 @@
       ],
       "sources": [
         "https://github.com/dcaribou/transfermarkt-datasets",
-        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q17037445"
       ],
       "identityKey": "dob:1996-01-15",
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "The Gambia",
+        "Gambia"
+      ]
     },
     {
       "id": "TM26443",
@@ -479643,10 +481203,15 @@
       ],
       "sources": [
         "https://github.com/dcaribou/transfermarkt-datasets",
-        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q298480"
       ],
       "identityKey": "dob:1985-02-24",
-      "verifiedSeparateIdentity": true
+      "verifiedSeparateIdentity": true,
+      "internationalTeams": [
+        "Denemarken"
+      ]
     },
     {
       "id": "TM36793",
@@ -501145,7 +502710,12 @@
         "FC Basel"
       ],
       "sources": [
-        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+        "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+        "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+        "https://www.wikidata.org/wiki/Q1353070"
+      ],
+      "internationalTeams": [
+        "Chile"
       ]
     },
     {

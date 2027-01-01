@@ -1,0 +1,553 @@
+{
+  "batch": "historisch-nederland-panini-2027-01-01",
+  "date": "2027-01-01",
+  "baseCommit": "6a6f8b9827b54788e49aa2ad7a1dea174dc78037",
+  "backupBranch": "backup-voor-panini-historische-broncontrole-2027-01-01",
+  "status": "Partially checked, no entire league or worldwide career completed",
+  "summary": {
+    "playerCountBefore": 98613,
+    "playerCountAfterExpected": 98613,
+    "countryBeforeMissing": 5294,
+    "paniniMissingBefore": 1176,
+    "improved": 231,
+    "paniniImproved": 180,
+    "countryLinks": 61,
+    "paniniCountryLinks": 10,
+    "newClubs": 2,
+    "firstTeamClubs": 187,
+    "clubWitnessRows": 188,
+    "nationalWitnessRows": 303,
+    "newPlayers": 0,
+    "combinedConfirmedUnique": 251,
+    "heldUnique": 137,
+    "historicalClubSeasonsRemaining": 200,
+    "statsCrew": {
+      "checkedClubSeasons": 25,
+      "targetPlayerClubSeasonRows": 337,
+      "targetUniquePlayers": 302,
+      "linkedPlayers": 195,
+      "improvedClubPlayers": 174,
+      "newClubs": 2,
+      "seniorConfirmations": 187,
+      "positiveMatchSeasonWitnesses": 211,
+      "heldRecords": 131,
+      "heldUniquePlayers": 120
+    },
+    "countryAfterMissingExpected": 5233,
+    "paniniMissingAfterExpected": 1166,
+    "countryNameVariantLinks": 26,
+    "countryClueLinks": 87,
+    "countryAfterMissing": 5233,
+    "paniniMissingAfter": 1166,
+    "playerCountAfter": 98613,
+    "registerCandidateProfiles": 3404,
+    "registerUniqueQIDs": 3360,
+    "elevenFootyNameBirthDateCandidates": 322,
+    "elevenFootyPositiveNationalCandidates": 79,
+    "heldRecords": 149,
+    "sourceHeldClubSeasons": 9,
+    "fullCareerChecked": 0,
+    "removedLinks": 0,
+    "newGameInputRevision": "cecac1dc150997eaf9ee7e32ad30f757a45215c1e3298d5c7d9af4b0385ecfd8",
+    "gameDatabaseSHA256": "69d16806381b5a57c1a5b2d1e1668d69a630bbfa457c7dd5c6936a7a670aaeab"
+  },
+  "scope": {
+    "clubSeasons": [
+      {
+        "club": "Vitesse",
+        "year": 1996,
+        "league": "NETERE",
+        "sourceClub": "Vitesse",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1996",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1996"
+      },
+      {
+        "club": "AZ",
+        "year": 1985,
+        "league": "NETERE",
+        "sourceClub": "AZ '67 Alkmaar",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1985",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1985"
+      },
+      {
+        "club": "Roda JC",
+        "year": 1994,
+        "league": "NETERE",
+        "sourceClub": "Roda JC Kerkrade",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1994",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1994"
+      },
+      {
+        "club": "FC Den Bosch",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "FC Den Bosch '67",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FCDBO911/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FCDBO911/y-1986"
+      },
+      {
+        "club": "FC Utrecht",
+        "year": 1987,
+        "league": "NETERE",
+        "sourceClub": "FC Utrecht",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1987",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1987"
+      },
+      {
+        "club": "Sparta Rotterdam",
+        "year": 1987,
+        "league": "NETERE",
+        "sourceClub": "Sparta Rotterdam",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1987",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1987"
+      },
+      {
+        "club": "Roda JC",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "Roda JC Kerkrade",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-RODKE715/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-RODKE715/y-1986"
+      },
+      {
+        "club": "NAC Breda",
+        "year": 1996,
+        "league": "NETERE",
+        "sourceClub": "NAC Breda",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-NACBR661/y-1996",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-NACBR661/y-1996"
+      },
+      {
+        "club": "VVV-Venlo",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "VVV",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1986"
+      },
+      {
+        "club": "Go Ahead Eagles",
+        "year": 1985,
+        "league": "NETERE",
+        "sourceClub": "Go Ahead Eagles",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1985",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1985"
+      },
+      {
+        "club": "Sparta Rotterdam",
+        "year": 1996,
+        "league": "NETERE",
+        "sourceClub": "Sparta Rotterdam",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-SPARO514/y-1996",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-SPARO514/y-1996"
+      },
+      {
+        "club": "FC Twente",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "FC Twente",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FCTTW310/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FCTTW310/y-1986"
+      },
+      {
+        "club": "FC Utrecht",
+        "year": 1998,
+        "league": "NETERE",
+        "sourceClub": "FC Utrecht",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1998",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1998"
+      },
+      {
+        "club": "MVV Maastricht",
+        "year": 1998,
+        "league": "NETERE",
+        "sourceClub": "MVV",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-MVVV2654/y-1998",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-MVVV2654/y-1998"
+      },
+      {
+        "club": "Fortuna Sittard",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "Fortuna Sittard",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1986"
+      },
+      {
+        "club": "ADO Den Haag",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "FC Den Haag",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-ADOHA305/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-ADOHA305/y-1986"
+      },
+      {
+        "club": "De Graafschap",
+        "year": 1997,
+        "league": "NETERE",
+        "sourceClub": "De Graafschap",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1997",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1997"
+      },
+      {
+        "club": "PEC Zwolle",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "PEC Zwolle '82",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-PECZW169/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-PECZW169/y-1986"
+      },
+      {
+        "club": "SC Veendam",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "BV Veendam",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-SCVVE100/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-SCVVE100/y-1986"
+      },
+      {
+        "club": "Heracles Almelo",
+        "year": 1985,
+        "league": "NETERE",
+        "sourceClub": "SC Heracles '74",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-HERAL361/y-1985",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-HERAL361/y-1985"
+      },
+      {
+        "club": "Excelsior",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "SBV Excelsior",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-SBVEX977/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-SBVEX977/y-1986"
+      },
+      {
+        "club": "FC Volendam",
+        "year": 1995,
+        "league": "NETERE",
+        "sourceClub": "FC Volendam",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FCVVO348/y-1995",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FCVVO348/y-1995"
+      },
+      {
+        "club": "PSV",
+        "year": 1994,
+        "league": "NETERE",
+        "sourceClub": "PSV Eindhoven",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-PSVEI396/y-1994",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-PSVEI396/y-1994"
+      },
+      {
+        "club": "Willem II",
+        "year": 1997,
+        "league": "NETERE",
+        "sourceClub": "Willem II",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-WILII246/y-1997",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-WILII246/y-1997"
+      },
+      {
+        "club": "VVV-Venlo",
+        "year": 1993,
+        "league": "NETERE",
+        "sourceClub": "VVV",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-VVVVE145/y-1993"
+      }
+    ],
+    "countryCandidates": "Global existing-player missing-country scope; 61 confirmed with senior national match witnesses; 10 Panini. Undeduplicated historical and national records are not unique player totals.",
+    "confirmedNamesUnique": 251
+  },
+  "sources": [
+    {
+      "source": "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+      "version": "2026.25 (2026-06-21); git 6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+      "license": "CC0; Wikidata derived, not independent",
+      "use": "Candidate stable source IDs, DOB and nickname/country context; never nationality or senior proof on its own."
+    },
+    {
+      "source": "https://www.wikidata.org/",
+      "version": "API snapshot 2027-01-01, 768 Panini and 68 additional QIDs",
+      "license": "CC0 structured data",
+      "use": "Dated club membership and identity only; no independent first-team claims."
+    },
+    {
+      "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+      "version": "11footy-2026-11-10",
+      "license": "CC BY-NC 4.0; use only non-commercial hobby project",
+      "sha256": {
+        "nations.db.xz": "888526995cab6cfdc3380fc53d530b0886e44afd7be35743ef2194aabd349043",
+        "players.db.xz": "a0ad11b9f7bb8f845c6f62bc2cacc27639ea7a7f2f9ce861485297bc6db0d0c2"
+      },
+      "use": "Positive played minutes, starter/sub, senior nation, correct side, date and matching DOB."
+    },
+    {
+      "source": "https://www.statscrew.com/worldfootball/l-NETERE",
+      "version": "Public team roster plus stats pages 2027-01-01",
+      "terms": "https://www.statscrew.com/termsofservice",
+      "robots": "https://www.statscrew.com/robots.txt",
+      "use": "Limited 25 team-seasons checked using unique source player ID, DOB, existing album seasons and positive games played; rate limit >=5.2 seconds; only facts/references retained, no full archive copied. No open data license verified."
+    },
+    {
+      "source": "data/nl-2000-2011/verified.csv; data/nl-2011-2024/verified.csv; data/nl-2024-2026/verified.csv; previous Panini albums",
+      "version": "6a6f8b9827b54788e49aa2ad7a1dea174dc78037",
+      "use": "Previously verified club-context/dates and source identity, retained unchanged."
+    }
+  ],
+  "sourceExclusions": [
+    {
+      "source": "https://data.voetbalarchief.nl/voetbal/Inhoud_database.html",
+      "note": "Documents complete Eredivisie lineups since 1956, Eerste Divisie from 1985/86 plus older gaps; no verified permission/open dump, do not automate bulk import."
+    },
+    {
+      "source": "https://eredivisie.nl/",
+      "note": "Historic statistics promising; terms limit collection and reuse, no bulk extracted."
+    },
+    {
+      "source": "Wikipedia / Wikidata / Reep",
+      "note": "Not independent copies of one another; no standalone evidence of nationality or appearances."
+    }
+  ],
+  "coverageLimitations": [
+    "Only 25 of the prioritized club-seasons: 21 clubs, 9 seasons 1985/86, 1986/87, 1987/88, 1993/94–1998/99. All selected are Eredivisie; Eerste Divisie source coverage from 1996/97, not yet checked.",
+    "200 remaining prioritized club-seasons (greedy deduplicated planning; not full historical coverage); 9 source-held attempts. No full worldwide career verified.",
+    "Historical seasons generally incomplete, including lower leagues, transfers and loans; no automatic use of birthplace or roster membership.",
+    "137 unique players in held records (may overlap confirmed/partially resolved). Original backlog counts not reduced without row-specific reconciliation.",
+    "No player records deleted or new players added. 26 alternate Dutch labels are same countries, not additional nationalities."
+  ],
+  "ledgers": {
+    "proofs": "data/carrierecontrole/panini-2027-01-01-bewijzen.json.gz",
+    "review": "data/carrierecontrole/panini-2027-01-01-twijfelgevallen.json.gz",
+    "resume": "data/carrierecontrole/panini-2027-01-01-hervattingspunten.json.gz"
+  },
+  "technical": {
+    "build": "passed 155/155; all six full UI routes",
+    "targeted": {
+      "before": 98613,
+      "after": 98613,
+      "changed": 231,
+      "checked": 231,
+      "clubChecks": 187,
+      "countryChecks": 87,
+      "sourceWitnesses": 491,
+      "pairs": 332,
+      "negative": 274,
+      "reuse": 131,
+      "aliases": 0,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "lostFields": 0,
+      "duplicateCanonicalIDs": 0,
+      "newAmbiguities": 0
+    },
+    "standardAudits": [
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 18,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 18,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 3,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 1,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 9,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 1,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 41,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 19,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 35,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 92,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 92,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 81,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 73,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 83,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 48,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 2,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 70,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 56,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 49,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 65,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 78,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 122,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 106,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_john_de_wolf.mjs",
+        "exit": 0,
+        "seconds": 0,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_didier_martel.mjs",
+        "exit": 0,
+        "seconds": 0,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_boogers_bogarde.mjs",
+        "exit": 0,
+        "seconds": 0,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      }
+    ],
+    "testMethod": "All 26 executed using the final correction revision; overlapping-run results accepted only when test began after final corrections were written and built directly from source, or feedback used final generated database.",
+    "passed": 20,
+    "knownFailures": 6,
+    "newFailures": 0,
+    "standardAuditCount": 26,
+    "generatedGameDatabase": "Rebuilt locally; live game uses four JSON inputs, not generated audit database."
+  },
+  "githubUpdate": {
+    "branch": "carrierecontrole-historisch-nederland-2027-01-01",
+    "state": "PR 37 prepared pending merge and independent live verification",
+    "pullRequest": 37,
+    "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/37",
+    "dataCommit": "e3b06ce5c39ea0d9c6ff9f96b443588e490ee605"
+  },
+  "nextPriorities": [
+    "Historical Dutch candidate register: 200 prioritized club-seasons not completed, including nine inaccessible or unambiguously unmapped. Use stored resume ledger; don’t infer nationality from birth place.",
+    "Dutch Panini: 1,166 still without country clue. Prioritize independent nationality/public match evidence for already joined stable IDs; obtain explicit bulk rights/export for Voetbalarchief or another licensed historical archive.",
+    "Original per-country backlogs retained unchanged; this is a separate historical and empty country-clue scope, counts overlap. No Italy round."
+  ]
+}

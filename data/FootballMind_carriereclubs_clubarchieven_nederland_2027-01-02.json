@@ -429,11 +429,72 @@
     "standardAuditCount": 26
   },
   "githubUpdate": {
+    "batch": "historisch-nederland-clubarchieven-2027-01-02",
+    "date": "2027-01-02",
     "branch": "carrierecontrole-nederland-clubarchieven-2027-01-02",
-    "state": "PR prepared; pending merge and independent live verification",
     "pullRequest": 40,
     "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/40",
-    "dataCommit": "18f7a37c7908c0e23219121318b92adfc48cecc7"
+    "dataCommit": "18f7a37c7908c0e23219121318b92adfc48cecc7",
+    "reportCommit": "7c50fbab0e47de3111e07ae4d52dff1537e77139",
+    "mergeCommit": "e7ae907f99b06781763a7410ac0f9db78dabe157",
+    "merged": true,
+    "mainVerified": true,
+    "correctionsBlob": "ed08d1a3fa6d43d47e25ae9cbf8d9d52d1872368",
+    "backupBranch": "backup-voor-nederland-clubarchieven-2027-01-02",
+    "liveVerification": {
+      "checkedAt": "2027-01-02T11:34:08.384736+00:00",
+      "verified": true,
+      "publicURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+      "sourceBlobHashesMain": {
+        "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+        "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+        "data/FootballMind_career_corrections.json": "ed08d1a3fa6d43d47e25ae9cbf8d9d52d1872368",
+        "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+        "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+        "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+        "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+      },
+      "publicBlobHashesObserved": {
+        "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+        "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+        "data/FootballMind_career_corrections.json": "ed08d1a3fa6d43d47e25ae9cbf8d9d52d1872368",
+        "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+        "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+        "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+        "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+      },
+      "note": "No manual visual gameplay test; independently reconstructed database from actual public active input files and verified byte-identical local tested output.",
+      "playerCount": 98613,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "ambiguities": 79,
+      "inputRevision": "2637bbafd7bd1d708086af12273e645a91076c1c05060ba3f5fa502d387aa410",
+      "builtGameSHA256": "26dbed819fa0454023ecd40f201990d9d258cd50b0e90ea5b967323d5bd66afb",
+      "allActiveInputsIdenticalToLocalBuild": true,
+      "targetedLiveTests": {
+        "before": 98613,
+        "after": 98613,
+        "changed": 42,
+        "checked": 42,
+        "clubChecks": 34,
+        "countryChecks": 53,
+        "sourceWitnesses": 75,
+        "pairs": 192,
+        "negative": 87,
+        "reuse": 107,
+        "aliases": 0,
+        "engineAudit": [
+          155,
+          0
+        ],
+        "lostFields": 0,
+        "duplicateCanonicalIDs": 0,
+        "newAmbiguities": 0
+      },
+      "targetedLiveTestMethod": "Identical SHA256 to the final locally tested database; no redundant rebuilding/test run."
+    }
   },
   "nextPriorities": [
     "1,003 Panini players still missing country, 157 previously reviewed identities pending; exclude new verified IDs and exact archive/WK attempted rows from repeated checks.",

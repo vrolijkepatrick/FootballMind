@@ -59673,6 +59673,74 @@
         "knownFailures": 6,
         "newFailures": 0,
         "standardAuditCount": 26
+      },
+      "githubUpdate": {
+        "batch": "achterstanden-engeland-frankrijk-spanje-2027-01-02",
+        "date": "2027-01-02",
+        "branch": "carrierecontrole-eng-fr-es-bulk-2027-01-02",
+        "pullRequest": 41,
+        "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/41",
+        "dataCommit": "4e10dd46e85e2464e1b59766d2097fcb362600e3",
+        "reportCommit": "374c72b7232b41e91770303f212cea92d11b7cfc",
+        "mergeCommit": "8fc0999314aea42a373acfb4ba10742f3dded0ae",
+        "merged": true,
+        "mainVerified": true,
+        "correctionsBlob": "c340d1858560ace3b1fe523c629446592e1b90e0",
+        "backupBranch": "backup-voor-eng-fr-es-bulk-2027-01-02",
+        "liveVerification": {
+          "checkedAt": "2027-01-02T12:07:16.326790+00:00",
+          "verified": true,
+          "publicURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+          "sourceBlobHashesMain": {
+            "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+            "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+            "data/FootballMind_career_corrections.json": "c340d1858560ace3b1fe523c629446592e1b90e0",
+            "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+            "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+            "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+            "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+          },
+          "publicBlobHashesObserved": {
+            "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+            "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+            "data/FootballMind_career_corrections.json": "c340d1858560ace3b1fe523c629446592e1b90e0",
+            "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+            "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+            "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+            "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+          },
+          "note": "No manual visual gameplay test; independently reconstructed database from actual public active input files and verified byte-identical local tested output.",
+          "playerCount": 98613,
+          "engineAudit": [
+            155,
+            0
+          ],
+          "ambiguities": 79,
+          "inputRevision": "15a79dfcac45b1b6f6483761de6b61a0740214d0c6e6d98a72978823608a8608",
+          "builtGameSHA256": "30bf5873e1a5bbd9c4e796b46d2db3f1673c60d88b8905d831e9c26454ffa4b0",
+          "allActiveInputsIdenticalToLocalBuild": true,
+          "targetedLiveTests": {
+            "before": 98613,
+            "after": 98613,
+            "changed": 1133,
+            "checked": 1133,
+            "clubChecks": 1474,
+            "countryChecks": 0,
+            "sourceWitnesses": 1474,
+            "pairs": 14347,
+            "negative": 1474,
+            "reuse": 0,
+            "aliases": 1,
+            "engineAudit": [
+              155,
+              0
+            ],
+            "lostFields": 0,
+            "duplicateCanonicalIDs": 0,
+            "newAmbiguities": 0
+          },
+          "targetedLiveTestMethod": "Identical SHA256 to the final locally tested database; no redundant rebuilding/test run."
+        }
       }
     }
   ],
@@ -60207,6 +60275,74 @@
           "negative": 87,
           "reuse": 107,
           "aliases": 0,
+          "engineAudit": [
+            155,
+            0
+          ],
+          "lostFields": 0,
+          "duplicateCanonicalIDs": 0,
+          "newAmbiguities": 0
+        },
+        "targetedLiveTestMethod": "Identical SHA256 to the final locally tested database; no redundant rebuilding/test run."
+      }
+    },
+    {
+      "batch": "achterstanden-engeland-frankrijk-spanje-2027-01-02",
+      "date": "2027-01-02",
+      "branch": "carrierecontrole-eng-fr-es-bulk-2027-01-02",
+      "pullRequest": 41,
+      "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/41",
+      "dataCommit": "4e10dd46e85e2464e1b59766d2097fcb362600e3",
+      "reportCommit": "374c72b7232b41e91770303f212cea92d11b7cfc",
+      "mergeCommit": "8fc0999314aea42a373acfb4ba10742f3dded0ae",
+      "merged": true,
+      "mainVerified": true,
+      "correctionsBlob": "c340d1858560ace3b1fe523c629446592e1b90e0",
+      "backupBranch": "backup-voor-eng-fr-es-bulk-2027-01-02",
+      "liveVerification": {
+        "checkedAt": "2027-01-02T12:07:16.326790+00:00",
+        "verified": true,
+        "publicURL": "https://vrolijkepatrick.github.io/FootballMind/game/",
+        "sourceBlobHashesMain": {
+          "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+          "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+          "data/FootballMind_career_corrections.json": "c340d1858560ace3b1fe523c629446592e1b90e0",
+          "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+          "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+          "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+          "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+        },
+        "publicBlobHashesObserved": {
+          "data/FootballMind_database.json": "58e24bef40f47c9385476b7f2e743bb16254afb2",
+          "data/FootballMind_legends.json": "1b549b12215995b95d703381f33251d0d99ebb63",
+          "data/FootballMind_career_corrections.json": "c340d1858560ace3b1fe523c629446592e1b90e0",
+          "data/FootballMind_club_competitions.json": "6b97bc0281b9de2b63dc05dbf16184bcbb62449b",
+          "game/database.js": "684d9e33792c38470ab522d7f9c521de26105c99",
+          "game/script.js": "8a88c8d60436adec4fb730828a83b6d768ede2c2",
+          "game/index.html": "d1f1fb09dd3efec7dd2263d46c3a767367242a4e"
+        },
+        "note": "No manual visual gameplay test; independently reconstructed database from actual public active input files and verified byte-identical local tested output.",
+        "playerCount": 98613,
+        "engineAudit": [
+          155,
+          0
+        ],
+        "ambiguities": 79,
+        "inputRevision": "15a79dfcac45b1b6f6483761de6b61a0740214d0c6e6d98a72978823608a8608",
+        "builtGameSHA256": "30bf5873e1a5bbd9c4e796b46d2db3f1673c60d88b8905d831e9c26454ffa4b0",
+        "allActiveInputsIdenticalToLocalBuild": true,
+        "targetedLiveTests": {
+          "before": 98613,
+          "after": 98613,
+          "changed": 1133,
+          "checked": 1133,
+          "clubChecks": 1474,
+          "countryChecks": 0,
+          "sourceWitnesses": 1474,
+          "pairs": 14347,
+          "negative": 1474,
+          "reuse": 0,
+          "aliases": 1,
           "engineAudit": [
             155,
             0

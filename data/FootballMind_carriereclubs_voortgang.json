@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "baseCommit": "ff5377d8a3fd4747bf6e7f19a5e8647c7bdf2e5e",
-  "status": "Gedeeltelijk gecontroleerd; historische Nederlandse vervolg-bulk; geen volledige wereldwijde carrière of competitie afgerond",
+  "date": "2027-01-02",
+  "baseCommit": "b7fa79c7c366469d4b92dec1981bbc15d0ca3981",
+  "status": "Gedeeltelijk gecontroleerd; historische Nederlandse derde vervolg-bulk; geen volledige wereldwijde carrière of competitie afgerond",
   "completedSources": [
     {
       "source": "https://github.com/ethankaufman/PL-History-Dashboard/blob/b90cb4cf563121f3798482f91e119c96d4d5935c/data/player_seasons.csv",
@@ -615,6 +615,29 @@
       "source": "https://www.wikidata.org/ and public Wikipedia biography revisions",
       "version": "Previously retained API snapshot 2027-01-01",
       "use": "Historical identity support and explicitly stated nationality as corroboration, not standalone proof. No claims inferred from birth location."
+    },
+    {
+      "source": "https://www.statscrew.com/worldfootball/l-NETERE",
+      "version": "8 new targeted historical club-seasons observed 2027-01-02; 58 cumulative; previous cached club-season tables re-used for same verified source player IDs, DOB and names",
+      "terms": "https://www.statscrew.com/termsofservice",
+      "robots": "https://www.statscrew.com/robots.txt",
+      "use": "Positive games played, source player ID, DOB, already verified identity or exact dated album context. Limited rate-throttled fact checks; no full archive/license assumed. Access challenges and unavailable/unmapped season tables excluded; no further live requests to StatsCrew in this batch."
+    },
+    {
+      "source": "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+      "version": "2026.25 (2026-06-21); exact git snapshot",
+      "license": "CC0; Wikidata derived",
+      "use": "Reused existing source ID, exact date of birth and candidate countries. Not independent citizenship proof."
+    },
+    {
+      "source": "https://www.transfermarkt.com/; https://www.onsoranje.nl/; https://www.11v11.com/",
+      "version": "Public indexed profiles checked 2027-01-02; exact source URL and source ID per player in proofs",
+      "use": "Explicit nationality/citizenship with exact DOB and independent StatsCrew first-team identity; official KNVB positive national eligibility only; staff profiles excluded. Reopened 64 retained non-Transfermarkt source URLs rather than repeat previous queries. 30 newly matched identities queried once each."
+    },
+    {
+      "source": "https://www.wikidata.org/ and public Wikipedia biography revisions",
+      "version": "Retained API snapshot 2027-01-01",
+      "use": "Historical identity support and explicitly stated nationality as corroboration, not standalone proof. No claims inferred from birth location."
     }
   ],
   "checkedPlayerIds": [
@@ -1012,20 +1035,26 @@
     "FM-PANINI-01b6e762c43fee",
     "FM-PANINI-031518038e6961",
     "FM-PANINI-047faffab44a48",
+    "FM-PANINI-0481a8e8ff4b0d",
     "FM-PANINI-04e86d6d5fdef2",
     "FM-PANINI-05ac324f909182",
     "FM-PANINI-0635c9158d912e",
     "FM-PANINI-068039aa5c2746",
+    "FM-PANINI-074662402cb161",
+    "FM-PANINI-0798d647c8fdf8",
     "FM-PANINI-089e9c1989927f",
+    "FM-PANINI-09366c057895d3",
     "FM-PANINI-09bc00046b239b",
     "FM-PANINI-0a158dcd76598c",
     "FM-PANINI-0ab14067e6e73f",
     "FM-PANINI-0aecce923e3d99",
     "FM-PANINI-0b065d5d56a7f6",
     "FM-PANINI-0b4382aac1beea",
+    "FM-PANINI-0b7bf02590477d",
     "FM-PANINI-0bd04a89a18eaf",
     "FM-PANINI-0bd32c9b5a6398",
     "FM-PANINI-0c39331f80004e",
+    "FM-PANINI-0ceab22e479b17",
     "FM-PANINI-0d94f0caf68f1e",
     "FM-PANINI-0dabdd4070c075",
     "FM-PANINI-0ec3ec5a184324",
@@ -1033,8 +1062,10 @@
     "FM-PANINI-0f3f2676d54fc3",
     "FM-PANINI-1000146e432764",
     "FM-PANINI-1059e99e800df2",
+    "FM-PANINI-112849ed34b92a",
     "FM-PANINI-11541098b8214f",
     "FM-PANINI-11922fd77d4bd0",
+    "FM-PANINI-119ba88d9b2ad2",
     "FM-PANINI-11d4d8a1ea251c",
     "FM-PANINI-11f6bb76e77a62",
     "FM-PANINI-1285dd5b7a7d2d",
@@ -1058,6 +1089,7 @@
     "FM-PANINI-1c9380e42ff9e8",
     "FM-PANINI-1ceb4cf5b1c860",
     "FM-PANINI-1da07c9719411d",
+    "FM-PANINI-1e9cb410c4cd83",
     "FM-PANINI-1f3525a094e26b",
     "FM-PANINI-20405e20843b81",
     "FM-PANINI-22263e1cc8b3e4",
@@ -1069,6 +1101,9 @@
     "FM-PANINI-25408ab54a3e75",
     "FM-PANINI-259222bd25db4d",
     "FM-PANINI-26561eea2374ad",
+    "FM-PANINI-26a5a153f76345",
+    "FM-PANINI-26e0e5beb7f0b2",
+    "FM-PANINI-279f1492343ba3",
     "FM-PANINI-27ae3106c0e0d5",
     "FM-PANINI-27b680c1bdf96f",
     "FM-PANINI-27d106cf23a7fc",
@@ -1092,6 +1127,7 @@
     "FM-PANINI-30a7ea33aa733e",
     "FM-PANINI-30e07ba5cc1288",
     "FM-PANINI-312d0ae4b419e1",
+    "FM-PANINI-3164db0a501cc2",
     "FM-PANINI-31a879b2a9b4d5",
     "FM-PANINI-31f87cfd3814d9",
     "FM-PANINI-32362359fde2ab",
@@ -1101,6 +1137,7 @@
     "FM-PANINI-3461930ace5bdf",
     "FM-PANINI-3464dc76ba653a",
     "FM-PANINI-34c52660939106",
+    "FM-PANINI-34faeed4e10f55",
     "FM-PANINI-355b910967b65d",
     "FM-PANINI-368101e78e4d4b",
     "FM-PANINI-36c09577caedf5",
@@ -1108,6 +1145,7 @@
     "FM-PANINI-37ef3bb1485276",
     "FM-PANINI-3909cc7f4fcd95",
     "FM-PANINI-392e426da13687",
+    "FM-PANINI-39d1d717e4b48e",
     "FM-PANINI-3a2b942e9191e2",
     "FM-PANINI-3ca5984faec065",
     "FM-PANINI-3d04a64bbec110",
@@ -1143,7 +1181,10 @@
     "FM-PANINI-4dc02e9a3a7897",
     "FM-PANINI-4dc7072cfb3cff",
     "FM-PANINI-4e1490abcc109e",
+    "FM-PANINI-50461d899c73d9",
     "FM-PANINI-506d65114fe334",
+    "FM-PANINI-51074b60853810",
+    "FM-PANINI-51d908fa6d8092",
     "FM-PANINI-526781a6c1cae4",
     "FM-PANINI-529768166ca277",
     "FM-PANINI-52a297dcab1aab",
@@ -1171,6 +1212,7 @@
     "FM-PANINI-5f94aad32ad037",
     "FM-PANINI-5fb93d2fcd9561",
     "FM-PANINI-5fc3618717438c",
+    "FM-PANINI-608a15b4c0c062",
     "FM-PANINI-6097762a65bed0",
     "FM-PANINI-628d58839b494d",
     "FM-PANINI-63899ce4a37c9c",
@@ -1187,18 +1229,23 @@
     "FM-PANINI-6a4cf9a73583e1",
     "FM-PANINI-6a88e308ee5db8",
     "FM-PANINI-6aa7092192a83f",
+    "FM-PANINI-6ac04bbaa68067",
     "FM-PANINI-6ac4d688ef5d73",
     "FM-PANINI-6b5d45ea305ab0",
     "FM-PANINI-6cde24b52e601c",
+    "FM-PANINI-6e8cb4e57db925",
     "FM-PANINI-70a81ddfcc69d7",
     "FM-PANINI-710bc3b0f63abe",
     "FM-PANINI-71b81df386dace",
+    "FM-PANINI-72b5fe31535950",
     "FM-PANINI-7305563a85ba53",
+    "FM-PANINI-7319259ed6c19c",
     "FM-PANINI-73c5d2fdeb49cc",
     "FM-PANINI-73fd51e8a04068",
     "FM-PANINI-745690dd74dc1f",
     "FM-PANINI-75fe8bf179fa62",
     "FM-PANINI-7627d29ff34b81",
+    "FM-PANINI-76bdc20c052edf",
     "FM-PANINI-771a2a51f3a310",
     "FM-PANINI-777a21937d8774",
     "FM-PANINI-7860de51d058f3",
@@ -1211,12 +1258,14 @@
     "FM-PANINI-7d49a5281c6d99",
     "FM-PANINI-7d6de57b5fe14b",
     "FM-PANINI-7d8dbb5c08d229",
+    "FM-PANINI-8168821e47919e",
     "FM-PANINI-81b4693faef05c",
     "FM-PANINI-81d8f2d6043d8a",
     "FM-PANINI-826d1e01791b87",
     "FM-PANINI-82fb93d1f57623",
     "FM-PANINI-833c180af832a0",
     "FM-PANINI-83914f9a2077d1",
+    "FM-PANINI-8404cd3ef15cde",
     "FM-PANINI-840f6ae4f26c9e",
     "FM-PANINI-859273cca4201c",
     "FM-PANINI-86c5065970fdf4",
@@ -1231,7 +1280,9 @@
     "FM-PANINI-8bd1bd7f57f72f",
     "FM-PANINI-8c2d4f6e5fa038",
     "FM-PANINI-8c6a987c3b3358",
+    "FM-PANINI-8cccc3a4935733",
     "FM-PANINI-8cf89d278538b1",
+    "FM-PANINI-8cfde8c2e6591f",
     "FM-PANINI-8d7819c90b41e9",
     "FM-PANINI-8d9b3df8273a8d",
     "FM-PANINI-8d9e2aeac23ec0",
@@ -1245,6 +1296,7 @@
     "FM-PANINI-929dac12ded244",
     "FM-PANINI-92e0803d8dedac",
     "FM-PANINI-9321d83cbbd53b",
+    "FM-PANINI-93d0cb1e5c2398",
     "FM-PANINI-951b56eb520121",
     "FM-PANINI-95a043ee1d6896",
     "FM-PANINI-96b6576c1af7c9",
@@ -1262,6 +1314,7 @@
     "FM-PANINI-9ed3063e429a16",
     "FM-PANINI-9ef4dfe7816b80",
     "FM-PANINI-a014e1f2d2e603",
+    "FM-PANINI-a1a2f4fd405a2c",
     "FM-PANINI-a421a3b1c8bbd5",
     "FM-PANINI-a51a5f44971ccb",
     "FM-PANINI-a6015e18efd4d6",
@@ -1270,9 +1323,13 @@
     "FM-PANINI-a6f159bf30a1ff",
     "FM-PANINI-a6ffb14811f75d",
     "FM-PANINI-a784e25624e836",
+    "FM-PANINI-a78b5dea559042",
+    "FM-PANINI-a8d2d07f2935b4",
+    "FM-PANINI-a93f4e9842f5e8",
     "FM-PANINI-a98e051a94fb17",
     "FM-PANINI-a9bbf718a1a3b5",
     "FM-PANINI-aaff5fb762d170",
+    "FM-PANINI-ac9ef0f6453de4",
     "FM-PANINI-ace94d92ba85c2",
     "FM-PANINI-aceb371d223179",
     "FM-PANINI-acfdb0da4c7097",
@@ -1291,6 +1348,7 @@
     "FM-PANINI-b48e4fe257b420",
     "FM-PANINI-b49c19d467f663",
     "FM-PANINI-b4f0c5c024262d",
+    "FM-PANINI-b521a74ecf3e52",
     "FM-PANINI-b5fa121450ff92",
     "FM-PANINI-b6050f42606070",
     "FM-PANINI-b607ea3f1f311f",
@@ -1300,8 +1358,10 @@
     "FM-PANINI-b8b060d229690c",
     "FM-PANINI-b9205b05c46ab2",
     "FM-PANINI-b96746ceb09d7c",
+    "FM-PANINI-bb532743ceaf54",
     "FM-PANINI-bb77607c78695d",
     "FM-PANINI-bbe6058e8138c7",
+    "FM-PANINI-bbf816ad90510c",
     "FM-PANINI-bc3394610a8147",
     "FM-PANINI-bc641d9187bf27",
     "FM-PANINI-bcfb39596a61a7",
@@ -1312,6 +1372,7 @@
     "FM-PANINI-c141c7cc2408a4",
     "FM-PANINI-c21df6d87f6402",
     "FM-PANINI-c38f1ab2fa7ace",
+    "FM-PANINI-c3b30fe3421862",
     "FM-PANINI-c4399aa98a132f",
     "FM-PANINI-c513ba82e12845",
     "FM-PANINI-c6862a97d5ab56",
@@ -1328,6 +1389,8 @@
     "FM-PANINI-ca8be637323209",
     "FM-PANINI-cb663e3994a023",
     "FM-PANINI-cb8a6e6d64600c",
+    "FM-PANINI-cca5cf9512a08e",
+    "FM-PANINI-cd1b2232dd5435",
     "FM-PANINI-cd776d5bc1f65d",
     "FM-PANINI-ce46425933f62d",
     "FM-PANINI-ce8dbac34ea450",
@@ -1343,9 +1406,11 @@
     "FM-PANINI-d43e4122363e1f",
     "FM-PANINI-d58cb419e35aab",
     "FM-PANINI-d66f0e5c8fdf6f",
+    "FM-PANINI-d6d5ee50778fd6",
     "FM-PANINI-d70a6d4bfa75b7",
     "FM-PANINI-d762e3ac11ae9d",
     "FM-PANINI-d8091a9b8372bd",
+    "FM-PANINI-d876ec3f0b37aa",
     "FM-PANINI-d88ff7c73b1265",
     "FM-PANINI-d90a1c7ed65b92",
     "FM-PANINI-d9aa16a075c967",
@@ -1386,6 +1451,7 @@
     "FM-PANINI-ed61ede88c6cc9",
     "FM-PANINI-eddaca16837d79",
     "FM-PANINI-eea4436a36f40b",
+    "FM-PANINI-ef1cf518c50de6",
     "FM-PANINI-efd50297c6a350",
     "FM-PANINI-f045aa4cfebd6e",
     "FM-PANINI-f17040d59fe66d",
@@ -1411,11 +1477,13 @@
     "FM-PANINI-fa9191fd1008f0",
     "FM-PANINI-fb3cd5be2b813c",
     "FM-PANINI-fb5c8b8b8c86ee",
+    "FM-PANINI-fc98a5716099fb",
     "FM-PANINI-fd28b26c8f03a9",
     "FM-PANINI-fd888abd2ca38b",
     "FM-PANINI-fe10ea9a75d16a",
     "FM-PANINI-feb5b8f9c3bbcd",
     "FM-PANINI-fef6cdfd3907a2",
+    "FM-PANINI-ff128cddeb74cf",
     "FM-PANINI-ff1967b3a9e2c6",
     "FM-PANINI-ff41cbd50db9bb",
     "FM-PANINI-ff501002e08038",
@@ -30914,19 +30982,344 @@
       "knownFailures": 6,
       "newFailures": 0,
       "standardAuditCount": 26,
-      "generatedGameDatabase": "Rebuilt locally using current sources; active live game uses four JSON inputs, not generated audit database. All 26 standard/feedback tests run once on final corrected sources or final rebuilt data."
+      "generatedGameDatabase": "Rebuilt locally using current sources; active live game uses four JSON inputs, not generated audit database. All 26 standard/feedback tests run on final corrected sources or final rebuilt data; one stochastic Solo Wereld diversity test was rerun and independently compared."
+    },
+    "historischNederlandVervolg3Batch": {
+      "playerCountBefore": 98613,
+      "playerCountAfterExpected": 98613,
+      "countryBeforeMissing": 5128,
+      "paniniMissingBefore": 1061,
+      "improved": 54,
+      "paniniImproved": 54,
+      "countryPlayers": 17,
+      "nationalityPairs": 17,
+      "paniniCountryPlayers": 17,
+      "countryClueLinks": 18,
+      "nameVariantClueLinks": 1,
+      "newClubs": 6,
+      "firstTeamClubs": 53,
+      "clubWitnessRows": 56,
+      "newPlayers": 0,
+      "combinedConfirmedUnique": 77,
+      "heldUnique": 184,
+      "countryHeldUnique": 163,
+      "clubHeldRecords": 24,
+      "historicalClubSeasonsRemaining": 167,
+      "completedClubSeasonsCumulative": 58,
+      "sourceHeldClubSeasonsRemaining": 47,
+      "nationalityCandidates": 180,
+      "nationalityEvidenceTypes": {
+        "explicit citizenship from player profile": 12,
+        "KNVB youth eligibility (not senior caps)": 3,
+        "KNVB senior eligibility": 2
+      },
+      "statsCrew": {
+        "checkedClubSeasons": 8,
+        "targetPlayerClubSeasonRows": 81,
+        "targetUniquePlayers": 81,
+        "linkedPlayers": 73,
+        "improvedClubPlayers": 48,
+        "newClubs": 6,
+        "seniorConfirmations": 53,
+        "positiveMatchSeasonWitnesses": 140,
+        "heldRecords": 24,
+        "heldUniquePlayers": 24
+      },
+      "newFullCareers": 0,
+      "removedLinks": 0,
+      "countryAfterMissingExpected": 5111,
+      "paniniMissingAfterExpected": 1044,
+      "playerCountAfter": 98613,
+      "countryAfterMissing": 5111,
+      "paniniMissingAfter": 1044,
+      "uniqueAssessedPlayers": 148,
+      "countryControlsBefore": 150,
+      "newlyAddedCountryControls": 30,
+      "countryControlsActuallyRevisited": 64,
+      "nationalityProfileAttemptsUnique": 94,
+      "countryControlsResolved": 17,
+      "previousCountryControlsResolved": 7,
+      "newCountryControlsResolved": 10,
+      "countryControlsUnresolved": 163,
+      "historicalClubSeasonsBefore": 175,
+      "historicalClubSeasonsResolved": 8,
+      "sourceHeldClubSeasonsBefore": 14,
+      "sourceHeldClubSeasonsNew": 33,
+      "newlyLinkedHistoricalIdentities": 35,
+      "cumulativeLinkedHistoricalIdentities": 340,
+      "primaryNationalitySources": {
+        "www.11v11.com": 3,
+        "www.onsoranje.nl": 5,
+        "www.transfermarkt.co.uk": 1,
+        "www.transfermarkt.us": 1,
+        "www.transfermarkt.nl": 4,
+        "www.transfermarkt.com": 3
+      },
+      "newGameInputRevision": "48de678282d9cfe399260f6585550c83392743a006d06a83c6a7fd9e8d6ff742",
+      "gameDatabaseSHA256": "08be331f09e3065a5be67b1b0ab4ae32abc66a04bd7aaf229c08964ea5df9ff5"
+    },
+    "historischNederlandVervolg3Technical": {
+      "build": "passed 155/155; all six full UI routes",
+      "targeted": {
+        "before": 98613,
+        "after": 98613,
+        "changed": 54,
+        "checked": 54,
+        "clubChecks": 53,
+        "countryChecks": 18,
+        "sourceWitnesses": 73,
+        "pairs": 153,
+        "negative": 71,
+        "reuse": 59,
+        "aliases": 0,
+        "engineAudit": [
+          155,
+          0
+        ],
+        "lostFields": 0,
+        "duplicateCanonicalIDs": 0,
+        "newAmbiguities": 0
+      },
+      "standardAudits": [
+        {
+          "test": "audit_cache.mjs",
+          "exit": 1,
+          "seconds": 4,
+          "baselineExit": 1,
+          "sameAsBaseline": true,
+          "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+        },
+        {
+          "test": "audit_cup_facts.cjs",
+          "exit": 1,
+          "seconds": 5,
+          "baselineExit": 1,
+          "sameAsBaseline": true,
+          "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+        },
+        {
+          "test": "audit_dutch_club_logos.mjs",
+          "exit": 0,
+          "seconds": 2,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_footballmind_game.mjs",
+          "exit": 1,
+          "seconds": 0,
+          "baselineExit": 1,
+          "sameAsBaseline": true,
+          "reason": "Bestaand verouderd bestand ontbreekt"
+        },
+        {
+          "test": "audit_full_database.mjs",
+          "exit": 0,
+          "seconds": 8,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_game_rules.mjs",
+          "exit": 1,
+          "seconds": 0,
+          "baselineExit": 1,
+          "sameAsBaseline": true,
+          "reason": "Bestaand verouderd bestand ontbreekt"
+        },
+        {
+          "test": "audit_answer_route.mjs",
+          "exit": 0,
+          "seconds": 15,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_database.mjs",
+          "exit": 1,
+          "seconds": 16,
+          "baselineExit": 1,
+          "sameAsBaseline": true,
+          "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+        },
+        {
+          "test": "audit_lerby.mjs",
+          "exit": 0,
+          "seconds": 7,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_answer_report.mjs",
+          "exit": 0,
+          "seconds": 30,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_ajax_rkc.mjs",
+          "exit": 0,
+          "seconds": 31,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_nl_2011_2024.mjs",
+          "exit": 0,
+          "seconds": 30,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_nl_2000_2011.mjs",
+          "exit": 0,
+          "seconds": 35,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_panini_review.mjs",
+          "exit": 0,
+          "seconds": 23,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_nl_2024_2026.mjs",
+          "exit": 0,
+          "seconds": 32,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_start_screen.mjs",
+          "exit": 1,
+          "seconds": 0,
+          "baselineExit": 1,
+          "sameAsBaseline": true,
+          "reason": "Bestaand verouderd bestand ontbreekt"
+        },
+        {
+          "test": "audit_panini.mjs",
+          "exit": 0,
+          "seconds": 35,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_solo_wereld.mjs",
+          "exit": 0,
+          "seconds": 23,
+          "baselineExit": 0,
+          "sameAsBaseline": true,
+          "initialExit": 1,
+          "rerunExit": 0,
+          "note": "Initial unseeded run failed only randomized diversity threshold (signature.size>30); unmodified rerun passed. Two identical seeded baseline/after runs agreed across all three levels (90 boards per level); all easy/medium/hard eligible row-by-club threshold edges exactly unchanged. No data-induced board variety regression.",
+          "seededComparison": {
+            "12345": [
+              "signature easy 36 threshold 30",
+              "easy: 17/65 clubs, 90 boards, 2250 valid cells",
+              "signature medium 90 threshold 30",
+              "medium: 65/65 clubs, 90 boards, 2250 valid cells",
+              "signature hard 90 threshold 30",
+              "hard: 65/65 clubs, 90 boards, 2250 valid cells",
+              "Entire international club pool playable; Teams and Solo Nederland unchanged."
+            ],
+            "67890": [
+              "signature easy 32 threshold 30",
+              "easy: 17/65 clubs, 90 boards, 2250 valid cells",
+              "signature medium 90 threshold 30",
+              "medium: 65/65 clubs, 90 boards, 2250 valid cells",
+              "signature hard 90 threshold 30",
+              "hard: 65/65 clubs, 90 boards, 2250 valid cells",
+              "Entire international club pool playable; Teams and Solo Nederland unchanged."
+            ]
+          },
+          "eligibleGraphComparison": {
+            "easy": {
+              "changedThresholdEdges": 0,
+              "changes": []
+            },
+            "medium": {
+              "changedThresholdEdges": 0,
+              "changes": []
+            },
+            "hard": {
+              "changedThresholdEdges": 0,
+              "changes": []
+            }
+          }
+        },
+        {
+          "test": "audit_reported_france_pairs.mjs",
+          "exit": 0,
+          "seconds": 37,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_solo_nederland.mjs",
+          "exit": 0,
+          "seconds": 39,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_summer_transfers_2026.mjs",
+          "exit": 0,
+          "seconds": 38,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_tom_sier.mjs",
+          "exit": 0,
+          "seconds": 30,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_willem_ii.mjs",
+          "exit": 0,
+          "seconds": 25,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_boogers_bogarde.mjs",
+          "exit": 0,
+          "seconds": 17,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_john_de_wolf.mjs",
+          "exit": 0,
+          "seconds": 17,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        },
+        {
+          "test": "audit_didier_martel.mjs",
+          "exit": 0,
+          "seconds": 18,
+          "baselineExit": 0,
+          "sameAsBaseline": true
+        }
+      ],
+      "passed": 20,
+      "knownFailures": 6,
+      "newFailures": 0,
+      "standardAuditCount": 26,
+      "generatedGameDatabase": "Rebuilt locally using current sources; active live game uses four JSON inputs, not generated audit database. All 26 standard/feedback tests run on final corrected sources or final rebuilt data; one stochastic Solo Wereld diversity test was rerun and independently compared."
     }
   },
-  "report": "data/FootballMind_carriereclubs_historisch_nederland_vervolg.json",
-  "reviewFile": "data/carrierecontrole/panini-vervolgbulk-2027-01-01-twijfelgevallen.json.gz",
+  "report": "data/FootballMind_carriereclubs_historisch_nederland_2027-01-02.json",
+  "reviewFile": "data/carrierecontrole/panini-vervolgbulk-2027-01-02-twijfelgevallen.json.gz",
   "nextPriorities": [
-    "175 prioritized club-seasons remain; use deduplicated updated resume file, keep 14 source-held club-seasons for a different source. Seek explicit permission/bulk export for historical Voetbalarchief or equivalent.",
-    "1,061 Panini profiles still without a country; 150 previously searched verified-identity profiles remain without reliable citizenship/eligibility evidence. Reuse direct source pointers; no blind re-search. For the other profiles, first establish a unique historical identity.",
+    "167 prioritized club-seasons remain; use deduplicated updated resume file, keep 47 source-held club-seasons for a different source. Do not retry StatsCrew access challenges. Seek authorized bulk export or alternative historical Dutch match archive.",
+    "1,044 Panini profiles still without a country; 163 previously searched independently linked identities remain without reliable citizenship/eligibility evidence. Reuse direct source pointers; no blind re-search. For the other profiles, first establish a unique historical identity.",
     "Do not restart Italy or duplicate prior country work.",
-    "Historical Dutch candidate register: 200 prioritized club-seasons not completed, including nine inaccessible or unambiguously unmapped. Use stored resume ledger; don’t infer nationality from birth place.",
-    "Dutch Panini: 1,166 still without country clue. Prioritize independent nationality/public match evidence for already joined stable IDs; obtain explicit bulk rights/export for Voetbalarchief or another licensed historical archive.",
-    "Original per-country backlogs retained unchanged; this is a separate historical and empty country-clue scope, counts overlap. No Italy round.",
-    "Find separately licensed historical Dutch senior-appearance + nationality source for still unresolved 1176 Panini nationality gaps and other older profiles; do not repeat same snapshots without fresh evidence.",
     "Continue unresolved 11footy/TM club and identity queues, with current landcontrole ledger excluded.",
     "Prioritize older FM-PANINI records with sparse career clubs or empty country-clue field; user reported Martel and Boogers. Use reliable nationality/identity and positive senior-appearance sources. Batch feedback to minimize rebuilds and credit use.",
     "First reuse exact unresolved original queue rows with row-hash ledger; do not reprocess resolved assignments.",
@@ -30972,20 +31365,27 @@
     "FM-PANINI-05ac324f909182",
     "FM-PANINI-0635c9158d912e",
     "FM-PANINI-068039aa5c2746",
+    "FM-PANINI-074662402cb161",
+    "FM-PANINI-0798d647c8fdf8",
     "FM-PANINI-089e9c1989927f",
+    "FM-PANINI-09366c057895d3",
     "FM-PANINI-09bc00046b239b",
     "FM-PANINI-0a158dcd76598c",
     "FM-PANINI-0b065d5d56a7f6",
     "FM-PANINI-0b4382aac1beea",
+    "FM-PANINI-0b7bf02590477d",
     "FM-PANINI-0bd04a89a18eaf",
     "FM-PANINI-0bd32c9b5a6398",
     "FM-PANINI-0c39331f80004e",
+    "FM-PANINI-0dabdd4070c075",
     "FM-PANINI-0ec3ec5a184324",
     "FM-PANINI-0f3f2676d54fc3",
     "FM-PANINI-1000146e432764",
     "FM-PANINI-1059e99e800df2",
+    "FM-PANINI-112849ed34b92a",
     "FM-PANINI-11541098b8214f",
     "FM-PANINI-11922fd77d4bd0",
+    "FM-PANINI-119ba88d9b2ad2",
     "FM-PANINI-11f6bb76e77a62",
     "FM-PANINI-1305676fc26fb8",
     "FM-PANINI-147ec64e0368cd",
@@ -31010,6 +31410,8 @@
     "FM-PANINI-25408ab54a3e75",
     "FM-PANINI-259222bd25db4d",
     "FM-PANINI-26561eea2374ad",
+    "FM-PANINI-26a5a153f76345",
+    "FM-PANINI-26e0e5beb7f0b2",
     "FM-PANINI-27b680c1bdf96f",
     "FM-PANINI-27d106cf23a7fc",
     "FM-PANINI-27fc407d5f0677",
@@ -31038,6 +31440,7 @@
     "FM-PANINI-37732dac358900",
     "FM-PANINI-3909cc7f4fcd95",
     "FM-PANINI-392e426da13687",
+    "FM-PANINI-39d1d717e4b48e",
     "FM-PANINI-3a2b942e9191e2",
     "FM-PANINI-3ca5984faec065",
     "FM-PANINI-3d04a64bbec110",
@@ -31060,14 +31463,18 @@
     "FM-PANINI-4dc02e9a3a7897",
     "FM-PANINI-4dc7072cfb3cff",
     "FM-PANINI-4e1490abcc109e",
+    "FM-PANINI-51074b60853810",
+    "FM-PANINI-51d908fa6d8092",
     "FM-PANINI-526781a6c1cae4",
     "FM-PANINI-529768166ca277",
     "FM-PANINI-54f0a5c78d7d02",
     "FM-PANINI-55fc936c2e2961",
     "FM-PANINI-560765553e1058",
     "FM-PANINI-56f8a9e10b33e3",
+    "FM-PANINI-579af68b73212f",
     "FM-PANINI-57ee3725034feb",
     "FM-PANINI-5b3682da8e328f",
+    "FM-PANINI-5b4bdb6090bfac",
     "FM-PANINI-5b5d4b3ac4d55f",
     "FM-PANINI-5bae0ff61ccccb",
     "FM-PANINI-5bb63da46285f6",
@@ -31093,14 +31500,18 @@
     "FM-PANINI-6a4cf9a73583e1",
     "FM-PANINI-6a88e308ee5db8",
     "FM-PANINI-6aa7092192a83f",
+    "FM-PANINI-6ac04bbaa68067",
     "FM-PANINI-6ac4d688ef5d73",
     "FM-PANINI-6b5d45ea305ab0",
     "FM-PANINI-6cde24b52e601c",
+    "FM-PANINI-6e8cb4e57db925",
     "FM-PANINI-70a81ddfcc69d7",
     "FM-PANINI-710bc3b0f63abe",
     "FM-PANINI-71b81df386dace",
+    "FM-PANINI-7319259ed6c19c",
     "FM-PANINI-73c5d2fdeb49cc",
     "FM-PANINI-7627d29ff34b81",
+    "FM-PANINI-76bdc20c052edf",
     "FM-PANINI-777a21937d8774",
     "FM-PANINI-790f98eaab2d60",
     "FM-PANINI-7c3e91d1691b6e",
@@ -31108,6 +31519,7 @@
     "FM-PANINI-7d49a5281c6d99",
     "FM-PANINI-7d6de57b5fe14b",
     "FM-PANINI-7d8dbb5c08d229",
+    "FM-PANINI-8168821e47919e",
     "FM-PANINI-81b4693faef05c",
     "FM-PANINI-81d8f2d6043d8a",
     "FM-PANINI-82fb93d1f57623",
@@ -31123,6 +31535,7 @@
     "FM-PANINI-8bb900009e6d3e",
     "FM-PANINI-8bd1bd7f57f72f",
     "FM-PANINI-8c6a987c3b3358",
+    "FM-PANINI-8cccc3a4935733",
     "FM-PANINI-8d7819c90b41e9",
     "FM-PANINI-8d9b3df8273a8d",
     "FM-PANINI-8d9e2aeac23ec0",
@@ -31132,6 +31545,7 @@
     "FM-PANINI-9204cff19f0b28",
     "FM-PANINI-929dac12ded244",
     "FM-PANINI-9321d83cbbd53b",
+    "FM-PANINI-93d0cb1e5c2398",
     "FM-PANINI-95a043ee1d6896",
     "FM-PANINI-96b6576c1af7c9",
     "FM-PANINI-97cd2031691591",
@@ -31152,9 +31566,11 @@
     "FM-PANINI-a6ed09ba3f3583",
     "FM-PANINI-a6ffb14811f75d",
     "FM-PANINI-a784e25624e836",
+    "FM-PANINI-a8d2d07f2935b4",
     "FM-PANINI-a98e051a94fb17",
     "FM-PANINI-a9bbf718a1a3b5",
     "FM-PANINI-aaff5fb762d170",
+    "FM-PANINI-ac9ef0f6453de4",
     "FM-PANINI-ace94d92ba85c2",
     "FM-PANINI-acfdb0da4c7097",
     "FM-PANINI-ad018e3c70c6e1",
@@ -31171,6 +31587,7 @@
     "FM-PANINI-b48e4fe257b420",
     "FM-PANINI-b49c19d467f663",
     "FM-PANINI-b4f0c5c024262d",
+    "FM-PANINI-b521a74ecf3e52",
     "FM-PANINI-b5fa121450ff92",
     "FM-PANINI-b6050f42606070",
     "FM-PANINI-b607ea3f1f311f",
@@ -31178,6 +31595,7 @@
     "FM-PANINI-b8b060d229690c",
     "FM-PANINI-b9205b05c46ab2",
     "FM-PANINI-b96746ceb09d7c",
+    "FM-PANINI-bb532743ceaf54",
     "FM-PANINI-bc3394610a8147",
     "FM-PANINI-bcfb39596a61a7",
     "FM-PANINI-c0bf942652f61a",
@@ -31193,6 +31611,9 @@
     "FM-PANINI-c9dece93e2a1b7",
     "FM-PANINI-cb663e3994a023",
     "FM-PANINI-cb8a6e6d64600c",
+    "FM-PANINI-cca5cf9512a08e",
+    "FM-PANINI-cd1b2232dd5435",
+    "FM-PANINI-cd776d5bc1f65d",
     "FM-PANINI-ce8dbac34ea450",
     "FM-PANINI-ceba4bc53cdb85",
     "FM-PANINI-cf18b85228f195",
@@ -31204,8 +31625,10 @@
     "FM-PANINI-d43ae682427fa7",
     "FM-PANINI-d43e4122363e1f",
     "FM-PANINI-d58cb419e35aab",
+    "FM-PANINI-d6d5ee50778fd6",
     "FM-PANINI-d70a6d4bfa75b7",
     "FM-PANINI-d8091a9b8372bd",
+    "FM-PANINI-d876ec3f0b37aa",
     "FM-PANINI-d88ff7c73b1265",
     "FM-PANINI-d90a1c7ed65b92",
     "FM-PANINI-d9aa16a075c967",
@@ -31234,6 +31657,7 @@
     "FM-PANINI-ed61ede88c6cc9",
     "FM-PANINI-eddaca16837d79",
     "FM-PANINI-eea4436a36f40b",
+    "FM-PANINI-ef1cf518c50de6",
     "FM-PANINI-efd50297c6a350",
     "FM-PANINI-f045aa4cfebd6e",
     "FM-PANINI-f17040d59fe66d",
@@ -31253,6 +31677,7 @@
     "FM-PANINI-fa9191fd1008f0",
     "FM-PANINI-fb3cd5be2b813c",
     "FM-PANINI-fb5c8b8b8c86ee",
+    "FM-PANINI-fc98a5716099fb",
     "FM-PANINI-fd888abd2ca38b",
     "FM-PANINI-fe10ea9a75d16a",
     "FM-PANINI-fef6cdfd3907a2",
@@ -56784,7 +57209,7 @@
         "knownFailures": 6,
         "newFailures": 0,
         "standardAuditCount": 26,
-        "generatedGameDatabase": "Rebuilt locally using current sources; active live game uses four JSON inputs, not generated audit database. All 26 standard/feedback tests run once on final corrected sources or final rebuilt data."
+        "generatedGameDatabase": "Rebuilt locally using current sources; active live game uses four JSON inputs, not generated audit database. All 26 standard/feedback tests run on final corrected sources or final rebuilt data; one stochastic Solo Wereld diversity test was rerun and independently compared."
       },
       "githubUpdate": {
         "batch": "historisch-nederland-vervolgbulk-2027-01-01",
@@ -56853,6 +57278,340 @@
           },
           "targetedLiveTestMethod": "Identical SHA256 to the final locally tested database; no redundant rebuilding/test run."
         }
+      }
+    },
+    {
+      "batch": "historisch-nederland-vervolgbulk-2027-01-02",
+      "report": "data/FootballMind_carriereclubs_historisch_nederland_2027-01-02.json",
+      "reviewFile": "data/carrierecontrole/panini-vervolgbulk-2027-01-02-twijfelgevallen.json.gz",
+      "summary": {
+        "playerCountBefore": 98613,
+        "playerCountAfterExpected": 98613,
+        "countryBeforeMissing": 5128,
+        "paniniMissingBefore": 1061,
+        "improved": 54,
+        "paniniImproved": 54,
+        "countryPlayers": 17,
+        "nationalityPairs": 17,
+        "paniniCountryPlayers": 17,
+        "countryClueLinks": 18,
+        "nameVariantClueLinks": 1,
+        "newClubs": 6,
+        "firstTeamClubs": 53,
+        "clubWitnessRows": 56,
+        "newPlayers": 0,
+        "combinedConfirmedUnique": 77,
+        "heldUnique": 184,
+        "countryHeldUnique": 163,
+        "clubHeldRecords": 24,
+        "historicalClubSeasonsRemaining": 167,
+        "completedClubSeasonsCumulative": 58,
+        "sourceHeldClubSeasonsRemaining": 47,
+        "nationalityCandidates": 180,
+        "nationalityEvidenceTypes": {
+          "explicit citizenship from player profile": 12,
+          "KNVB youth eligibility (not senior caps)": 3,
+          "KNVB senior eligibility": 2
+        },
+        "statsCrew": {
+          "checkedClubSeasons": 8,
+          "targetPlayerClubSeasonRows": 81,
+          "targetUniquePlayers": 81,
+          "linkedPlayers": 73,
+          "improvedClubPlayers": 48,
+          "newClubs": 6,
+          "seniorConfirmations": 53,
+          "positiveMatchSeasonWitnesses": 140,
+          "heldRecords": 24,
+          "heldUniquePlayers": 24
+        },
+        "newFullCareers": 0,
+        "removedLinks": 0,
+        "countryAfterMissingExpected": 5111,
+        "paniniMissingAfterExpected": 1044,
+        "playerCountAfter": 98613,
+        "countryAfterMissing": 5111,
+        "paniniMissingAfter": 1044,
+        "uniqueAssessedPlayers": 148,
+        "countryControlsBefore": 150,
+        "newlyAddedCountryControls": 30,
+        "countryControlsActuallyRevisited": 64,
+        "nationalityProfileAttemptsUnique": 94,
+        "countryControlsResolved": 17,
+        "previousCountryControlsResolved": 7,
+        "newCountryControlsResolved": 10,
+        "countryControlsUnresolved": 163,
+        "historicalClubSeasonsBefore": 175,
+        "historicalClubSeasonsResolved": 8,
+        "sourceHeldClubSeasonsBefore": 14,
+        "sourceHeldClubSeasonsNew": 33,
+        "newlyLinkedHistoricalIdentities": 35,
+        "cumulativeLinkedHistoricalIdentities": 340,
+        "primaryNationalitySources": {
+          "www.11v11.com": 3,
+          "www.onsoranje.nl": 5,
+          "www.transfermarkt.co.uk": 1,
+          "www.transfermarkt.us": 1,
+          "www.transfermarkt.nl": 4,
+          "www.transfermarkt.com": 3
+        },
+        "newGameInputRevision": "48de678282d9cfe399260f6585550c83392743a006d06a83c6a7fd9e8d6ff742",
+        "gameDatabaseSHA256": "08be331f09e3065a5be67b1b0ab4ae32abc66a04bd7aaf229c08964ea5df9ff5"
+      },
+      "technical": {
+        "build": "passed 155/155; all six full UI routes",
+        "targeted": {
+          "before": 98613,
+          "after": 98613,
+          "changed": 54,
+          "checked": 54,
+          "clubChecks": 53,
+          "countryChecks": 18,
+          "sourceWitnesses": 73,
+          "pairs": 153,
+          "negative": 71,
+          "reuse": 59,
+          "aliases": 0,
+          "engineAudit": [
+            155,
+            0
+          ],
+          "lostFields": 0,
+          "duplicateCanonicalIDs": 0,
+          "newAmbiguities": 0
+        },
+        "standardAudits": [
+          {
+            "test": "audit_cache.mjs",
+            "exit": 1,
+            "seconds": 4,
+            "baselineExit": 1,
+            "sameAsBaseline": true,
+            "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+          },
+          {
+            "test": "audit_cup_facts.cjs",
+            "exit": 1,
+            "seconds": 5,
+            "baselineExit": 1,
+            "sameAsBaseline": true,
+            "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+          },
+          {
+            "test": "audit_dutch_club_logos.mjs",
+            "exit": 0,
+            "seconds": 2,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_footballmind_game.mjs",
+            "exit": 1,
+            "seconds": 0,
+            "baselineExit": 1,
+            "sameAsBaseline": true,
+            "reason": "Bestaand verouderd bestand ontbreekt"
+          },
+          {
+            "test": "audit_full_database.mjs",
+            "exit": 0,
+            "seconds": 8,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_game_rules.mjs",
+            "exit": 1,
+            "seconds": 0,
+            "baselineExit": 1,
+            "sameAsBaseline": true,
+            "reason": "Bestaand verouderd bestand ontbreekt"
+          },
+          {
+            "test": "audit_answer_route.mjs",
+            "exit": 0,
+            "seconds": 15,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_database.mjs",
+            "exit": 1,
+            "seconds": 16,
+            "baselineExit": 1,
+            "sameAsBaseline": true,
+            "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+          },
+          {
+            "test": "audit_lerby.mjs",
+            "exit": 0,
+            "seconds": 7,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_answer_report.mjs",
+            "exit": 0,
+            "seconds": 30,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_ajax_rkc.mjs",
+            "exit": 0,
+            "seconds": 31,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_nl_2011_2024.mjs",
+            "exit": 0,
+            "seconds": 30,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_nl_2000_2011.mjs",
+            "exit": 0,
+            "seconds": 35,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_panini_review.mjs",
+            "exit": 0,
+            "seconds": 23,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_nl_2024_2026.mjs",
+            "exit": 0,
+            "seconds": 32,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_start_screen.mjs",
+            "exit": 1,
+            "seconds": 0,
+            "baselineExit": 1,
+            "sameAsBaseline": true,
+            "reason": "Bestaand verouderd bestand ontbreekt"
+          },
+          {
+            "test": "audit_panini.mjs",
+            "exit": 0,
+            "seconds": 35,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_solo_wereld.mjs",
+            "exit": 0,
+            "seconds": 23,
+            "baselineExit": 0,
+            "sameAsBaseline": true,
+            "initialExit": 1,
+            "rerunExit": 0,
+            "note": "Initial unseeded run failed only randomized diversity threshold (signature.size>30); unmodified rerun passed. Two identical seeded baseline/after runs agreed across all three levels (90 boards per level); all easy/medium/hard eligible row-by-club threshold edges exactly unchanged. No data-induced board variety regression.",
+            "seededComparison": {
+              "12345": [
+                "signature easy 36 threshold 30",
+                "easy: 17/65 clubs, 90 boards, 2250 valid cells",
+                "signature medium 90 threshold 30",
+                "medium: 65/65 clubs, 90 boards, 2250 valid cells",
+                "signature hard 90 threshold 30",
+                "hard: 65/65 clubs, 90 boards, 2250 valid cells",
+                "Entire international club pool playable; Teams and Solo Nederland unchanged."
+              ],
+              "67890": [
+                "signature easy 32 threshold 30",
+                "easy: 17/65 clubs, 90 boards, 2250 valid cells",
+                "signature medium 90 threshold 30",
+                "medium: 65/65 clubs, 90 boards, 2250 valid cells",
+                "signature hard 90 threshold 30",
+                "hard: 65/65 clubs, 90 boards, 2250 valid cells",
+                "Entire international club pool playable; Teams and Solo Nederland unchanged."
+              ]
+            },
+            "eligibleGraphComparison": {
+              "easy": {
+                "changedThresholdEdges": 0,
+                "changes": []
+              },
+              "medium": {
+                "changedThresholdEdges": 0,
+                "changes": []
+              },
+              "hard": {
+                "changedThresholdEdges": 0,
+                "changes": []
+              }
+            }
+          },
+          {
+            "test": "audit_reported_france_pairs.mjs",
+            "exit": 0,
+            "seconds": 37,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_solo_nederland.mjs",
+            "exit": 0,
+            "seconds": 39,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_summer_transfers_2026.mjs",
+            "exit": 0,
+            "seconds": 38,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_tom_sier.mjs",
+            "exit": 0,
+            "seconds": 30,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_willem_ii.mjs",
+            "exit": 0,
+            "seconds": 25,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_boogers_bogarde.mjs",
+            "exit": 0,
+            "seconds": 17,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_john_de_wolf.mjs",
+            "exit": 0,
+            "seconds": 17,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          },
+          {
+            "test": "audit_didier_martel.mjs",
+            "exit": 0,
+            "seconds": 18,
+            "baselineExit": 0,
+            "sameAsBaseline": true
+          }
+        ],
+        "passed": 20,
+        "knownFailures": 6,
+        "newFailures": 0,
+        "standardAuditCount": 26,
+        "generatedGameDatabase": "Rebuilt locally using current sources; active live game uses four JSON inputs, not generated audit database. All 26 standard/feedback tests run on final corrected sources or final rebuilt data; one stochastic Solo Wereld diversity test was rerun and independently compared."
       }
     }
   ],

@@ -1,0 +1,484 @@
+{
+  "batch": "historisch-nederland-vervolgbulk-2027-01-02",
+  "date": "2027-01-02",
+  "baseCommit": "b7fa79c7c366469d4b92dec1981bbc15d0ca3981",
+  "backupBranch": "backup-voor-panini-vervolgbulk-2027-01-02",
+  "status": "Partially checked, no entire league or worldwide career completed",
+  "summary": {
+    "playerCountBefore": 98613,
+    "playerCountAfterExpected": 98613,
+    "countryBeforeMissing": 5128,
+    "paniniMissingBefore": 1061,
+    "improved": 54,
+    "paniniImproved": 54,
+    "countryPlayers": 17,
+    "nationalityPairs": 17,
+    "paniniCountryPlayers": 17,
+    "countryClueLinks": 18,
+    "nameVariantClueLinks": 1,
+    "newClubs": 6,
+    "firstTeamClubs": 53,
+    "clubWitnessRows": 56,
+    "newPlayers": 0,
+    "combinedConfirmedUnique": 77,
+    "heldUnique": 184,
+    "countryHeldUnique": 163,
+    "clubHeldRecords": 24,
+    "historicalClubSeasonsRemaining": 167,
+    "completedClubSeasonsCumulative": 58,
+    "sourceHeldClubSeasonsRemaining": 47,
+    "nationalityCandidates": 180,
+    "nationalityEvidenceTypes": {
+      "explicit citizenship from player profile": 12,
+      "KNVB youth eligibility (not senior caps)": 3,
+      "KNVB senior eligibility": 2
+    },
+    "statsCrew": {
+      "checkedClubSeasons": 8,
+      "targetPlayerClubSeasonRows": 81,
+      "targetUniquePlayers": 81,
+      "linkedPlayers": 73,
+      "improvedClubPlayers": 48,
+      "newClubs": 6,
+      "seniorConfirmations": 53,
+      "positiveMatchSeasonWitnesses": 140,
+      "heldRecords": 24,
+      "heldUniquePlayers": 24
+    },
+    "newFullCareers": 0,
+    "removedLinks": 0,
+    "countryAfterMissingExpected": 5111,
+    "paniniMissingAfterExpected": 1044,
+    "playerCountAfter": 98613,
+    "countryAfterMissing": 5111,
+    "paniniMissingAfter": 1044,
+    "uniqueAssessedPlayers": 148,
+    "countryControlsBefore": 150,
+    "newlyAddedCountryControls": 30,
+    "countryControlsActuallyRevisited": 64,
+    "nationalityProfileAttemptsUnique": 94,
+    "countryControlsResolved": 17,
+    "previousCountryControlsResolved": 7,
+    "newCountryControlsResolved": 10,
+    "countryControlsUnresolved": 163,
+    "historicalClubSeasonsBefore": 175,
+    "historicalClubSeasonsResolved": 8,
+    "sourceHeldClubSeasonsBefore": 14,
+    "sourceHeldClubSeasonsNew": 33,
+    "newlyLinkedHistoricalIdentities": 35,
+    "cumulativeLinkedHistoricalIdentities": 340,
+    "primaryNationalitySources": {
+      "www.11v11.com": 3,
+      "www.onsoranje.nl": 5,
+      "www.transfermarkt.co.uk": 1,
+      "www.transfermarkt.us": 1,
+      "www.transfermarkt.nl": 4,
+      "www.transfermarkt.com": 3
+    },
+    "newGameInputRevision": "48de678282d9cfe399260f6585550c83392743a006d06a83c6a7fd9e8d6ff742",
+    "gameDatabaseSHA256": "08be331f09e3065a5be67b1b0ab4ae32abc66a04bd7aaf229c08964ea5df9ff5"
+  },
+  "scope": {
+    "clubSeasons": [
+      {
+        "club": "Ajax",
+        "year": 1998,
+        "league": "NETERE",
+        "sourceClub": "AFC Ajax",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-AFCAJ332/y-1998",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-AFCAJ332/y-1998"
+      },
+      {
+        "club": "Fortuna Sittard",
+        "year": 1990,
+        "league": "NETERE",
+        "sourceClub": "Fortuna Sittard",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FORSI848/y-1990",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FORSI848/y-1990"
+      },
+      {
+        "club": "Vitesse",
+        "year": 1993,
+        "league": "NETERE",
+        "sourceClub": "Vitesse",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-VITSE079/y-1993",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-VITSE079/y-1993"
+      },
+      {
+        "club": "De Graafschap",
+        "year": 1995,
+        "league": "NETERE",
+        "sourceClub": "De Graafschap",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-DEGGR279/y-1995",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-DEGGR279/y-1995"
+      },
+      {
+        "club": "Go Ahead Eagles",
+        "year": 1993,
+        "league": "NETERE",
+        "sourceClub": "Go Ahead Eagles",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-GOAEA085/y-1993",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-GOAEA085/y-1993"
+      },
+      {
+        "club": "Feyenoord",
+        "year": 1986,
+        "league": "NETERE",
+        "sourceClub": "Feyenoord",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FEYRD442/y-1986",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FEYRD442/y-1986"
+      },
+      {
+        "club": "FC Utrecht",
+        "year": 1985,
+        "league": "NETERE",
+        "sourceClub": "FC Utrecht",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-FCUUT326/y-1985",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-FCUUT326/y-1985"
+      },
+      {
+        "club": "AZ",
+        "year": 1998,
+        "league": "NETERE",
+        "sourceClub": "AZ Alkmaar",
+        "roster": "https://www.statscrew.com/worldfootball/roster/t-AZAAL098/y-1998",
+        "stats": "https://www.statscrew.com/worldfootball/stats/t-AZAAL098/y-1998"
+      }
+    ],
+    "years": [
+      1985,
+      1986,
+      1990,
+      1993,
+      1995,
+      1998
+    ],
+    "clubs": [
+      "AZ",
+      "Ajax",
+      "De Graafschap",
+      "FC Utrecht",
+      "Feyenoord",
+      "Fortuna Sittard",
+      "Go Ahead Eagles",
+      "Vitesse"
+    ],
+    "nationality": "64 previously held exact source profiles reopened, 30 newly linked historical identities queried; 17 independently linked missing-country profiles repaired. Exact country clues and co-citizenship distinct from national-team/club appearances. Remaining 163 retain the attempted-source ledger.",
+    "countriesInScope": [
+      "Nederland (historische Panini-profielen)"
+    ]
+  },
+  "sources": [
+    {
+      "source": "https://www.statscrew.com/worldfootball/l-NETERE",
+      "version": "8 new targeted historical club-seasons observed 2027-01-02; 58 cumulative; previous cached club-season tables re-used for same verified source player IDs, DOB and names",
+      "terms": "https://www.statscrew.com/termsofservice",
+      "robots": "https://www.statscrew.com/robots.txt",
+      "use": "Positive games played, source player ID, DOB, already verified identity or exact dated album context. Limited rate-throttled fact checks; no full archive/license assumed. Access challenges and unavailable/unmapped season tables excluded; no further live requests to StatsCrew in this batch."
+    },
+    {
+      "source": "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+      "version": "2026.25 (2026-06-21); exact git snapshot",
+      "license": "CC0; Wikidata derived",
+      "use": "Reused existing source ID, exact date of birth and candidate countries. Not independent citizenship proof."
+    },
+    {
+      "source": "https://www.transfermarkt.com/; https://www.onsoranje.nl/; https://www.11v11.com/",
+      "version": "Public indexed profiles checked 2027-01-02; exact source URL and source ID per player in proofs",
+      "use": "Explicit nationality/citizenship with exact DOB and independent StatsCrew first-team identity; official KNVB positive national eligibility only; staff profiles excluded. Reopened 64 retained non-Transfermarkt source URLs rather than repeat previous queries. 30 newly matched identities queried once each."
+    },
+    {
+      "source": "https://www.wikidata.org/ and public Wikipedia biography revisions",
+      "version": "Retained API snapshot 2027-01-01",
+      "use": "Historical identity support and explicitly stated nationality as corroboration, not standalone proof. No claims inferred from birth location."
+    }
+  ],
+  "sourceExclusions": [
+    {
+      "source": "StatsCrew",
+      "note": "Access challenge or absent/incomplete tables observed: all such tables excluded, stopped source requests. No bypass or evidence inferred. Club-season pairs retained for alternative source."
+    },
+    {
+      "source": "Transfermarkt direct automated access",
+      "note": "Previously denied; no direct access circumvented. Public indexed factual profiles only."
+    }
+  ],
+  "coverageLimitations": [
+    "Eight newly checked Eredivisie club-seasons, 58 cumulative prioritized historical team-seasons checked, 167 remain including 47 source holds. No complete league or career verified.",
+    "Eerste Divisie historical seasons before the available StatsCrew coverage remain unresolved; alternative licensed source needed.",
+    "Three KNVB youth eligibility corroborations recorded as nationality only, not senior caps or senior club proof. Alternate country spellings are not extra nationalities.",
+    "Held profiles may overlap partially improved profiles. Existing foreign and other backlog counts unchanged because no row-specific reconciliation. No new players, removals or global game rule changes."
+  ],
+  "ledgers": {
+    "proofs": "data/carrierecontrole/panini-vervolgbulk-2027-01-02-bewijzen.json.gz",
+    "review": "data/carrierecontrole/panini-vervolgbulk-2027-01-02-twijfelgevallen.json.gz",
+    "resume": "data/carrierecontrole/panini-vervolgbulk-2027-01-02-hervattingspunten.json.gz"
+  },
+  "technical": {
+    "build": "passed 155/155; all six full UI routes",
+    "targeted": {
+      "before": 98613,
+      "after": 98613,
+      "changed": 54,
+      "checked": 54,
+      "clubChecks": 53,
+      "countryChecks": 18,
+      "sourceWitnesses": 73,
+      "pairs": 153,
+      "negative": 71,
+      "reuse": 59,
+      "aliases": 0,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "lostFields": 0,
+      "duplicateCanonicalIDs": 0,
+      "newAmbiguities": 0
+    },
+    "standardAudits": [
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 4,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 5,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 2,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 8,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 15,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 16,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 7,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 30,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 31,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 30,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 35,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 23,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 32,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 35,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 23,
+        "baselineExit": 0,
+        "sameAsBaseline": true,
+        "initialExit": 1,
+        "rerunExit": 0,
+        "note": "Initial unseeded run failed only randomized diversity threshold (signature.size>30); unmodified rerun passed. Two identical seeded baseline/after runs agreed across all three levels (90 boards per level); all easy/medium/hard eligible row-by-club threshold edges exactly unchanged. No data-induced board variety regression.",
+        "seededComparison": {
+          "12345": [
+            "signature easy 36 threshold 30",
+            "easy: 17/65 clubs, 90 boards, 2250 valid cells",
+            "signature medium 90 threshold 30",
+            "medium: 65/65 clubs, 90 boards, 2250 valid cells",
+            "signature hard 90 threshold 30",
+            "hard: 65/65 clubs, 90 boards, 2250 valid cells",
+            "Entire international club pool playable; Teams and Solo Nederland unchanged."
+          ],
+          "67890": [
+            "signature easy 32 threshold 30",
+            "easy: 17/65 clubs, 90 boards, 2250 valid cells",
+            "signature medium 90 threshold 30",
+            "medium: 65/65 clubs, 90 boards, 2250 valid cells",
+            "signature hard 90 threshold 30",
+            "hard: 65/65 clubs, 90 boards, 2250 valid cells",
+            "Entire international club pool playable; Teams and Solo Nederland unchanged."
+          ]
+        },
+        "eligibleGraphComparison": {
+          "easy": {
+            "changedThresholdEdges": 0,
+            "changes": []
+          },
+          "medium": {
+            "changedThresholdEdges": 0,
+            "changes": []
+          },
+          "hard": {
+            "changedThresholdEdges": 0,
+            "changes": []
+          }
+        }
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 37,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 39,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 38,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 30,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 25,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_boogers_bogarde.mjs",
+        "exit": 0,
+        "seconds": 17,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_john_de_wolf.mjs",
+        "exit": 0,
+        "seconds": 17,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_didier_martel.mjs",
+        "exit": 0,
+        "seconds": 18,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      }
+    ],
+    "passed": 20,
+    "knownFailures": 6,
+    "newFailures": 0,
+    "standardAuditCount": 26,
+    "generatedGameDatabase": "Rebuilt locally using current sources; active live game uses four JSON inputs, not generated audit database. All 26 standard/feedback tests run on final corrected sources or final rebuilt data; one stochastic Solo Wereld diversity test was rerun and independently compared."
+  },
+  "githubUpdate": {
+    "branch": "carrierecontrole-historisch-vervolgbulk-2027-01-02",
+    "state": "PR prepared; pending merge and independent live verification",
+    "pullRequest": 39,
+    "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/39",
+    "dataCommit": "753e1a605dd699851a3c0cc9f1ab5521f2b82766"
+  },
+  "nextPriorities": [
+    "167 prioritized club-seasons remain; use deduplicated updated resume file, keep 47 source-held club-seasons for a different source. Do not retry StatsCrew access challenges. Seek authorized bulk export or alternative historical Dutch match archive.",
+    "1,044 Panini profiles still without a country; 163 previously searched independently linked identities remain without reliable citizenship/eligibility evidence. Reuse direct source pointers; no blind re-search. For the other profiles, first establish a unique historical identity.",
+    "Do not restart Italy or duplicate prior country work."
+  ]
+}

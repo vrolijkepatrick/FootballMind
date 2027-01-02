@@ -1,0 +1,443 @@
+{
+  "batch": "historisch-nederland-clubarchieven-2027-01-02",
+  "date": "2027-01-02",
+  "baseCommit": "749f788250097a17cce6bf627796c5b7525231fe",
+  "backupBranch": "backup-voor-nederland-clubarchieven-2027-01-02",
+  "status": "Partially checked, no whole league, club-season or global player career marked fully completed",
+  "summary": {
+    "playerCountBefore": 98613,
+    "playerCountAfter": 98613,
+    "uniqueAssessedPlayers": 105,
+    "archiveCandidateRows": 90,
+    "archiveUniquePlayers": 87,
+    "archiveVerifiedRows": 25,
+    "archiveVerifiedUnique": 25,
+    "archiveHeldRows": 65,
+    "archiveHeldUnique": 62,
+    "archiveObservedPositiveMatchRows": 697,
+    "archiveMatchWitnesses": 61,
+    "archiveObservedSeasons": [
+      1981,
+      1982,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2002
+    ],
+    "worldcupCandidateRows": 20,
+    "worldcupConfirmedUnique": 17,
+    "worldcupHeldUnique": 3,
+    "worldcupMatchWitnesses": 17,
+    "improved": 42,
+    "countryPlayers": 41,
+    "countryMissingResolved": 41,
+    "paniniMissingResolved": 41,
+    "countryBeforeMissing": 5111,
+    "countryAfterMissing": 5070,
+    "paniniMissingBefore": 1044,
+    "paniniMissingAfter": 1003,
+    "countryClueLinks": 53,
+    "newClubs": 2,
+    "firstTeamClubs": 34,
+    "newPlayers": 0,
+    "removedLinks": 0,
+    "newFullCareers": 0,
+    "nationalityPendingBefore": 163,
+    "nationalityPendingAfter": 157,
+    "previousNationalityPendingResolved": 6,
+    "historicalClubSeasonsRemaining": 167,
+    "sourceHeldClubSeasonsRemaining": 47,
+    "wholeClubSeasonsResolved": 0,
+    "heldUnique": 65,
+    "newGameInputRevision": "2637bbafd7bd1d708086af12273e645a91076c1c05060ba3f5fa502d387aa410",
+    "gameDatabaseSHA256": "26dbed819fa0454023ecd40f201990d9d258cd50b0e90ea5b967323d5bd66afb"
+  },
+  "scope": {
+    "competitions": "Dutch historical senior Eredivisie, cups, European competitions and FIFA World Cup matches; club specific evidence, partial historical player coverage",
+    "clubArchives": [
+      "PSV Stats",
+      "FCG Stats"
+    ],
+    "archiveObservedSeasons": [
+      1981,
+      1982,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2002
+    ],
+    "worldcupTournaments": [
+      "1974 FIFA Men's World Cup",
+      "1978 FIFA Men's World Cup",
+      "1982 FIFA Men's World Cup",
+      "1986 FIFA Men's World Cup",
+      "1990 FIFA Men's World Cup",
+      "1994 FIFA Men's World Cup",
+      "1998 FIFA Men's World Cup",
+      "2006 FIFA Men's World Cup"
+    ],
+    "uniquePlayersActuallyReviewed": 105,
+    "worldcupScreenedMissingPaniniProfiles": 1020,
+    "directProfilesSuccessfullyObtained": 9,
+    "indexedProfileChecks": 81,
+    "directProfileRequestsHeld": 5
+  },
+  "sources": [
+    {
+      "source": "https://www.psvstats.nl/nl/info",
+      "version": "Public direct profiles and indexed player archives observed 2027-01-02",
+      "terms": "Public statistical reuse explicitly permitted with attribution",
+      "use": "Exact source player ID, DOB, nationality flag, actual starter/substitute with positive minutes in named senior club match; source-specific evidence in proof file."
+    },
+    {
+      "source": "https://www.fcgstats.nl/nl/info",
+      "version": "Public indexed profiles observed 2027-01-02",
+      "terms": "Public statistical reuse explicitly permitted with attribution",
+      "use": "Same criteria as PSV Stats; archive coverage depends on available sources; no full-season claim."
+    },
+    {
+      "source": "https://github.com/jfjelstul/worldcup/tree/35a8667f518b07469182ae16d35574dd0e7a00fb",
+      "version": "35a8667f518b07469182ae16d35574dd0e7a00fb; 2027-01-02 access",
+      "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "© 2023 Joshua C. Fjelstul, Ph.D.",
+      "use": "Candidate discovery and factual individual match corroboration, starter/substitute only; compare exact identity and separately documented club evidence. Individual factual match evidence ledger attributed; no raw dataset republished, not a license change for FootballMind."
+    },
+    {
+      "source": "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+      "version": "2026.25; exact prior snapshot",
+      "license": "CC0",
+      "use": "Existing exact candidate IDs, DOB and candidate country; not decisive country or senior appearance evidence."
+    },
+    {
+      "source": "Official clubs, associations, 11v11, Soccerbase, club histories; source URLs per proof",
+      "version": "Publicly indexed factual profiles accessed 2027-01-02",
+      "use": "Individual factual independent evidence for 17 World Cup matches. National Football Teams restricted copying; used targeted individual factual checks only, no bulk download or republished source text."
+    }
+  ],
+  "sourceExclusions": [
+    {
+      "source": "FC Twente Statistieken",
+      "note": "Terms prohibit copying/scraping; excluded. https://fctwentestatistieken.nl/informatie/disclaimer/"
+    },
+    {
+      "source": "PSV Stats / FCG Stats",
+      "note": "Direct requests encountered repeated 503; halted after consecutive failures. Public indexed profile facts examined independently. Avoid retrying held URLs blindly."
+    },
+    {
+      "source": "Voetbalarchief",
+      "note": "No authorized usable bulk export identified."
+    }
+  ],
+  "coverageLimitations": [
+    "105 distinct targeted existing players (87 club-archive candidates; 20 World Cup candidates, 2 overlapping). 65 archive candidate records held (62 distinct); three WK identities held. 65 distinct held individuals; some partially improved via another source.",
+    "697 positive official senior club match rows observed across archive profiles (not 697 new career links); 61 representative archived positive match witnesses persisted; 17 WK international match witnesses. Individual historical club counts not added to these totals.",
+    "All 167 remaining prioritized complete club-seasons unchanged, including 47 previously unavailable StatsCrew seasons; archive appearances are player-specific only. 1,003 missing-country Panini profiles remain. Full worldwide career coverage not established.",
+    "Historical national-team clues recorded as represented at the time, no successor-state citizenship inferred. Alternative English labels count as clue links, not extra nationalities.",
+    "Foreign backlog counts unchanged; no Italy, no new players, no deletions."
+  ],
+  "ledgers": {
+    "proofs": "data/carrierecontrole/nederland-clubarchieven-2027-01-02-bewijzen.json.gz",
+    "review": "data/carrierecontrole/nederland-clubarchieven-2027-01-02-twijfelgevallen.json.gz",
+    "resume": "data/carrierecontrole/nederland-clubarchieven-2027-01-02-hervattingspunten.json.gz"
+  },
+  "technical": {
+    "build": "passed 155/155; all six full UI routes",
+    "targeted": {
+      "before": 98613,
+      "after": 98613,
+      "changed": 42,
+      "checked": 42,
+      "clubChecks": 34,
+      "countryChecks": 53,
+      "sourceWitnesses": 75,
+      "pairs": 192,
+      "negative": 87,
+      "reuse": 107,
+      "aliases": 0,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "lostFields": 0,
+      "duplicateCanonicalIDs": 0,
+      "newAmbiguities": 0
+    },
+    "standardAudits": [
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 3,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 5,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 2,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 4,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 12,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 12,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 8,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 27,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 28,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 35,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 33,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 35,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 28,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 0,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 42,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 32,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 43,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 42,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 41,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 33,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 25,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_boogers_bogarde.mjs",
+        "exit": 0,
+        "seconds": 10,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_didier_martel.mjs",
+        "exit": 0,
+        "seconds": 10,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_john_de_wolf.mjs",
+        "exit": 0,
+        "seconds": 11,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      }
+    ],
+    "eligibleWorldGraphComparison": {
+      "easy": {
+        "changedThresholdEdges": 0,
+        "changes": []
+      },
+      "medium": {
+        "changedThresholdEdges": 1,
+        "changes": [
+          {
+            "club": "FC Groningen",
+            "before": [
+              "Nederland",
+              "Duitsland",
+              "Spanje",
+              "Brazilië",
+              "Denemarken",
+              "België",
+              "Zweden",
+              "Servië",
+              "Uruguay",
+              "Champions League winnaar",
+              "Topscorer Eredivisie"
+            ],
+            "after": [
+              "Nederland",
+              "Engeland",
+              "Duitsland",
+              "Spanje",
+              "Brazilië",
+              "Denemarken",
+              "België",
+              "Zweden",
+              "Servië",
+              "Uruguay",
+              "Champions League winnaar",
+              "Topscorer Eredivisie"
+            ]
+          }
+        ]
+      },
+      "hard": {
+        "changedThresholdEdges": 0,
+        "changes": []
+      }
+    },
+    "passed": 20,
+    "knownFailures": 6,
+    "newFailures": 0,
+    "standardAuditCount": 26
+  },
+  "githubUpdate": {
+    "branch": "carrierecontrole-nederland-clubarchieven-2027-01-02",
+    "state": "PR prepared; pending merge and independent live verification",
+    "pullRequest": 40,
+    "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/40",
+    "dataCommit": "18f7a37c7908c0e23219121318b92adfc48cecc7"
+  },
+  "nextPriorities": [
+    "1,003 Panini players still missing country, 157 previously reviewed identities pending; exclude new verified IDs and exact archive/WK attempted rows from repeated checks.",
+    "167 full historical club-seasons remain; use authorized historical bulk match archive; preserve 47 StatsCrew source holds and the 65 new archive holds. Do not retry denied/unavailable sources blindly.",
+    "Continue previous five-country bulk backlogs with deduplicated row-hash ledgers; no Italy yet."
+  ]
+}

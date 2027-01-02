@@ -47,7 +47,7 @@ for(const r of rows){
    assert(r.nationalityEvidence.length);
    for(const ne of r.nationalityEvidence){
       assert(ne.source && ne.birthDate && ne.identityEvidence && ne.countries.length);
-      const w=ne.identityClubWitness;assert(w.games>0 && w.birthDate===ne.birthDate && w.source && (w.period || w.matchWitnesses?.length));if(ne.worldcupMatch)assert(ne.worldcupPlayerId && ne.worldcupMatch.date && ["1"].includes(ne.worldcupMatch.starter)||ne.worldcupMatch.substitute==="1");
+      const w=ne.identityClubWitness;assert(w.games>0 && w.birthDate===ne.birthDate && w.source && (w.period || w.matchWitnesses?.length));if(ne.worldcupMatch)assert(ne.worldcupPlayerId && ne.worldcupMatch.date && (ne.worldcupMatch.starter==="1" || ne.worldcupMatch.substitute==="1"));
       for(const country of ne.countries)assert(r.change.internationalTeams.some(x=>key(x)===key(country)));
       sourceWitnesses++;
    }

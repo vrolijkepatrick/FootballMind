@@ -1,0 +1,597 @@
+{
+  "batch": "achterstanden-engeland-frankrijk-spanje-2027-01-02",
+  "date": "2027-01-02",
+  "baseCommit": "779bef92ed7316e34e94a9a99b041293e600e97f",
+  "backupBranch": "backup-voor-eng-fr-es-bulk-2027-01-02",
+  "status": "Partially checked, no whole league or worldwide player career completed",
+  "summary": {
+    "playerCountBefore": 98613,
+    "playerCountAfter": 98613,
+    "queueRowsBefore": 109862,
+    "queueRowsResolved": 1084,
+    "queueRowsRemaining": 108778,
+    "uniqueResolvedPlayers": 614,
+    "verifiedUnique": 3369,
+    "uniqueImproved": 1133,
+    "newPhysicalCareerClubs": 5,
+    "answerNameVariants": 1055,
+    "firstTeamLinks": 1474,
+    "newPlayers": 0,
+    "removedLinks": 0,
+    "identityOnlyRows": 413,
+    "clubConfirmedRows": 671,
+    "source11footyCandidateIds": 5443,
+    "wyscoutMappedUnique": 839,
+    "verifiedBeforeScope": 4386,
+    "heldIdentityCount": 365,
+    "sourceCounts": {
+      "positive 11footy match rows": 395023,
+      "unmapped/reserve/ambiguous match rows": 8697
+    },
+    "coverage": [
+      {
+        "file": "england.championship.db",
+        "competitionCode": "ELC",
+        "firstDate": "2025-08-08",
+        "lastDate": "2026-11-07",
+        "playedMatches": 737,
+        "dbSHA256": "ce294b0dd87dffa7534ae04afd1bd50c88de4df3fbaab4b65b11947ed2c1de87"
+      },
+      {
+        "file": "england.premier-league.db",
+        "competitionCode": "PL",
+        "firstDate": "2001-08-18",
+        "lastDate": "2026-11-08",
+        "playedMatches": 9600,
+        "dbSHA256": "09d352a8eaed57f6974eae8d041d30adb18d22ff6d9136a9d596b8efde1420b7"
+      },
+      {
+        "file": "france.ligue-1.db",
+        "competitionCode": "L1",
+        "firstDate": "2001-07-27",
+        "lastDate": "2026-11-08",
+        "playedMatches": 9202,
+        "dbSHA256": "8cb3955c28abce17c1c724cdc7e2ff9aa74341277459589651ada95a52070aea"
+      },
+      {
+        "file": "france.ligue-2.db",
+        "competitionCode": "L2",
+        "firstDate": "2025-08-09",
+        "lastDate": "2026-11-07",
+        "playedMatches": 414,
+        "dbSHA256": "0868d3606d0bfe37d04b8a4e235cb696a0ca71a5e98e87ab0e058c340dc81595"
+      },
+      {
+        "file": "spain.la-liga.db",
+        "competitionCode": "LL",
+        "firstDate": "2001-08-25",
+        "lastDate": "2026-11-08",
+        "playedMatches": 9619,
+        "dbSHA256": "54df1564d77a0f4af45fafa8d290330a03894899602604b999e8080a6f80e413"
+      },
+      {
+        "file": "spain.segunda.db",
+        "competitionCode": "LL2",
+        "firstDate": "2025-08-15",
+        "lastDate": "2026-11-09",
+        "playedMatches": 608,
+        "dbSHA256": "c45267f978623ce3da08374603aeff814d9a3b63a733e8d9c9a51434a68caae4"
+      }
+    ],
+    "byFile": [
+      {
+        "land": "Engeland",
+        "file": "bulk1-openstaand.json",
+        "before": 126,
+        "resolved": 0,
+        "after": 126
+      },
+      {
+        "land": "Engeland",
+        "file": "engeland-nonleague-wikidata-openstaand.json.gz",
+        "before": 8854,
+        "resolved": 0,
+        "after": 8854
+      },
+      {
+        "land": "Engeland",
+        "file": "engeland-openstaand.json.gz",
+        "before": 62405,
+        "resolved": 765,
+        "after": 61640
+      },
+      {
+        "land": "Frankrijk",
+        "file": "frankrijk-openstaand.json.gz",
+        "before": 3671,
+        "resolved": 34,
+        "after": 3637
+      },
+      {
+        "land": "Frankrijk",
+        "file": "frankrijk-wikidata-openstaand.json.gz",
+        "before": 13753,
+        "resolved": 73,
+        "after": 13680
+      },
+      {
+        "land": "Spanje",
+        "file": "spanje-openstaand.json.gz",
+        "before": 3767,
+        "resolved": 63,
+        "after": 3704
+      },
+      {
+        "land": "Spanje",
+        "file": "spanje-tm-openstaand.json.gz",
+        "before": 903,
+        "resolved": 60,
+        "after": 843
+      },
+      {
+        "land": "Spanje",
+        "file": "spanje-wikidata-openstaand.json.gz",
+        "before": 16383,
+        "resolved": 89,
+        "after": 16294
+      }
+    ],
+    "byCountry": {
+      "Engeland": {
+        "before": 71385,
+        "resolved": 765,
+        "remaining": 70620,
+        "uniqueResolved": 348,
+        "changedPlayers": 185
+      },
+      "Frankrijk": {
+        "before": 17424,
+        "resolved": 107,
+        "remaining": 17317,
+        "uniqueResolved": 96,
+        "changedPlayers": 633
+      },
+      "Spanje": {
+        "before": 21053,
+        "resolved": 212,
+        "remaining": 20841,
+        "uniqueResolved": 193,
+        "changedPlayers": 416
+      }
+    },
+    "newAnswerLinks": 1060,
+    "byClubCountry": {
+      "England": {
+        "answerNameVariants": 115,
+        "newPhysicalCareerClubs": 1
+      },
+      "Spain": {
+        "answerNameVariants": 338,
+        "newPhysicalCareerClubs": 4
+      },
+      "France": {
+        "answerNameVariants": 602
+      }
+    },
+    "physicalCountNote": "Conservative explicit country-specific alias family comparison; new answer names counted separately from physical clubs. No global alias changes.",
+    "newGameInputRevision": "15a79dfcac45b1b6f6483761de6b61a0740214d0c6e6d98a72978823608a8608",
+    "gameDatabaseSHA256": "30bf5873e1a5bbd9c4e796b46d2db3f1673c60d88b8905d831e9c26454ffa4b0",
+    "countryMissingBefore": 5070,
+    "countryMissingAfter": 5070,
+    "paniniCountryMissingBefore": 1003,
+    "paniniCountryMissingAfter": 1003,
+    "newFullCareers": 0,
+    "newFullyCheckedCompetitions": 0,
+    "wyscoutPositiveMatchRowsSeparateSource": 31452,
+    "wyscoutMatches": 1140,
+    "wyscoutUniquePlayersWithPositiveEvents": 1595,
+    "wyscoutClubPairsWithPositiveEvents": 1655,
+    "wyscoutUnmappedProfileClubPairs": 787,
+    "sourceWitnessLinkedClubChangesUsingWyscout": 56,
+    "sourceWitnessLinkedClubChangesWyscoutOnly": 5,
+    "newPhysicalClubExamples": [
+      {
+        "id": "TM332615",
+        "name": "Nélson Monte",
+        "club": "Córdoba CF",
+        "matchDate": "2026-10-05",
+        "matchId": 48557,
+        "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      },
+      {
+        "id": "TM538810",
+        "name": "Chris Ramos",
+        "club": "Real Oviedo",
+        "matchDate": "2026-08-15",
+        "matchId": 48472,
+        "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      },
+      {
+        "id": "TM628621",
+        "name": "Jonathan Dubasin",
+        "club": "Osasuna",
+        "matchDate": "2026-08-24",
+        "matchId": 47922,
+        "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      },
+      {
+        "id": "TM632930",
+        "name": "Francho Serrano",
+        "club": "Getafe",
+        "matchDate": "2026-08-23",
+        "matchId": 47920,
+        "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      },
+      {
+        "id": "TM844516",
+        "name": "Luis Vázquez",
+        "club": "Birmingham City",
+        "matchDate": "2026-08-15",
+        "matchId": 20837,
+        "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10"
+      }
+    ],
+    "allPriorQueueAssignmentsByCountry": {
+      "Engeland": {
+        "before": 75568,
+        "after": 74803
+      },
+      "Frankrijk": {
+        "before": 18421,
+        "after": 18314
+      },
+      "Spanje": {
+        "before": 22269,
+        "after": 22057
+      }
+    }
+  },
+  "scope": {
+    "competitions": [
+      "Premier League",
+      "Championship",
+      "Ligue 1",
+      "Ligue 2",
+      "La Liga",
+      "Segunda División"
+    ],
+    "playedSeasonCoverage": [
+      {
+        "file": "england.championship.db",
+        "competitionCode": "ELC",
+        "firstDate": "2025-08-08",
+        "lastDate": "2026-11-07",
+        "playedMatches": 737,
+        "dbSHA256": "ce294b0dd87dffa7534ae04afd1bd50c88de4df3fbaab4b65b11947ed2c1de87"
+      },
+      {
+        "file": "england.premier-league.db",
+        "competitionCode": "PL",
+        "firstDate": "2001-08-18",
+        "lastDate": "2026-11-08",
+        "playedMatches": 9600,
+        "dbSHA256": "09d352a8eaed57f6974eae8d041d30adb18d22ff6d9136a9d596b8efde1420b7"
+      },
+      {
+        "file": "france.ligue-1.db",
+        "competitionCode": "L1",
+        "firstDate": "2001-07-27",
+        "lastDate": "2026-11-08",
+        "playedMatches": 9202,
+        "dbSHA256": "8cb3955c28abce17c1c724cdc7e2ff9aa74341277459589651ada95a52070aea"
+      },
+      {
+        "file": "france.ligue-2.db",
+        "competitionCode": "L2",
+        "firstDate": "2025-08-09",
+        "lastDate": "2026-11-07",
+        "playedMatches": 414,
+        "dbSHA256": "0868d3606d0bfe37d04b8a4e235cb696a0ca71a5e98e87ab0e058c340dc81595"
+      },
+      {
+        "file": "spain.la-liga.db",
+        "competitionCode": "LL",
+        "firstDate": "2001-08-25",
+        "lastDate": "2026-11-08",
+        "playedMatches": 9619,
+        "dbSHA256": "54df1564d77a0f4af45fafa8d290330a03894899602604b999e8080a6f80e413"
+      },
+      {
+        "file": "spain.segunda.db",
+        "competitionCode": "LL2",
+        "firstDate": "2025-08-15",
+        "lastDate": "2026-11-09",
+        "playedMatches": 608,
+        "dbSHA256": "c45267f978623ce3da08374603aeff814d9a3b63a733e8d9c9a51434a68caae4"
+      }
+    ],
+    "wyscout": "All 1,140 matches from the 2017/18 Premier League, Ligue 1, La Liga; 1,595 unique Wyscout IDs with actual on-ball events; 31,452 player-match source rows (not summed with 11footy rows).",
+    "queueScope": "Seven frozen principal open files plus 126 scoped legacy bulk1 rows; exact old resolution-ledger file/index/hash/country excluded. 109,862 remaining source assignments screened; not unique players. 5,443 unique 11footy candidate IDs. 3,369 existing FootballMind identities independently verified in unresolved scope."
+  },
+  "sources": [
+    {
+      "source": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
+      "version": "VDF 1 / 2026-11-10; six country-specific DB archives verified against release SHA256SUMS; exact unpacked SHA256 and played date range per file in coverage",
+      "license": "CC BY-NC 4.0, attribution 11footy; existing hobby use only",
+      "use": "Reused previously used official source version, but applied a new unique Reep/Wikidata ID+DOB+name crosswalk, exact unresolved queue rows only. Positive minutes and starters/substituted on, same-side played matches; conflicting stat minutes and opposing side excluded."
+    },
+    {
+      "source": "https://github.com/withqwerty/reep/tree/6cda9c0b89ecc1a314a032ab96749e9a039b9fcd",
+      "version": "2026.25 (2026-06-21); exact git snapshot",
+      "license": "CC0; Wikidata derived and verified mappings",
+      "use": "Unique explicit TM/FotMob canonical ID, exact day-precision DOB and name, corroborated by actual senior match for a known career club; not standalone evidence."
+    },
+    {
+      "source": "https://github.com/koenvo/wyscout-soccer-match-event-dataset/tree/ebc4c54c1093c420a81ce442c69e4186fab33bb4",
+      "version": "Exact processed repository snapshot; 1,140 2017/18 matches (380 per top league)",
+      "license": "Original public Wyscout release CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; cite Pappalardo et al. (2019), Scientific Data 6:236, https://doi.org/10.1038/s41597-019-0247-7; original files https://figshare.com/collections/Soccer_match_event_dataset/4415000/2",
+      "use": "Independent factual positive on-ball event (pass, duel, shot, save etc.) for registered same-team player, exact source player ID, DOB, name and date. No bench or membership claims. Publicly available credited processed source; no raw match/event corpus copied into FootballMind."
+    }
+  ],
+  "sourceExclusions": [
+    {
+      "source": "Figshare direct API",
+      "note": "HTTP 403 on two metadata requests; did not retry or bypass. Independent CC BY 4.0 publicly credited processed GitHub release used instead."
+    },
+    {
+      "source": "Kaggle European Soccer database",
+      "note": "Publisher restricts commercial usage and third-party data provenance/licence ambiguity; not used."
+    }
+  ],
+  "coverageLimitations": [
+    "1,084 exact queue assignments resolved; 614 distinct canonical players (413 identity-only records, 671 club-confirmed records). The improved-player set is larger because reliably linked scope players can have improvements outside their exact unresolved row.",
+    "1,055 added answer-label variants, five new physical career-club pairings after explicit alias grouping; 1,474 first-team links, including already-known clubs. No global alias changes or removals. Country scope overlaps; counts of changed players per country not additive.",
+    "395,023 positive 11footy player-match source rows in candidate scan; not distinct across Wyscout or proof of complete careers. 8,697 potentially ambiguous/unmapped/reserve match rows excluded. Club historical predecessor and reserve mappings intentionally withheld. 365 linked candidates lacked an independently evidenced overlap or had conflicting Reep IDs; held. Wyscout 787 player-club profile records failed unique DOB/name/stable-ID corroboration; not added.",
+    "Top flights cover 2001 onwards when reliable match lineups exist; second divisions have available played data from 2025 onward. England lower divisions, nonleague and earlier seasons, French/Spanish lower/historical leagues still incomplete. No full competition or worldwide career marked done.",
+    "No new country or player; nationality gaps unchanged; prior Netherlands and Germany queues untouched. Only existing target countries in this batch (Welsh/Andorran clubs competing therein explicitly separated)."
+  ],
+  "ledgers": {
+    "proofs": "data/carrierecontrole/achterstand-2027-01-02-eng-fr-es-bewijzen.json.gz",
+    "review": "data/carrierecontrole/achterstand-2027-01-02-eng-fr-es-twijfelgevallen.json.gz",
+    "resume": "data/carrierecontrole/achterstand-2027-01-02-eng-fr-es-hervattingspunten.json.gz",
+    "resolved": "data/carrierecontrole/achterstand-2027-01-02-eng-fr-es-opgelost.json.gz"
+  },
+  "technical": {
+    "build": "passed 155/155; all six full UI routes",
+    "targeted": {
+      "before": 98613,
+      "after": 98613,
+      "changed": 1133,
+      "checked": 1133,
+      "clubChecks": 1474,
+      "countryChecks": 0,
+      "sourceWitnesses": 1474,
+      "pairs": 14347,
+      "negative": 1474,
+      "reuse": 0,
+      "aliases": 1,
+      "engineAudit": [
+        155,
+        0
+      ],
+      "lostFields": 0,
+      "duplicateCanonicalIDs": 0,
+      "newAmbiguities": 0
+    },
+    "standardAudits": [
+      {
+        "test": "audit_cache.mjs",
+        "exit": 1,
+        "seconds": 6,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_cup_facts.cjs",
+        "exit": 1,
+        "seconds": 6,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_dutch_club_logos.mjs",
+        "exit": 0,
+        "seconds": 1,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_footballmind_game.mjs",
+        "exit": 1,
+        "seconds": 1,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_full_database.mjs",
+        "exit": 0,
+        "seconds": 5,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_game_rules.mjs",
+        "exit": 1,
+        "seconds": 1,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_answer_route.mjs",
+        "exit": 0,
+        "seconds": 20,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_database.mjs",
+        "exit": 1,
+        "seconds": 17,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaande synthetische fixture mist LEGEND-COEN-DILLEN"
+      },
+      {
+        "test": "audit_lerby.mjs",
+        "exit": 0,
+        "seconds": 10,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_ajax_rkc.mjs",
+        "exit": 0,
+        "seconds": 32,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_answer_report.mjs",
+        "exit": 0,
+        "seconds": 33,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2000_2011.mjs",
+        "exit": 0,
+        "seconds": 29,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2011_2024.mjs",
+        "exit": 0,
+        "seconds": 27,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_nl_2024_2026.mjs",
+        "exit": 0,
+        "seconds": 28,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_panini_review.mjs",
+        "exit": 0,
+        "seconds": 24,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_start_screen.mjs",
+        "exit": 1,
+        "seconds": 1,
+        "baselineExit": 1,
+        "sameAsBaseline": true,
+        "reason": "Bestaand verouderd bestand ontbreekt"
+      },
+      {
+        "test": "audit_panini.mjs",
+        "exit": 0,
+        "seconds": 45,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_wereld.mjs",
+        "exit": 0,
+        "seconds": 39,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_reported_france_pairs.mjs",
+        "exit": 0,
+        "seconds": 48,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_solo_nederland.mjs",
+        "exit": 0,
+        "seconds": 51,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_summer_transfers_2026.mjs",
+        "exit": 0,
+        "seconds": 46,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_tom_sier.mjs",
+        "exit": 0,
+        "seconds": 31,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_willem_ii.mjs",
+        "exit": 0,
+        "seconds": 29,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_john_de_wolf.mjs",
+        "exit": 0,
+        "seconds": 12,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_didier_martel.mjs",
+        "exit": 0,
+        "seconds": 13,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      },
+      {
+        "test": "audit_boogers_bogarde.mjs",
+        "exit": 0,
+        "seconds": 13,
+        "baselineExit": 0,
+        "sameAsBaseline": true
+      }
+    ],
+    "eligibleWorldGraphComparison": {
+      "easy": {
+        "changedThresholdEdges": 0,
+        "changes": []
+      },
+      "medium": {
+        "changedThresholdEdges": 0,
+        "changes": []
+      },
+      "hard": {
+        "changedThresholdEdges": 0,
+        "changes": []
+      }
+    },
+    "passed": 20,
+    "knownFailures": 6,
+    "newFailures": 0,
+    "standardAuditCount": 26
+  },
+  "githubUpdate": {
+    "branch": "carrierecontrole-eng-fr-es-bulk-2027-01-02",
+    "state": "PR prepared; pending merge and independent live verification",
+    "pullRequest": 41,
+    "pullRequestURL": "https://github.com/vrolijkepatrick/FootballMind/pull/41",
+    "dataCommit": "4e10dd46e85e2464e1b59766d2097fcb362600e3"
+  },
+  "nextPriorities": [
+    "Do not rerun this exact Reep/11footy/Wyscout source-version combination; use hash-index ledger to exclude all 1,084 resolved assignments. Prioritize a genuinely independent lower-tier/history source or new stable ID mapping.",
+    "Original 11footy/Elvidge review files: England 61,640, France 3,637, Spain 3,704 still open. These source records overlap, not unique players.",
+    "No Italy until earlier country backlog has been further processed."
+  ]
+}
